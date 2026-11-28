@@ -3730,12 +3730,12 @@
       "color": "",
       "color_ru": "",
       "color_en": "",
-      "description": "Yevropa kashemir ro‘mollari — yumshoq, issiq va yengil. 90 × 90 sm. 14 xil rang va naqsh. 205 000 so‘m.",
-      "description_ru": "Европейские кашемировые платки — мягкие, тёплые и лёгкие. 90 × 90 см. 14 расцветок. 205 000 сум.",
-      "description_en": "European cashmere scarves — soft, warm and light. 90 × 90 cm. 14 colours and prints. 205,000 UZS.",
-      "details": "Yevropa kashemir ro‘mollari — yumshoq, issiq va yengil, qish mavsumi uchun nafis tanlov.\n\nTo‘plamda 14 xil rang va naqsh bor: harfli naqshlar, to‘rli naqsh, no‘xatli va katta naqshli printlar. Har bir rangni tanlab, rasmini ko‘ring.\n\nO‘lchami 90 × 90 sm. Narxi — 205 000 so‘m.",
-      "details_ru": "Европейские кашемировые платки — мягкие, тёплые и лёгкие, изящный выбор для зимы.\n\nВ коллекции 14 расцветок: буквенные узоры, сетка, горошек и крупные принты. Выберите расцветку, чтобы посмотреть фото.\n\nРазмер 90 × 90 см. Цена — 205 000 сум.",
-      "details_en": "European cashmere scarves — soft, warm and light, an elegant choice for winter.\n\nThe collection has 14 colours and prints: lettering, lattice, polka dots and large prints. Pick a colour to see its photos.\n\nSize 90 × 90 cm. Price — 205,000 UZS.",
+      "description": "Yevropa kashemir ro‘mollari — yumshoq, issiq va yengil. 90 × 90 sm. 22 xil rang va naqsh. 205 000 so‘m.",
+      "description_ru": "Европейские кашемировые платки — мягкие, тёплые и лёгкие. 90 × 90 см. 22 расцветки. 205 000 сум.",
+      "description_en": "European cashmere scarves — soft, warm and light. 90 × 90 cm. 22 colours and prints. 205,000 UZS.",
+      "details": "Yevropa kashemir ro‘mollari — yumshoq, issiq va yengil, qish mavsumi uchun nafis tanlov.\n\nTo‘plamda 22 xil rang va naqsh bor: harfli naqshlar, to‘rli naqsh, no‘xatli, chiziqli, mayda va katta naqshli printlar. Har bir rangni tanlab, rasmini ko‘ring.\n\nO‘lchami 90 × 90 sm. Narxi — 205 000 so‘m.",
+      "details_ru": "Европейские кашемировые платки — мягкие, тёплые и лёгкие, изящный выбор для зимы.\n\nВ коллекции 22 расцветки: буквенные узоры, сетка, горошек, полоски, мелкие и крупные принты. Выберите расцветку, чтобы посмотреть фото.\n\nРазмер 90 × 90 см. Цена — 205 000 сум.",
+      "details_en": "European cashmere scarves — soft, warm and light, an elegant choice for winter.\n\nThe collection has 22 colours and prints: lettering, lattice, polka dots, stripes, small and large prints. Pick a colour to see its photos.\n\nSize 90 × 90 cm. Price — 205,000 UZS.",
       "care": "",
       "care_ru": "",
       "care_en": "",
@@ -3938,6 +3938,105 @@
             "images/yevro-kashemir-20.jpg"
           ],
           "swatch": "images/yevro-kashemir-20-print.jpg"
+        },
+        {
+          "name": "№15 Bordo-jigarrang, monogramma",
+          "name_ru": "№15 Бордово-коричневый, монограмма",
+          "name_en": "No.15 Burgundy-brown, monogram",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/yevro-kashemir-21.jpg",
+            "images/yevro-kashemir-22.jpg"
+          ],
+          "swatch": "images/yevro-kashemir-21-print.jpg"
+        },
+        {
+          "name": "№16 Sariq, monogramma",
+          "name_ru": "№16 Жёлтый, монограмма",
+          "name_en": "No.16 Yellow, monogram",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/yevro-kashemir-23.jpg",
+            "images/yevro-kashemir-24.jpg"
+          ],
+          "swatch": "images/yevro-kashemir-23-print.jpg"
+        },
+        {
+          "name": "№17 Oq-bordo, chiziqli naqsh",
+          "name_ru": "№17 Бело-бордовый, узор в полоску",
+          "name_en": "No.17 White-burgundy, striped pattern",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/yevro-kashemir-25.jpg"
+          ],
+          "swatch": "images/yevro-kashemir-25-print.jpg"
+        },
+        {
+          "name": "№18 Kulrang, chiziqli naqsh",
+          "name_ru": "№18 Серый, узор в полоску",
+          "name_en": "No.18 Grey, striped pattern",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/yevro-kashemir-26.jpg"
+          ],
+          "swatch": "images/yevro-kashemir-26-print.jpg"
+        },
+        {
+          "name": "№19 Bordo, mayda naqshli",
+          "name_ru": "№19 Бордовый, мелкий узор",
+          "name_en": "No.19 Burgundy, small pattern",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/yevro-kashemir-27.jpg",
+            "images/yevro-kashemir-28.jpg"
+          ],
+          "swatch": "images/yevro-kashemir-27-print.jpg"
+        },
+        {
+          "name": "№20 To‘q ko‘k, mayda naqshli",
+          "name_ru": "№20 Тёмно-синий, мелкий узор",
+          "name_en": "No.20 Navy, small pattern",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/yevro-kashemir-29.jpg"
+          ],
+          "swatch": "images/yevro-kashemir-29-print.jpg"
+        },
+        {
+          "name": "№21 Kulrang, mayda naqshli",
+          "name_ru": "№21 Серый, мелкий узор",
+          "name_en": "No.21 Grey, small pattern",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/yevro-kashemir-30.jpg"
+          ],
+          "swatch": "images/yevro-kashemir-30-print.jpg"
+        },
+        {
+          "name": "№22 Jigarrang, mayda naqshli",
+          "name_ru": "№22 Коричневый, мелкий узор",
+          "name_en": "No.22 Brown, small pattern",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/yevro-kashemir-31.jpg"
+          ],
+          "swatch": "images/yevro-kashemir-31-print.jpg"
         }
       ]
     },
