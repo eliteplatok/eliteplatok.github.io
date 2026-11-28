@@ -3719,9 +3719,7 @@
       "name": "Yevropa kashemir ro‘mollar",
       "name_ru": "Европейские кашемировые платки",
       "name_en": "European Cashmere Scarves",
-      "images": [
-        "images/yevro-kashemir.jpg"
-      ],
+      "images": [],
       "cover": "",
       "size": "",
       "size_ru": "",
@@ -3732,12 +3730,12 @@
       "color": "",
       "color_ru": "",
       "color_en": "",
-      "description": "Yevropa kashemir ro‘mollari — 205 000 so‘m. Suratlar tez orada; ranglarni Instagramdagi videoda ko‘rib tanlang.",
-      "description_ru": "Европейские кашемировые платки — 205 000 сум. Фото скоро; выберите расцветку по видео в Instagram.",
-      "description_en": "European cashmere scarves — 205,000 UZS. Photos coming soon; choose a colour from our Instagram video.",
-      "details": "Yevropa kashemir ro‘mollari — yumshoq, issiq va yengil, qish mavsumi uchun nafis tanlov.\n\nSuratlar hali saytga joylanmagan: barcha ranglarni Instagramdagi videoda ko‘ring va tanlaganingizni buyurtmada yozing yoki menejerga yuboring.\n\nNarxi — 205 000 so‘m.",
-      "details_ru": "Европейские кашемировые платки — мягкие, тёплые и лёгкие, изысканный выбор на зиму.\n\nФото ещё не загружены на сайт: посмотрите все расцветки в видео в Instagram и укажите выбранную в заказе или напишите менеджеру.\n\nЦена — 205 000 сум.",
-      "details_en": "European cashmere scarves — soft, warm and light, an elegant choice for winter.\n\nPhotos are not on the site yet: see all colours in our Instagram video and mention your choice in the order or message our manager.\n\nPrice — 205,000 UZS.",
+      "description": "Yevropa kashemir ro‘mollari — yumshoq, issiq va yengil. 14 xil rang va naqsh. 205 000 so‘m.",
+      "description_ru": "Европейские кашемировые платки — мягкие, тёплые и лёгкие. 14 расцветок. 205 000 сум.",
+      "description_en": "European cashmere scarves — soft, warm and light. 14 colours and prints. 205,000 UZS.",
+      "details": "Yevropa kashemir ro‘mollari — yumshoq, issiq va yengil, qish mavsumi uchun nafis tanlov.\n\nTo‘plamda 14 xil rang va naqsh bor: harfli naqshlar, to‘rli naqsh, no‘xatli va katta naqshli printlar. Har bir rangni tanlab, rasmini ko‘ring.\n\nNarxi — 205 000 so‘m.",
+      "details_ru": "Европейские кашемировые платки — мягкие, тёплые и лёгкие, изящный выбор для зимы.\n\nВ коллекции 14 расцветок: буквенные узоры, сетка, горошек и крупные принты. Выберите расцветку, чтобы посмотреть фото.\n\nЦена — 205 000 сум.",
+      "details_en": "European cashmere scarves — soft, warm and light, an elegant choice for winter.\n\nThe collection has 14 colours and prints: lettering, lattice, polka dots and large prints. Pick a colour to see its photos.\n\nPrice — 205,000 UZS.",
       "care": "",
       "care_ru": "",
       "care_en": "",
@@ -3766,7 +3764,182 @@
       "tags": "",
       "ig_video": "https://www.instagram.com/reel/DgE37inMnUo/",
       "sold_week": 8,
-      "variants": []
+      "variants": [
+        {
+          "name": "№1 Kulrang-sariq, to‘rli naqsh",
+          "name_ru": "№1 Серо-жёлтый, сетчатый узор",
+          "name_en": "No.1 Grey-yellow, lattice pattern",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/yevro-kashemir-1.jpg"
+          ],
+          "swatch": "images/yevro-kashemir-1-print.jpg"
+        },
+        {
+          "name": "№2 Kulrang-sariq, mayda monogramma",
+          "name_ru": "№2 Серо-жёлтый, мелкая монограмма",
+          "name_en": "No.2 Grey-yellow, small monogram",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/yevro-kashemir-2.jpg"
+          ],
+          "swatch": "images/yevro-kashemir-2-print.jpg"
+        },
+        {
+          "name": "№3 Bej, harfli naqsh",
+          "name_ru": "№3 Бежевый, буквенный узор",
+          "name_en": "No.3 Beige, lettering print",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/yevro-kashemir-3.jpg",
+            "images/yevro-kashemir-4.jpg"
+          ],
+          "swatch": "images/yevro-kashemir-3-print.jpg"
+        },
+        {
+          "name": "№4 Bordo-oq, no‘xatli",
+          "name_ru": "№4 Бордово-белый, в горошек",
+          "name_en": "No.4 Burgundy-white, polka dots",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/yevro-kashemir-5.jpg"
+          ],
+          "swatch": "images/yevro-kashemir-5-print.jpg"
+        },
+        {
+          "name": "№5 Och bej, harfli naqsh",
+          "name_ru": "№5 Светло-бежевый, буквенный узор",
+          "name_en": "No.5 Light beige, lettering print",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/yevro-kashemir-6.jpg",
+            "images/yevro-kashemir-7.jpg"
+          ],
+          "swatch": "images/yevro-kashemir-6-print.jpg"
+        },
+        {
+          "name": "№6 Sariq-jigarrang, katta naqshli",
+          "name_ru": "№6 Жёлто-коричневый, крупный узор",
+          "name_en": "No.6 Yellow-brown, large pattern",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/yevro-kashemir-8.jpg"
+          ],
+          "swatch": "images/yevro-kashemir-8-print.jpg"
+        },
+        {
+          "name": "№7 Kulrang-qora, harfli naqsh",
+          "name_ru": "№7 Серо-чёрный, буквенный узор",
+          "name_en": "No.7 Grey-black, lettering print",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/yevro-kashemir-9.jpg",
+            "images/yevro-kashemir-10.jpg"
+          ],
+          "swatch": "images/yevro-kashemir-9-print.jpg"
+        },
+        {
+          "name": "№8 To‘q jigarrang, harfli naqsh",
+          "name_ru": "№8 Тёмно-коричневый, буквенный узор",
+          "name_en": "No.8 Dark brown, lettering print",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/yevro-kashemir-11.jpg",
+            "images/yevro-kashemir-12.jpg"
+          ],
+          "swatch": "images/yevro-kashemir-11-print.jpg"
+        },
+        {
+          "name": "№9 Kulrang-jigarrang, yozuvli naqsh",
+          "name_ru": "№9 Серо-коричневый, узор с надписями",
+          "name_en": "No.9 Taupe, script print",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/yevro-kashemir-13.jpg"
+          ],
+          "swatch": "images/yevro-kashemir-13-print.jpg"
+        },
+        {
+          "name": "№10 Qora-jigarrang, harfli naqsh",
+          "name_ru": "№10 Чёрно-коричневый, буквенный узор",
+          "name_en": "No.10 Black-brown, lettering print",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/yevro-kashemir-14.jpg",
+            "images/yevro-kashemir-15.jpg"
+          ],
+          "swatch": "images/yevro-kashemir-14-print.jpg"
+        },
+        {
+          "name": "№11 Kulrang, harfli naqsh",
+          "name_ru": "№11 Серый, буквенный узор",
+          "name_en": "No.11 Grey, lettering print",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/yevro-kashemir-16.jpg",
+            "images/yevro-kashemir-17.jpg"
+          ],
+          "swatch": "images/yevro-kashemir-16-print.jpg"
+        },
+        {
+          "name": "№12 Och kulrang, katta harfli",
+          "name_ru": "№12 Светло-серый, крупные буквы",
+          "name_en": "No.12 Light grey, large letters",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/yevro-kashemir-18.jpg"
+          ],
+          "swatch": "images/yevro-kashemir-18-print.jpg"
+        },
+        {
+          "name": "№13 Karamel, katta harfli",
+          "name_ru": "№13 Карамельный, крупные буквы",
+          "name_en": "No.13 Caramel, large letters",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/yevro-kashemir-19.jpg"
+          ],
+          "swatch": "images/yevro-kashemir-19-print.jpg"
+        },
+        {
+          "name": "№14 Kulrang-havorang, katta harfli",
+          "name_ru": "№14 Серо-голубой, крупные буквы",
+          "name_en": "No.14 Grey-blue, large letters",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/yevro-kashemir-20.jpg"
+          ],
+          "swatch": "images/yevro-kashemir-20-print.jpg"
+        }
+      ]
     },
     {
       "name": "Bir rangli ro‘mollar",
