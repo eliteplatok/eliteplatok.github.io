@@ -4011,9 +4011,7 @@
       "name": "Turkiya jatka ro‘mollar",
       "name_ru": "Платки из турецкой жатки",
       "name_en": "Turkish Jatka Scarves",
-      "images": [
-        "images/turkiya-jatka.jpg"
-      ],
+      "images": [],
       "cover": "",
       "size": "110 × 110 sm",
       "size_ru": "110 × 110 см",
@@ -4021,15 +4019,15 @@
       "material": "Jatka (Turkiya)",
       "material_ru": "Жатка (Турция)",
       "material_en": "Jatka (Turkey)",
-      "color": "",
-      "color_ru": "",
-      "color_en": "",
+      "color": "13 xil rang",
+      "color_ru": "13 цветов",
+      "color_en": "13 colours",
       "description": "Turkiya jatka ro‘mollar — do‘konimizning eng ko‘p sotiladigan ro‘mollaridan. 110 × 110 sm. Donasi 45 000 so‘m, 3 tasi 100 000 so‘m.",
       "description_ru": "Платки из турецкой жатки — один из хитов нашего магазина. 110 × 110 см. 45 000 сум, 3 шт. 100 000 сум.",
       "description_en": "Turkish jatka scarves — one of our best sellers. 110 × 110 cm. 45,000 UZS each, 3 for 100,000 UZS.",
-      "details": "Turkiya jatka ro‘mollar — do‘konimizning eng ko‘p sotiladigan ro‘mollaridan biri.\n\nO‘lchami 110 × 110 sm. Donasi 45 000 so‘m, istalgan 3 tasi — 100 000 so‘m (maxsus narx savatda o‘zi hisoblanadi).\n\nRanglarini bilish uchun Telegram yoki Instagram orqali yozing — suratlar tez orada saytga qo‘shiladi.",
-      "details_ru": "Платки из турецкой жатки — один из самых продаваемых платков в нашем магазине.\n\nРазмер 110 × 110 см. Цена 45 000 сум, любые 3 — 100 000 сум (специальная цена считается в корзине автоматически).\n\nЧтобы узнать расцветки, напишите в Telegram или Instagram — фото скоро появятся на сайте.",
-      "details_en": "Turkish jatka scarves — one of the best sellers in our shop.\n\n110 × 110 cm. 45,000 UZS each, any 3 for 100,000 UZS (the special price is applied in the cart automatically).\n\nMessage us on Telegram or Instagram for the colours — photos will be added to the site soon.",
+      "details": "Turkiya jatka ro‘mollar — do‘konimizning eng ko‘p sotiladigan ro‘mollaridan biri.\n\nO‘lchami 110 × 110 sm. Donasi 45 000 so‘m, istalgan 3 tasi — 100 000 so‘m (maxsus narx savatda o‘zi hisoblanadi).\n\nTo‘plamda 13 xil rang bor — har bir rangni tanlab, rasmini ko‘ring.",
+      "details_ru": "Платки из турецкой жатки — один из самых продаваемых платков в нашем магазине.\n\nРазмер 110 × 110 см. Цена 45 000 сум, любые 3 — 100 000 сум (специальная цена считается в корзине автоматически).\n\nВ коллекции 13 цветов — выберите цвет, чтобы посмотреть фото.",
+      "details_en": "Turkish jatka scarves — one of the best sellers in our shop.\n\n110 × 110 cm. 45,000 UZS each, any 3 for 100,000 UZS (the special price is applied in the cart automatically).\n\nThe collection has 13 colours — pick one to see its photo.",
       "care": "",
       "care_ru": "",
       "care_en": "",
@@ -4058,7 +4056,164 @@
       "tags": "",
       "ig_video": "",
       "sold_week": 2,
-      "variants": []
+      "variants": [
+        {
+          "name": "№1 Bordo",
+          "name_ru": "№1 Бордовый",
+          "name_en": "No.1 Burgundy",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-1.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-1-print.jpg"
+        },
+        {
+          "name": "№2 Qizil",
+          "name_ru": "№2 Красный",
+          "name_en": "No.2 Red",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-2.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-2-print.jpg"
+        },
+        {
+          "name": "№3 Malina rang",
+          "name_ru": "№3 Малиновый",
+          "name_en": "No.3 Raspberry",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-3.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-3-print.jpg"
+        },
+        {
+          "name": "№4 Binafsha",
+          "name_ru": "№4 Фиолетовый",
+          "name_en": "No.4 Purple",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-4.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-4-print.jpg"
+        },
+        {
+          "name": "№5 Xantal rang",
+          "name_ru": "№5 Горчичный",
+          "name_en": "No.5 Mustard",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-5.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-5-print.jpg"
+        },
+        {
+          "name": "№6 Karamel",
+          "name_ru": "№6 Карамельный",
+          "name_en": "No.6 Caramel",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-6.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-6-print.jpg"
+        },
+        {
+          "name": "№7 Kakao",
+          "name_ru": "№7 Какао",
+          "name_en": "No.7 Cocoa",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-7.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-7-print.jpg"
+        },
+        {
+          "name": "№8 Oq",
+          "name_ru": "№8 Белый",
+          "name_en": "No.8 White",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-8.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-8-print.jpg"
+        },
+        {
+          "name": "№9 Sutrang",
+          "name_ru": "№9 Молочный",
+          "name_en": "No.9 Ivory",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-9.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-9-print.jpg"
+        },
+        {
+          "name": "№10 Pudra",
+          "name_ru": "№10 Пудровый",
+          "name_en": "No.10 Powder",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-10.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-10-print.jpg"
+        },
+        {
+          "name": "№11 Och kulrang-pushti",
+          "name_ru": "№11 Светлый серо-розовый",
+          "name_en": "No.11 Light grey-pink",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-11.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-11-print.jpg"
+        },
+        {
+          "name": "№12 Kulrang-lilak",
+          "name_ru": "№12 Серо-сиреневый",
+          "name_en": "No.12 Grey-lilac",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-12.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-12-print.jpg"
+        },
+        {
+          "name": "№13 Lilak-pushti",
+          "name_ru": "№13 Сиренево-розовый",
+          "name_en": "No.13 Lilac-pink",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-13.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-13-print.jpg"
+        }
+      ]
     },
     {
       "name": "Yevropa kashemir ro‘mollar",
@@ -6105,22 +6260,22 @@
       "name_ru": "Платок из органзы",
       "name_en": "Organza scarf",
       "images": [],
-      "cover": "images/organza.jpg",
+      "cover": "",
       "size": "100 × 100 sm",
       "size_ru": "100 × 100 см",
       "size_en": "100 × 100 cm",
       "material": "Organza (Turkiya)",
       "material_ru": "Органза (Турция)",
       "material_en": "Organza (Turkey)",
-      "color": "Oq, jigarrang, kulrang, sutrang, zumrad",
-      "color_ru": "Белый, коричневый, серый, молочный, изумрудный",
-      "color_en": "White, brown, grey, milky white, emerald",
+      "color": "To‘q ko‘k, qora, oq, oltin rang, bordo, to‘q jigarrang, bej",
+      "color_ru": "Тёмно-синий, чёрный, белый, золотистый, бордовый, тёмно-коричневый, бежевый",
+      "color_en": "Navy, black, white, gold, burgundy, dark brown, beige",
       "description": "Yengil, havodor va nozik jilo — obrazga nafislik qo‘shadi.",
       "description_ru": "Лёгкий, воздушный, с нежным блеском — добавляет образу изящества.",
       "description_en": "Light, airy, with a delicate sheen — adds elegance to your look.",
-      "details": "Organza — yengil, havo o‘tkazuvchan va nozik jiloli mato. Ro‘mol shaklini yaxshi ushlaydi, boshda hajmli va chiroyli turadi. Oq, jigarrang, qora va kulrang ranglari har qanday libos bilan oson moslashadi.\n\nIssiq kunlarda ham qulay, bayram va kundalik obrazlar uchun birdek mos.",
-      "details_ru": "Органза — лёгкая, воздухопроницаемая ткань с нежным блеском. Платок хорошо держит форму, на голове выглядит объёмно и красиво. Белый, коричневый, чёрный и серый цвета легко сочетаются с любой одеждой.\n\nУдобен даже в жаркие дни, одинаково подходит для праздничных и повседневных образов.",
-      "details_en": "Organza is a light, breathable fabric with a delicate sheen. The scarf holds its shape well and looks voluminous and beautiful. White, brown, black and grey pair easily with any outfit.\n\nComfortable even on hot days, equally suited to festive and everyday looks.",
+      "details": "Organza — yengil, havo o‘tkazuvchan va nozik jiloli mato. Ro‘mol shaklini yaxshi ushlaydi, boshda hajmli va chiroyli turadi. To‘q ko‘k, qora, oq, oltin rang, bordo, to‘q jigarrang va bej — 7 xil rangi har qanday libos bilan oson moslashadi.\n\nIssiq kunlarda ham qulay, bayram va kundalik obrazlar uchun birdek mos.",
+      "details_ru": "Органза — лёгкая, воздухопроницаемая ткань с нежным блеском. Платок хорошо держит форму, на голове выглядит объёмно и красиво. 7 цветов — тёмно-синий, чёрный, белый, золотистый, бордовый, тёмно-коричневый и бежевый — легко сочетаются с любой одеждой.\n\nУдобен даже в жаркие дни, одинаково подходит для праздничных и повседневных образов.",
+      "details_en": "Organza is a light, breathable fabric with a delicate sheen. The scarf holds its shape well and looks voluminous and beautiful. Seven colours — navy, black, white, gold, burgundy, dark brown and beige — pair easily with any outfit.\n\nComfortable even on hot days, equally suited to festive and everyday looks.",
       "care": "Sovuq suvda qo‘lda yuving. Siqmang. Past haroratda, mato orqali dazmollang.",
       "care_ru": "Стирать вручную в холодной воде. Не отжимать. Гладить через ткань при низкой температуре.",
       "care_en": "Hand wash in cold water. Do not wring. Iron through a cloth at low temperature.",
@@ -6142,28 +6297,93 @@
       "promo_group": "",
       "variants": [
         {
+          "name": "To‘q ko‘k",
+          "name_ru": "Тёмно-синий",
+          "name_en": "Navy",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/organza-n1.jpg",
+            "images/organza-n8.jpg"
+          ],
+          "swatch": "images/organza-n1-print.jpg"
+        },
+        {
+          "name": "Qora",
+          "name_ru": "Чёрный",
+          "name_en": "Black",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/organza-n2.jpg"
+          ],
+          "swatch": "images/organza-n2-print.jpg"
+        },
+        {
           "name": "Oq",
           "name_ru": "Белый",
           "name_en": "White",
-          "hex": "#e0e3dc",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
           "images": [
+            "images/organza-n3.jpg",
             "images/organza-yangi-1.jpg",
             "images/organza-yangi-3.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "swatch": "images/organza-n3-print.jpg"
         },
         {
-          "name": "Jigarrang",
-          "name_ru": "Коричневый",
-          "name_en": "Brown",
-          "hex": "#986454",
+          "name": "Oltin rang",
+          "name_ru": "Золотистый",
+          "name_en": "Gold",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
           "images": [
+            "images/organza-n4.jpg"
+          ],
+          "swatch": "images/organza-n4-print.jpg"
+        },
+        {
+          "name": "Bordo",
+          "name_ru": "Бордовый",
+          "name_en": "Burgundy",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/organza-n5.jpg"
+          ],
+          "swatch": "images/organza-n5-print.jpg"
+        },
+        {
+          "name": "To‘q jigarrang",
+          "name_ru": "Тёмно-коричневый",
+          "name_en": "Dark brown",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/organza-n6.jpg",
             "images/organza-yangi-2.jpg",
             "images/organza-yangi-4.jpg"
           ],
+          "swatch": "images/organza-n6-print.jpg"
+        },
+        {
+          "name": "Bej",
+          "name_ru": "Бежевый",
+          "name_en": "Beige",
+          "hex": "",
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "images": [
+            "images/organza-n7.jpg"
+          ],
+          "swatch": "images/organza-n7-print.jpg"
         }
       ],
       "price_ru": "90 000 сум",
