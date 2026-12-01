@@ -1282,18 +1282,6 @@
           "swatch": "images/paxta-ipak-1-print.jpg"
         },
         {
-          "name": "Oq, jigarrang lolali",
-          "name_ru": "Белый, коричневые тюльпаны",
-          "name_en": "White, brown tulips",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/ozbek-ipagi-15.jpg"
-          ],
-          "swatch": "images/ozbek-ipagi-15-print.jpg"
-        },
-        {
           "name": "Oq, jigarrang lolali, bej hoshiya",
           "name_ru": "Белый, коричневые тюльпаны, бежевая кайма",
           "name_en": "White, brown tulips, beige border",
@@ -1352,6 +1340,18 @@
             "images/paxta-ipak-2.jpg"
           ],
           "swatch": "images/paxta-ipak-2-print.jpg"
+        },
+        {
+          "name": "Qora, oq pion gulli",
+          "name_ru": "Чёрный с белыми пионами",
+          "name_en": "Black with white peonies",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/bodom-sholk-n2.jpg"
+          ],
+          "swatch": "images/bodom-sholk-n2-print.jpg"
         },
         {
           "name": "Pushti",
@@ -1920,15 +1920,15 @@
       "material": "Sholk va paxta (kotton) aralashmasi",
       "material_ru": "Смесь шёлка и хлопка",
       "material_en": "Silk and cotton blend",
-      "color": "Bodom (paisley) va gulli naqshlar — 7 xil",
-      "color_ru": "Пейсли и цветы — 7 принтов",
-      "color_en": "Paisley and floral — 7 designs",
+      "color": "Bodom (paisley) naqshlar — 6 xil",
+      "color_ru": "Пейсли — 6 принтов",
+      "color_en": "Paisley — 6 designs",
       "description": "Bodom sholk ro‘mollar: sholk va kotton aralashmasi, mayin va yumshoq, boshda sirpanmaydi. Donasi 75 000 so‘m, 3 tasi 100 000 so‘m.",
       "description_ru": "Платки «Бодом»: смесь шёлка и хлопка, нежные и мягкие, не скользят на голове. 75 000 сум, 3 шт. 100 000 сум.",
       "description_en": "Bodom silk scarves: a silk and cotton blend, soft and gentle, they don't slip on the head. 75,000 UZS each, 3 for 100,000 UZS.",
-      "details": "Bodom sholk ro‘mollar — sholk va kotton aralashmasidan tayyorlangan yuqori sifatli ro‘mollar. Mato mayin va yumshoq, ammo boshda sirpanmaydi — kun bo‘yi joyida turadi.\n\nKolleksiyada klassik bodom (paisley) va gulli naqshlar — 7 xil. Har bir printni tanlab, rasmini ko‘ring.\n\nDonasi 75 000 so‘m, istalgan 3 tasi — 100 000 so‘m (maxsus narx savatda o‘zi hisoblanadi).",
-      "details_ru": "Платки «Бодом» — качественные платки из смеси шёлка и хлопка. Ткань нежная и мягкая, но не скользит на голове — держится весь день.\n\nВ коллекции классический пейсли и цветочный принт — 7 вариантов. Выберите принт, чтобы посмотреть фото.\n\nЦена 75 000 сум, любые 3 — 100 000 сум (специальная цена считается в корзине автоматически).",
-      "details_en": "Bodom silk scarves — high-quality scarves made from a silk and cotton blend. The fabric is soft and gentle, yet doesn't slip on the head — it stays in place all day.\n\nThe collection has classic paisley and floral — 7 designs. Pick a print to see its photo.\n\n75,000 UZS each, any 3 for 100,000 UZS (the special price is applied in the cart automatically).",
+      "details": "Bodom sholk ro‘mollar — sholk va kotton aralashmasidan tayyorlangan yuqori sifatli ro‘mollar. Mato mayin va yumshoq, ammo boshda sirpanmaydi — kun bo‘yi joyida turadi.\n\nKolleksiyada klassik bodom (paisley) naqshlar — 6 xil. Har bir printni tanlab, rasmini ko‘ring.\n\nDonasi 75 000 so‘m, istalgan 3 tasi — 100 000 so‘m (maxsus narx savatda o‘zi hisoblanadi).",
+      "details_ru": "Платки «Бодом» — качественные платки из смеси шёлка и хлопка. Ткань нежная и мягкая, но не скользит на голове — держится весь день.\n\nВ коллекции классический пейсли — 6 вариантов. Выберите принт, чтобы посмотреть фото.\n\nЦена 75 000 сум, любые 3 — 100 000 сум (специальная цена считается в корзине автоматически).",
+      "details_en": "Bodom silk scarves — high-quality scarves made from a silk and cotton blend. The fabric is soft and gentle, yet doesn't slip on the head — it stays in place all day.\n\nThe collection has classic paisley — 6 designs. Pick a print to see its photo.\n\n75,000 UZS each, any 3 for 100,000 UZS (the special price is applied in the cart automatically).",
       "care": "30°C da qo‘lda yuving. Siqmang, soyada quriting. Past haroratda, mato orqali dazmollang.",
       "care_ru": "Стирать вручную при 30°C. Не отжимать, сушить в тени. Гладить через ткань при низкой температуре.",
       "care_en": "Hand wash at 30°C. Do not wring, dry in the shade. Iron through a cloth at low temperature.",
@@ -2022,18 +2022,6 @@
             "images/bodom-sholk-5.jpg"
           ],
           "swatch": "images/bodom-sholk-5-print.jpg"
-        },
-        {
-          "name": "Qora, oq atirgulli",
-          "name_ru": "Чёрный с белыми розами",
-          "name_en": "Black with white roses",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/bodom-sholk-n2.jpg"
-          ],
-          "swatch": "images/bodom-sholk-n2-print.jpg"
         }
       ],
       "price_ru": "75 000 сум",
