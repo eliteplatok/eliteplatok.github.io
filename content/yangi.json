@@ -5149,6 +5149,177 @@
       "sold_week": 8
     },
     {
+      "name": "Jakkard sholk ro‘mollar",
+      "name_ru": "Платки из жаккардового шёлка",
+      "name_en": "Jacquard Silk Scarves",
+      "images": [],
+      "cover": "",
+      "size": "90 × 90 sm",
+      "size_ru": "90 × 90 см",
+      "size_en": "90 × 90 cm",
+      "material": "Dubay sholk jakkard",
+      "material_ru": "Дубайский шёлковый жаккард",
+      "material_en": "Dubai silk jacquard",
+      "color": "10 xil rang",
+      "color_ru": "10 цветов",
+      "color_en": "10 colours",
+      "description": "Dubay sholk jakkard matosidan ro‘mol, 90 × 90 sm. 10 xil rang.",
+      "description_ru": "Платок из дубайского шёлкового жаккарда, 90 × 90 см. 10 цветов.",
+      "description_en": "A scarf in Dubai silk jacquard, 90 × 90 cm. 10 colours.",
+      "details": "Jakkard sholk ro‘mollar Dubay sholk jakkard matosidan. O‘lchami 90 × 90 sm. Narxi 120 000 so‘m.\n\nTo‘plamda 10 xil rang bor: matoga gulli jakkard naqsh to‘qilgan. Har bir rangni tanlab, rasmini ko‘ring.",
+      "details_ru": "Платки из дубайского шёлкового жаккарда. Размер 90 × 90 см. Цена 120 000 сум.\n\nВ коллекции 10 цветов с вытканным цветочным жаккардовым узором. Выберите цвет, чтобы посмотреть фото.",
+      "details_en": "Scarves in Dubai silk jacquard. Size 90 × 90 cm. Price 120,000 UZS.\n\n10 colours with a woven floral jacquard pattern. Pick a colour to see its photo.",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "120 000 so‘m",
+      "price_ru": "120 000 сум",
+      "price_en": "120,000 UZS",
+      "price_note": "",
+      "price_note_ru": "",
+      "price_note_en": "",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 120000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "Dubay sholki",
+      "badge_ru": "Дубайский шёлк",
+      "badge_en": "Dubai silk",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "printli",
+      "sold_week": 2,
+      "variants": [
+        {
+          "name": "№1 Och yashil",
+          "name_ru": "№1 Светло-зелёный",
+          "name_en": "№1 Sage green",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/jakkard-sholk-1.jpg"
+          ],
+          "swatch": "images/jakkard-sholk-1-print.jpg"
+        },
+        {
+          "name": "№2 Bej",
+          "name_ru": "№2 Бежевый",
+          "name_en": "№2 Beige",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/jakkard-sholk-2.jpg"
+          ],
+          "swatch": "images/jakkard-sholk-2-print.jpg"
+        },
+        {
+          "name": "№3 Jigarrang",
+          "name_ru": "№3 Коричневый",
+          "name_en": "№3 Brown",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/jakkard-sholk-3.jpg"
+          ],
+          "swatch": "images/jakkard-sholk-3-print.jpg"
+        },
+        {
+          "name": "№4 To‘q kulrang",
+          "name_ru": "№4 Тёмно-серый",
+          "name_en": "№4 Dark grey",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/jakkard-sholk-4.jpg"
+          ],
+          "swatch": "images/jakkard-sholk-4-print.jpg"
+        },
+        {
+          "name": "№5 Kulrang-lilak",
+          "name_ru": "№5 Серо-лиловый",
+          "name_en": "№5 Grey-lilac",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/jakkard-sholk-5.jpg"
+          ],
+          "swatch": "images/jakkard-sholk-5-print.jpg"
+        },
+        {
+          "name": "№6 Pushti",
+          "name_ru": "№6 Розовый",
+          "name_en": "№6 Pink",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/jakkard-sholk-6.jpg"
+          ],
+          "swatch": "images/jakkard-sholk-6-print.jpg"
+        },
+        {
+          "name": "№7 Ko‘k",
+          "name_ru": "№7 Голубой",
+          "name_en": "№7 Blue",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/jakkard-sholk-7.jpg"
+          ],
+          "swatch": "images/jakkard-sholk-7-print.jpg"
+        },
+        {
+          "name": "№8 Lilak-pushti",
+          "name_ru": "№8 Лилово-розовый",
+          "name_en": "№8 Lilac-pink",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/jakkard-sholk-8.jpg"
+          ],
+          "swatch": "images/jakkard-sholk-8-print.jpg"
+        },
+        {
+          "name": "№9 Oq",
+          "name_ru": "№9 Белый",
+          "name_en": "№9 White",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/jakkard-sholk-9.jpg"
+          ],
+          "swatch": "images/jakkard-sholk-9-print.jpg"
+        },
+        {
+          "name": "№10 Oq, lilak tusli",
+          "name_ru": "№10 Белый с лиловым оттенком",
+          "name_en": "№10 White with a lilac tint",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/jakkard-sholk-10.jpg"
+          ],
+          "swatch": "images/jakkard-sholk-10-print.jpg"
+        }
+      ]
+    },
+    {
       "name": "«ADEL» namozlik",
       "name_ru": "Намазлык «ADEL»",
       "name_en": "“ADEL” prayer set",
@@ -5889,177 +6060,6 @@
       ],
       "ig_video": "https://www.instagram.com/reel/DfzEIi8MZAW/",
       "sold_week": 11
-    },
-    {
-      "name": "Jakkard sholk ro‘mollar",
-      "name_ru": "Платки из жаккардового шёлка",
-      "name_en": "Jacquard Silk Scarves",
-      "images": [],
-      "cover": "",
-      "size": "90 × 90 sm",
-      "size_ru": "90 × 90 см",
-      "size_en": "90 × 90 cm",
-      "material": "Dubay sholk jakkard",
-      "material_ru": "Дубайский шёлковый жаккард",
-      "material_en": "Dubai silk jacquard",
-      "color": "10 xil rang",
-      "color_ru": "10 цветов",
-      "color_en": "10 colours",
-      "description": "Dubay sholk jakkard matosidan ro‘mol, 90 × 90 sm. 10 xil rang.",
-      "description_ru": "Платок из дубайского шёлкового жаккарда, 90 × 90 см. 10 цветов.",
-      "description_en": "A scarf in Dubai silk jacquard, 90 × 90 cm. 10 colours.",
-      "details": "Jakkard sholk ro‘mollar Dubay sholk jakkard matosidan. O‘lchami 90 × 90 sm. Narxi 120 000 so‘m.\n\nTo‘plamda 10 xil rang bor: matoga gulli jakkard naqsh to‘qilgan. Har bir rangni tanlab, rasmini ko‘ring.",
-      "details_ru": "Платки из дубайского шёлкового жаккарда. Размер 90 × 90 см. Цена 120 000 сум.\n\nВ коллекции 10 цветов с вытканным цветочным жаккардовым узором. Выберите цвет, чтобы посмотреть фото.",
-      "details_en": "Scarves in Dubai silk jacquard. Size 90 × 90 cm. Price 120,000 UZS.\n\n10 colours with a woven floral jacquard pattern. Pick a colour to see its photo.",
-      "care": "",
-      "care_ru": "",
-      "care_en": "",
-      "price": "120 000 so‘m",
-      "price_ru": "120 000 сум",
-      "price_en": "120,000 UZS",
-      "price_note": "",
-      "price_note_ru": "",
-      "price_note_en": "",
-      "old_price": "",
-      "old_price_ru": "",
-      "old_price_en": "",
-      "price_number": 120000,
-      "price_usd": 0,
-      "promo3": false,
-      "promo_qty": 0,
-      "promo_total": 0,
-      "promo_usd": 0,
-      "promo_group": "",
-      "badge": "Dubay sholki",
-      "badge_ru": "Дубайский шёлк",
-      "badge_en": "Dubai silk",
-      "is_new": true,
-      "sold_out": false,
-      "sold_photos": "",
-      "tags": "printli",
-      "sold_week": 2,
-      "variants": [
-        {
-          "name": "№1 Och yashil",
-          "name_ru": "№1 Светло-зелёный",
-          "name_en": "№1 Sage green",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/jakkard-sholk-1.jpg"
-          ],
-          "swatch": "images/jakkard-sholk-1-print.jpg"
-        },
-        {
-          "name": "№2 Bej",
-          "name_ru": "№2 Бежевый",
-          "name_en": "№2 Beige",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/jakkard-sholk-2.jpg"
-          ],
-          "swatch": "images/jakkard-sholk-2-print.jpg"
-        },
-        {
-          "name": "№3 Jigarrang",
-          "name_ru": "№3 Коричневый",
-          "name_en": "№3 Brown",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/jakkard-sholk-3.jpg"
-          ],
-          "swatch": "images/jakkard-sholk-3-print.jpg"
-        },
-        {
-          "name": "№4 To‘q kulrang",
-          "name_ru": "№4 Тёмно-серый",
-          "name_en": "№4 Dark grey",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/jakkard-sholk-4.jpg"
-          ],
-          "swatch": "images/jakkard-sholk-4-print.jpg"
-        },
-        {
-          "name": "№5 Kulrang-lilak",
-          "name_ru": "№5 Серо-лиловый",
-          "name_en": "№5 Grey-lilac",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/jakkard-sholk-5.jpg"
-          ],
-          "swatch": "images/jakkard-sholk-5-print.jpg"
-        },
-        {
-          "name": "№6 Pushti",
-          "name_ru": "№6 Розовый",
-          "name_en": "№6 Pink",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/jakkard-sholk-6.jpg"
-          ],
-          "swatch": "images/jakkard-sholk-6-print.jpg"
-        },
-        {
-          "name": "№7 Ko‘k",
-          "name_ru": "№7 Голубой",
-          "name_en": "№7 Blue",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/jakkard-sholk-7.jpg"
-          ],
-          "swatch": "images/jakkard-sholk-7-print.jpg"
-        },
-        {
-          "name": "№8 Lilak-pushti",
-          "name_ru": "№8 Лилово-розовый",
-          "name_en": "№8 Lilac-pink",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/jakkard-sholk-8.jpg"
-          ],
-          "swatch": "images/jakkard-sholk-8-print.jpg"
-        },
-        {
-          "name": "№9 Oq",
-          "name_ru": "№9 Белый",
-          "name_en": "№9 White",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/jakkard-sholk-9.jpg"
-          ],
-          "swatch": "images/jakkard-sholk-9-print.jpg"
-        },
-        {
-          "name": "№10 Oq, lilak tusli",
-          "name_ru": "№10 Белый с лиловым оттенком",
-          "name_en": "№10 White with a lilac tint",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/jakkard-sholk-10.jpg"
-          ],
-          "swatch": "images/jakkard-sholk-10-print.jpg"
-        }
-      ]
     },
     {
       "name": "Kashka sharflar",
