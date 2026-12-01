@@ -5266,9 +5266,9 @@
       "price_note_en": "One of a kind · Reversible"
     },
     {
-      "name": "Turkiya tvil sholk ro‘mollar",
-      "name_ru": "Турецкие платки твиль шолк",
-      "name_en": "Turkish Twill Silk Scarves",
+      "name": "Monoton tvil",
+      "name_ru": "Монотонный твил",
+      "name_en": "Monotone Twill",
       "images": [],
       "cover": "",
       "size": "",
@@ -5287,18 +5287,18 @@
       "care": "30°C da qo‘lda yuving yoki kimyoviy tozalashga bering. Siqmang, soyada quriting. Past haroratda, mato orqali dazmollang.",
       "care_ru": "Стирать вручную при 30°C или сдавать в химчистку. Не отжимать, сушить в тени. Гладить через ткань при низкой температуре.",
       "care_en": "Hand wash at 30°C or dry clean. Do not wring, dry in the shade. Iron through a cloth at low temperature.",
-      "price": "99 000 so‘m",
-      "price_note": "2 tasi — 149 000 so‘m",
+      "price": "90 000 so‘m",
+      "price_note": "Maxsus taklif: 2 tasi — 100 000 so‘m",
       "old_price": "",
-      "price_number": 99000,
+      "price_number": 90000,
       "price_usd": 0,
       "promo3": true,
       "promo_qty": 2,
-      "promo_total": 149000,
+      "promo_total": 100000,
       "promo_group": "tvil-birton",
-      "badge": "",
-      "badge_ru": "",
-      "badge_en": "",
+      "badge": "2 tasi 100 000",
+      "badge_ru": "2 за 100 000",
+      "badge_en": "2 for 100,000",
       "is_new": true,
       "sold_out": false,
       "sold_photos": "",
@@ -5528,10 +5528,10 @@
           "card_hide": true
         }
       ],
-      "price_ru": "99 000 сум",
-      "price_en": "99,000 UZS",
-      "price_note_ru": "2 шт. — 149 000 сум",
-      "price_note_en": "2 for 149,000 UZS"
+      "price_ru": "90 000 сум",
+      "price_en": "90,000 UZS",
+      "price_note_ru": "Спецпредложение: 2 шт. — 100 000 сум",
+      "price_note_en": "Special offer: 2 for 100,000 UZS"
     },
     {
       "name": "Jakkard ro‘mollar",
