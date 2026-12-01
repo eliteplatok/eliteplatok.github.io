@@ -2224,6 +2224,414 @@
       "ig_video": "https://www.instagram.com/reel/DfY2KJIs6SZ/"
     },
     {
+      "name": "Organza ro‘mol",
+      "name_ru": "Платок из органзы",
+      "name_en": "Organza scarf",
+      "images": [],
+      "cover": "",
+      "size": "100 × 100 sm",
+      "size_ru": "100 × 100 см",
+      "size_en": "100 × 100 cm",
+      "material": "Organza (Turkiya fabrikasi)",
+      "material_ru": "Органза (турецкая фабрика)",
+      "material_en": "Organza (Turkish factory)",
+      "color": "To‘q ko‘k, qora, oq, oltin rang, bordo, to‘q jigarrang, bej",
+      "color_ru": "Тёмно-синий, чёрный, белый, золотистый, бордовый, тёмно-коричневый, бежевый",
+      "color_en": "Navy, black, white, gold, burgundy, dark brown, beige",
+      "description": "Organza ro‘mol — Turkiyadagi fabrikada ishlab chiqarilgan sifatli ro‘mol. 100 × 100 sm, 7 xil rang. Donasi 90 000 so‘m, 2 tasi 100 000 so‘m.",
+      "description_ru": "Платок из органзы — качественный платок турецкой фабрики. 100 × 100 см, 7 цветов. 90 000 сум, 2 шт. 100 000 сум.",
+      "description_en": "Organza scarf — a quality scarf made at a Turkish factory. 100 × 100 cm, 7 colours. 90,000 UZS each, 2 for 100,000 UZS.",
+      "details": "Organza — yengil, havo o‘tkazuvchan va nozik jiloli mato. Ro‘mol shaklini yaxshi ushlaydi, boshda hajmli va chiroyli turadi. To‘q ko‘k, qora, oq, oltin rang, bordo, to‘q jigarrang va bej — 7 xil rangi har qanday libos bilan oson moslashadi.\n\nIssiq kunlarda ham qulay, bayram va kundalik obrazlar uchun birdek mos.\n\nTurkiyadagi fabrikada ishlab chiqarilgan. O‘lchami 100 × 100 sm. Donasi 90 000 so‘m; 2 ta olsangiz, ikkinchisiga 90% chegirma — 2 tasi jami 100 000 so‘m.",
+      "details_ru": "Органза — лёгкая, воздухопроницаемая ткань с нежным блеском. Платок хорошо держит форму, на голове выглядит объёмно и красиво. 7 цветов — тёмно-синий, чёрный, белый, золотистый, бордовый, тёмно-коричневый и бежевый — легко сочетаются с любой одеждой.\n\nУдобен даже в жаркие дни, одинаково подходит для праздничных и повседневных образов.\n\nПроизведено на турецкой фабрике. Размер 100 × 100 см. Цена 90 000 сум; при покупке двух на второй скидка 90% — 2 шт. всего 100 000 сум.",
+      "details_en": "Organza is a light, breathable fabric with a delicate sheen. The scarf holds its shape well and looks voluminous and beautiful. Seven colours — navy, black, white, gold, burgundy, dark brown and beige — pair easily with any outfit.\n\nComfortable even on hot days, equally suited to festive and everyday looks.\n\nMade at a Turkish factory. 100 × 100 cm. 90,000 UZS each; buy two and get 90% off the second — 2 for 100,000 UZS in total.",
+      "care": "Sovuq suvda qo‘lda yuving. Siqmang. Past haroratda, mato orqali dazmollang.",
+      "care_ru": "Стирать вручную в холодной воде. Не отжимать. Гладить через ткань при низкой температуре.",
+      "care_en": "Hand wash in cold water. Do not wring. Iron through a cloth at low temperature.",
+      "price": "90 000 so‘m",
+      "price_note": "2 tasi — 100 000 so‘m (ikkinchisiga 90% chegirma)",
+      "old_price": "",
+      "price_number": 90000,
+      "price_usd": 0,
+      "promo3": true,
+      "promo_qty": 2,
+      "promo_total": 100000,
+      "badge": "2 tasi 100 000",
+      "badge_ru": "2 за 100 000",
+      "badge_en": "2 for 100,000",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "bir rangli",
+      "promo_group": "organza",
+      "variants": [
+        {
+          "name": "To‘q ko‘k",
+          "name_ru": "Тёмно-синий",
+          "name_en": "Navy",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/organza-n1.jpg",
+            "images/organza-n8.jpg"
+          ],
+          "swatch": "images/organza-n1-print.jpg"
+        },
+        {
+          "name": "Qora",
+          "name_ru": "Чёрный",
+          "name_en": "Black",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/organza-n2.jpg"
+          ],
+          "swatch": "images/organza-n2-print.jpg"
+        },
+        {
+          "name": "Oq",
+          "name_ru": "Белый",
+          "name_en": "White",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/organza-n3.jpg",
+            "images/organza-yangi-1.jpg",
+            "images/organza-yangi-3.jpg"
+          ],
+          "swatch": "images/organza-n3-print.jpg"
+        },
+        {
+          "name": "Oltin rang",
+          "name_ru": "Золотистый",
+          "name_en": "Gold",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/organza-n4.jpg"
+          ],
+          "swatch": "images/organza-n4-print.jpg"
+        },
+        {
+          "name": "Bordo",
+          "name_ru": "Бордовый",
+          "name_en": "Burgundy",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/organza-n5.jpg"
+          ],
+          "swatch": "images/organza-n5-print.jpg"
+        },
+        {
+          "name": "To‘q jigarrang",
+          "name_ru": "Тёмно-коричневый",
+          "name_en": "Dark brown",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/organza-n6.jpg",
+            "images/organza-yangi-2.jpg",
+            "images/organza-yangi-4.jpg"
+          ],
+          "swatch": "images/organza-n6-print.jpg"
+        },
+        {
+          "name": "Bej",
+          "name_ru": "Бежевый",
+          "name_en": "Beige",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/organza-n7.jpg"
+          ],
+          "swatch": "images/organza-n7-print.jpg"
+        }
+      ],
+      "price_ru": "90 000 сум",
+      "price_en": "90,000 UZS",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_note_ru": "2 шт. — 100 000 сум (на второй скидка 90%)",
+      "price_note_en": "2 for 100,000 UZS (90% off the second)"
+    },
+    {
+      "name": "Monoton tvil",
+      "name_ru": "Монотонный твил",
+      "name_en": "Monotone Twill",
+      "images": [],
+      "cover": "",
+      "size": "90 × 90 sm",
+      "material": "Tvil shoyi, bir rangli",
+      "material_ru": "Твил шёлк, однотонный",
+      "material_en": "Twill silk, solid colour",
+      "color": "6 xil: binafsha, sutrang, to‘q kulrang, och kulrang, och kulrang-pushti, oq",
+      "color_ru": "6 цветов: фиолетовый, молочный, тёмно-серый, светло-серый, светлый серо-розовый, белый",
+      "color_en": "6 colours: purple, milky white, dark grey, light grey, light grey-pink, white",
+      "description": "Maxsus taklif: ikkinchi ro‘molga 90% chegirma. Bir rangli tvil shoyi — silliq, yumshoq jilo, 6 xil rangda.",
+      "description_ru": "Спецпредложение: на второй платок скидка 90%. Однотонный твил шёлк — гладкий, с мягким блеском, в 6 цветах.",
+      "description_en": "Special offer: 90% off your second scarf. Solid colour twill silk — smooth, with a soft sheen, in 6 colours.",
+      "details": "Bir tonli tvil sholk ro‘mollarimiz — oddiylikdagi nafislik. Mato silliq va yengil, yorug‘likda mayin tovlanadi, boshda chiroyli burmalanadi va yuzni yorqin ko‘rsatadi.\n\n6 xil rang: klassik oq va sutrang, nozik och kulrang va och kulrang-pushti, to‘q kulrang hamda yorqin binafsha. Bir rangli bo‘lgani uchun har qanday libos — kundalik, ish yoki bayram kiyimi bilan oson moslashadi.",
+      "details_ru": "Наши однотонные платки из твил шёлка — изящество в простоте. Ткань гладкая и лёгкая, мягко переливается на свету, красиво драпируется и делает лицо ярче.\n\n6 цветов: классические белый и молочный, нежные светло-серый и серо-розовый, тёмно-серый и яркий фиолетовый. Благодаря однотонности легко сочетается с любой одеждой — повседневной, деловой или праздничной.",
+      "details_en": "Our solid colour twill silk scarves are elegance in simplicity. The fabric is smooth and light, softly shimmers in the light, drapes beautifully and brightens the face.\n\n6 colours: classic white and milky white, delicate light grey and grey-pink, dark grey and vivid purple. Being a single colour, it pairs easily with any outfit — everyday, work or festive.",
+      "care": "30°C da qo‘lda yuving yoki kimyoviy tozalashga bering. Siqmang, soyada quriting. Past haroratda, mato orqali dazmollang.",
+      "care_ru": "Стирать вручную при 30°C или сдавать в химчистку. Не отжимать, сушить в тени. Гладить через ткань при низкой температуре.",
+      "care_en": "Hand wash at 30°C or dry clean. Do not wring, dry in the shade. Iron through a cloth at low temperature.",
+      "price": "90 000 so‘m",
+      "price_note": "Maxsus taklif: ikkinchisiga 90% chegirma — 2 tasi 100 000 so‘m",
+      "old_price": "",
+      "price_number": 90000,
+      "price_usd": 0,
+      "promo3": true,
+      "promo_qty": 2,
+      "promo_total": 100000,
+      "promo_group": "tvil-birton",
+      "badge": "2-siga −90%",
+      "badge_ru": "−90% на второй",
+      "badge_en": "−90% on the 2nd",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "bir rangli",
+      "variants": [
+        {
+          "name": "Binafsha",
+          "name_ru": "Фиолетовый",
+          "name_en": "Purple",
+          "hex": "#7a4a94",
+          "images": [
+            "images/atlas-n1.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Sutrang",
+          "name_ru": "Молочный",
+          "name_en": "Milky white",
+          "hex": "#e3dbd1",
+          "images": [
+            "images/atlas-n2.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "To‘q kulrang",
+          "name_ru": "Тёмно-серый",
+          "name_en": "Dark grey",
+          "hex": "#6d6f7b",
+          "images": [
+            "images/atlas-n3.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Och kulrang",
+          "name_ru": "Светло-серый",
+          "name_en": "Light grey",
+          "hex": "#c0bfcb",
+          "images": [
+            "images/atlas-n4.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Och kulrang-pushti",
+          "name_ru": "Светлый серо-розовый",
+          "name_en": "Light grey-pink",
+          "hex": "#bdb1b4",
+          "images": [
+            "images/atlas-n5.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Oq",
+          "name_ru": "Белый",
+          "name_en": "White",
+          "hex": "#e0e4e5",
+          "images": [
+            "images/atlas-n6.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qora",
+          "name_ru": "Чёрный",
+          "name_en": "Black",
+          "hex": "#1f1d1d",
+          "images": [
+            "images/atlas-1.jpg",
+            "images/atlas-mato-18.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "To‘q binafsha",
+          "name_ru": "Тёмно-фиолетовый",
+          "name_en": "Dark purple",
+          "hex": "#431b44",
+          "images": [
+            "images/atlas-3.jpg",
+            "images/atlas-mato-2.jpg",
+            "images/atlas-mato-17.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "Och pushti",
+          "name_ru": "Светло-розовый",
+          "name_en": "Light pink",
+          "hex": "#f1acbb",
+          "images": [
+            "images/atlas-5.jpg",
+            "images/atlas-mato-4.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "Fuksiya",
+          "name_ru": "Фуксия",
+          "name_en": "Fuchsia",
+          "hex": "#ef3f82",
+          "images": [
+            "images/atlas-6.jpg",
+            "images/atlas-mato-5.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "Pushti",
+          "name_ru": "Розовый",
+          "name_en": "Pink",
+          "hex": "#e3aab3",
+          "images": [
+            "images/atlas-7.jpg",
+            "images/atlas-mato-6.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "Havorang",
+          "name_ru": "Голубой",
+          "name_en": "Sky blue",
+          "hex": "#8aa2c3",
+          "images": [
+            "images/atlas-8.jpg",
+            "images/atlas-mato-7.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "To‘q ko‘k",
+          "name_ru": "Тёмно-синий",
+          "name_en": "Navy",
+          "hex": "#161e36",
+          "images": [
+            "images/atlas-9.jpg",
+            "images/atlas-mato-8.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "Kulrang",
+          "name_ru": "Серый",
+          "name_en": "Grey",
+          "hex": "#8f8d93",
+          "images": [
+            "images/atlas-11.jpg",
+            "images/atlas-mato-1.jpg",
+            "images/atlas-mato-11.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "Krem",
+          "name_ru": "Кремовый",
+          "name_en": "Cream",
+          "hex": "#d0bca7",
+          "images": [
+            "images/atlas-12.jpg",
+            "images/atlas-mato-16.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "Bordo",
+          "name_ru": "Бордовый",
+          "name_en": "Burgundy",
+          "hex": "#55101d",
+          "images": [
+            "images/atlas-14.jpg",
+            "images/atlas-mato-12.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "Olxo‘ri-kulrang",
+          "name_ru": "Сливово-серый",
+          "name_en": "Plum grey",
+          "hex": "#a27b78",
+          "images": [
+            "images/atlas-15.jpg",
+            "images/atlas-mato-14.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "Kulrang-jigarrang",
+          "name_ru": "Серо-коричневый",
+          "name_en": "Grey-brown",
+          "hex": "#937570",
+          "images": [
+            "images/atlas-16.jpg",
+            "images/atlas-mato-15.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "Bej",
+          "name_ru": "Бежевый",
+          "name_en": "Beige",
+          "hex": "#c8a894",
+          "images": [
+            "images/atlas-17.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        }
+      ],
+      "price_ru": "90 000 сум",
+      "price_en": "90,000 UZS",
+      "price_note_ru": "Спецпредложение: на второй скидка 90% — 2 шт. 100 000 сум",
+      "price_note_en": "Special offer: 90% off the second — 2 for 100,000 UZS",
+      "size_ru": "90 × 90 см",
+      "size_en": "90 × 90 cm"
+    },
+    {
       "name": "«Polo Lux» havorang to‘plam",
       "name_ru": "Голубая коллекция «Polo Lux»",
       "name_en": "«Polo Lux» Sky-Blue Collection",
@@ -5266,276 +5674,6 @@
       "price_note_en": "One of a kind · Reversible"
     },
     {
-      "name": "Monoton tvil",
-      "name_ru": "Монотонный твил",
-      "name_en": "Monotone Twill",
-      "images": [],
-      "cover": "",
-      "size": "90 × 90 sm",
-      "material": "Tvil shoyi, bir rangli",
-      "material_ru": "Твил шёлк, однотонный",
-      "material_en": "Twill silk, solid colour",
-      "color": "6 xil: binafsha, sutrang, to‘q kulrang, och kulrang, och kulrang-pushti, oq",
-      "color_ru": "6 цветов: фиолетовый, молочный, тёмно-серый, светло-серый, светлый серо-розовый, белый",
-      "color_en": "6 colours: purple, milky white, dark grey, light grey, light grey-pink, white",
-      "description": "Maxsus taklif: ikkinchi ro‘molga 90% chegirma. Bir rangli tvil shoyi — silliq, yumshoq jilo, 6 xil rangda.",
-      "description_ru": "Спецпредложение: на второй платок скидка 90%. Однотонный твил шёлк — гладкий, с мягким блеском, в 6 цветах.",
-      "description_en": "Special offer: 90% off your second scarf. Solid colour twill silk — smooth, with a soft sheen, in 6 colours.",
-      "details": "Bir tonli tvil sholk ro‘mollarimiz — oddiylikdagi nafislik. Mato silliq va yengil, yorug‘likda mayin tovlanadi, boshda chiroyli burmalanadi va yuzni yorqin ko‘rsatadi.\n\n6 xil rang: klassik oq va sutrang, nozik och kulrang va och kulrang-pushti, to‘q kulrang hamda yorqin binafsha. Bir rangli bo‘lgani uchun har qanday libos — kundalik, ish yoki bayram kiyimi bilan oson moslashadi.",
-      "details_ru": "Наши однотонные платки из твил шёлка — изящество в простоте. Ткань гладкая и лёгкая, мягко переливается на свету, красиво драпируется и делает лицо ярче.\n\n6 цветов: классические белый и молочный, нежные светло-серый и серо-розовый, тёмно-серый и яркий фиолетовый. Благодаря однотонности легко сочетается с любой одеждой — повседневной, деловой или праздничной.",
-      "details_en": "Our solid colour twill silk scarves are elegance in simplicity. The fabric is smooth and light, softly shimmers in the light, drapes beautifully and brightens the face.\n\n6 colours: classic white and milky white, delicate light grey and grey-pink, dark grey and vivid purple. Being a single colour, it pairs easily with any outfit — everyday, work or festive.",
-      "care": "30°C da qo‘lda yuving yoki kimyoviy tozalashga bering. Siqmang, soyada quriting. Past haroratda, mato orqali dazmollang.",
-      "care_ru": "Стирать вручную при 30°C или сдавать в химчистку. Не отжимать, сушить в тени. Гладить через ткань при низкой температуре.",
-      "care_en": "Hand wash at 30°C or dry clean. Do not wring, dry in the shade. Iron through a cloth at low temperature.",
-      "price": "90 000 so‘m",
-      "price_note": "Maxsus taklif: ikkinchisiga 90% chegirma — 2 tasi 100 000 so‘m",
-      "old_price": "",
-      "price_number": 90000,
-      "price_usd": 0,
-      "promo3": true,
-      "promo_qty": 2,
-      "promo_total": 100000,
-      "promo_group": "tvil-birton",
-      "badge": "2-siga −90%",
-      "badge_ru": "−90% на второй",
-      "badge_en": "−90% on the 2nd",
-      "is_new": true,
-      "sold_out": false,
-      "sold_photos": "",
-      "tags": "bir rangli",
-      "variants": [
-        {
-          "name": "Binafsha",
-          "name_ru": "Фиолетовый",
-          "name_en": "Purple",
-          "hex": "#7a4a94",
-          "images": [
-            "images/atlas-n1.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Sutrang",
-          "name_ru": "Молочный",
-          "name_en": "Milky white",
-          "hex": "#e3dbd1",
-          "images": [
-            "images/atlas-n2.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "To‘q kulrang",
-          "name_ru": "Тёмно-серый",
-          "name_en": "Dark grey",
-          "hex": "#6d6f7b",
-          "images": [
-            "images/atlas-n3.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Och kulrang",
-          "name_ru": "Светло-серый",
-          "name_en": "Light grey",
-          "hex": "#c0bfcb",
-          "images": [
-            "images/atlas-n4.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Och kulrang-pushti",
-          "name_ru": "Светлый серо-розовый",
-          "name_en": "Light grey-pink",
-          "hex": "#bdb1b4",
-          "images": [
-            "images/atlas-n5.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Oq",
-          "name_ru": "Белый",
-          "name_en": "White",
-          "hex": "#e0e4e5",
-          "images": [
-            "images/atlas-n6.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Qora",
-          "name_ru": "Чёрный",
-          "name_en": "Black",
-          "hex": "#1f1d1d",
-          "images": [
-            "images/atlas-1.jpg",
-            "images/atlas-mato-18.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
-        },
-        {
-          "name": "To‘q binafsha",
-          "name_ru": "Тёмно-фиолетовый",
-          "name_en": "Dark purple",
-          "hex": "#431b44",
-          "images": [
-            "images/atlas-3.jpg",
-            "images/atlas-mato-2.jpg",
-            "images/atlas-mato-17.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
-        },
-        {
-          "name": "Och pushti",
-          "name_ru": "Светло-розовый",
-          "name_en": "Light pink",
-          "hex": "#f1acbb",
-          "images": [
-            "images/atlas-5.jpg",
-            "images/atlas-mato-4.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
-        },
-        {
-          "name": "Fuksiya",
-          "name_ru": "Фуксия",
-          "name_en": "Fuchsia",
-          "hex": "#ef3f82",
-          "images": [
-            "images/atlas-6.jpg",
-            "images/atlas-mato-5.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
-        },
-        {
-          "name": "Pushti",
-          "name_ru": "Розовый",
-          "name_en": "Pink",
-          "hex": "#e3aab3",
-          "images": [
-            "images/atlas-7.jpg",
-            "images/atlas-mato-6.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
-        },
-        {
-          "name": "Havorang",
-          "name_ru": "Голубой",
-          "name_en": "Sky blue",
-          "hex": "#8aa2c3",
-          "images": [
-            "images/atlas-8.jpg",
-            "images/atlas-mato-7.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
-        },
-        {
-          "name": "To‘q ko‘k",
-          "name_ru": "Тёмно-синий",
-          "name_en": "Navy",
-          "hex": "#161e36",
-          "images": [
-            "images/atlas-9.jpg",
-            "images/atlas-mato-8.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
-        },
-        {
-          "name": "Kulrang",
-          "name_ru": "Серый",
-          "name_en": "Grey",
-          "hex": "#8f8d93",
-          "images": [
-            "images/atlas-11.jpg",
-            "images/atlas-mato-1.jpg",
-            "images/atlas-mato-11.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
-        },
-        {
-          "name": "Krem",
-          "name_ru": "Кремовый",
-          "name_en": "Cream",
-          "hex": "#d0bca7",
-          "images": [
-            "images/atlas-12.jpg",
-            "images/atlas-mato-16.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
-        },
-        {
-          "name": "Bordo",
-          "name_ru": "Бордовый",
-          "name_en": "Burgundy",
-          "hex": "#55101d",
-          "images": [
-            "images/atlas-14.jpg",
-            "images/atlas-mato-12.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
-        },
-        {
-          "name": "Olxo‘ri-kulrang",
-          "name_ru": "Сливово-серый",
-          "name_en": "Plum grey",
-          "hex": "#a27b78",
-          "images": [
-            "images/atlas-15.jpg",
-            "images/atlas-mato-14.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
-        },
-        {
-          "name": "Kulrang-jigarrang",
-          "name_ru": "Серо-коричневый",
-          "name_en": "Grey-brown",
-          "hex": "#937570",
-          "images": [
-            "images/atlas-16.jpg",
-            "images/atlas-mato-15.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
-        },
-        {
-          "name": "Bej",
-          "name_ru": "Бежевый",
-          "name_en": "Beige",
-          "hex": "#c8a894",
-          "images": [
-            "images/atlas-17.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
-        }
-      ],
-      "price_ru": "90 000 сум",
-      "price_en": "90,000 UZS",
-      "price_note_ru": "Спецпредложение: на второй скидка 90% — 2 шт. 100 000 сум",
-      "price_note_en": "Special offer: 90% off the second — 2 for 100,000 UZS",
-      "size_ru": "90 × 90 см",
-      "size_en": "90 × 90 cm"
-    },
-    {
       "name": "Jakkard ro‘mollar",
       "name_ru": "Жаккардовые платки",
       "name_en": "Jacquard scarves",
@@ -6220,144 +6358,6 @@
           "card_hide": false
         }
       ]
-    },
-    {
-      "name": "Organza ro‘mol",
-      "name_ru": "Платок из органзы",
-      "name_en": "Organza scarf",
-      "images": [],
-      "cover": "",
-      "size": "100 × 100 sm",
-      "size_ru": "100 × 100 см",
-      "size_en": "100 × 100 cm",
-      "material": "Organza (Turkiya fabrikasi)",
-      "material_ru": "Органза (турецкая фабрика)",
-      "material_en": "Organza (Turkish factory)",
-      "color": "To‘q ko‘k, qora, oq, oltin rang, bordo, to‘q jigarrang, bej",
-      "color_ru": "Тёмно-синий, чёрный, белый, золотистый, бордовый, тёмно-коричневый, бежевый",
-      "color_en": "Navy, black, white, gold, burgundy, dark brown, beige",
-      "description": "Organza ro‘mol — Turkiyadagi fabrikada ishlab chiqarilgan sifatli ro‘mol. 100 × 100 sm, 7 xil rang. Donasi 90 000 so‘m, 2 tasi 100 000 so‘m.",
-      "description_ru": "Платок из органзы — качественный платок турецкой фабрики. 100 × 100 см, 7 цветов. 90 000 сум, 2 шт. 100 000 сум.",
-      "description_en": "Organza scarf — a quality scarf made at a Turkish factory. 100 × 100 cm, 7 colours. 90,000 UZS each, 2 for 100,000 UZS.",
-      "details": "Organza — yengil, havo o‘tkazuvchan va nozik jiloli mato. Ro‘mol shaklini yaxshi ushlaydi, boshda hajmli va chiroyli turadi. To‘q ko‘k, qora, oq, oltin rang, bordo, to‘q jigarrang va bej — 7 xil rangi har qanday libos bilan oson moslashadi.\n\nIssiq kunlarda ham qulay, bayram va kundalik obrazlar uchun birdek mos.\n\nTurkiyadagi fabrikada ishlab chiqarilgan. O‘lchami 100 × 100 sm. Donasi 90 000 so‘m; 2 ta olsangiz, ikkinchisiga 90% chegirma — 2 tasi jami 100 000 so‘m.",
-      "details_ru": "Органза — лёгкая, воздухопроницаемая ткань с нежным блеском. Платок хорошо держит форму, на голове выглядит объёмно и красиво. 7 цветов — тёмно-синий, чёрный, белый, золотистый, бордовый, тёмно-коричневый и бежевый — легко сочетаются с любой одеждой.\n\nУдобен даже в жаркие дни, одинаково подходит для праздничных и повседневных образов.\n\nПроизведено на турецкой фабрике. Размер 100 × 100 см. Цена 90 000 сум; при покупке двух на второй скидка 90% — 2 шт. всего 100 000 сум.",
-      "details_en": "Organza is a light, breathable fabric with a delicate sheen. The scarf holds its shape well and looks voluminous and beautiful. Seven colours — navy, black, white, gold, burgundy, dark brown and beige — pair easily with any outfit.\n\nComfortable even on hot days, equally suited to festive and everyday looks.\n\nMade at a Turkish factory. 100 × 100 cm. 90,000 UZS each; buy two and get 90% off the second — 2 for 100,000 UZS in total.",
-      "care": "Sovuq suvda qo‘lda yuving. Siqmang. Past haroratda, mato orqali dazmollang.",
-      "care_ru": "Стирать вручную в холодной воде. Не отжимать. Гладить через ткань при низкой температуре.",
-      "care_en": "Hand wash in cold water. Do not wring. Iron through a cloth at low temperature.",
-      "price": "90 000 so‘m",
-      "price_note": "2 tasi — 100 000 so‘m (ikkinchisiga 90% chegirma)",
-      "old_price": "",
-      "price_number": 90000,
-      "price_usd": 0,
-      "promo3": true,
-      "promo_qty": 2,
-      "promo_total": 100000,
-      "badge": "2 tasi 100 000",
-      "badge_ru": "2 за 100 000",
-      "badge_en": "2 for 100,000",
-      "is_new": true,
-      "sold_out": false,
-      "sold_photos": "",
-      "tags": "bir rangli",
-      "promo_group": "organza",
-      "variants": [
-        {
-          "name": "To‘q ko‘k",
-          "name_ru": "Тёмно-синий",
-          "name_en": "Navy",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/organza-n1.jpg",
-            "images/organza-n8.jpg"
-          ],
-          "swatch": "images/organza-n1-print.jpg"
-        },
-        {
-          "name": "Qora",
-          "name_ru": "Чёрный",
-          "name_en": "Black",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/organza-n2.jpg"
-          ],
-          "swatch": "images/organza-n2-print.jpg"
-        },
-        {
-          "name": "Oq",
-          "name_ru": "Белый",
-          "name_en": "White",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/organza-n3.jpg",
-            "images/organza-yangi-1.jpg",
-            "images/organza-yangi-3.jpg"
-          ],
-          "swatch": "images/organza-n3-print.jpg"
-        },
-        {
-          "name": "Oltin rang",
-          "name_ru": "Золотистый",
-          "name_en": "Gold",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/organza-n4.jpg"
-          ],
-          "swatch": "images/organza-n4-print.jpg"
-        },
-        {
-          "name": "Bordo",
-          "name_ru": "Бордовый",
-          "name_en": "Burgundy",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/organza-n5.jpg"
-          ],
-          "swatch": "images/organza-n5-print.jpg"
-        },
-        {
-          "name": "To‘q jigarrang",
-          "name_ru": "Тёмно-коричневый",
-          "name_en": "Dark brown",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/organza-n6.jpg",
-            "images/organza-yangi-2.jpg",
-            "images/organza-yangi-4.jpg"
-          ],
-          "swatch": "images/organza-n6-print.jpg"
-        },
-        {
-          "name": "Bej",
-          "name_ru": "Бежевый",
-          "name_en": "Beige",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/organza-n7.jpg"
-          ],
-          "swatch": "images/organza-n7-print.jpg"
-        }
-      ],
-      "price_ru": "90 000 сум",
-      "price_en": "90,000 UZS",
-      "old_price_ru": "",
-      "old_price_en": "",
-      "price_note_ru": "2 шт. — 100 000 сум (на второй скидка 90%)",
-      "price_note_en": "2 for 100,000 UZS (90% off the second)"
     }
   ]
 }
