@@ -5275,15 +5275,15 @@
       "material": "Tvil shoyi, bir rangli",
       "material_ru": "Твил шёлк, однотонный",
       "material_en": "Twill silk, solid colour",
-      "color": "17 xil: qora, sutrang, krem, oq, to‘q binafsha, binafsha, och pushti, pushti, fuksiya, havorang, to‘q ko‘k, kulrang, to‘q kulrang, bordo, olxo‘ri-kulrang, kulrang-jigarrang, bej",
-      "color_ru": "17 цветов: чёрный, молочный, кремовый, белый, тёмно-фиолетовый, фиолетовый, светло-розовый, розовый, фуксия, голубой, тёмно-синий, серый, тёмно-серый, бордовый, сливово-серый, серо-коричневый, бежевый",
-      "color_en": "17 colours: black, milky white, cream, white, dark purple, purple, light pink, pink, fuchsia, sky blue, navy, grey, dark grey, burgundy, plum grey, grey-brown, beige",
-      "description": "Bir rangli tvil shoyi — silliq, yumshoq jilo, 17 xil rangda.",
-      "description_ru": "Однотонный твил шёлк — гладкий, с мягким блеском, в 17 цветах.",
-      "description_en": "Solid colour twill silk — smooth, with a soft sheen, in 17 colours.",
-      "details": "Bir tonli tvil sholk ro‘mollarimiz — oddiylikdagi nafislik. Mato silliq va yengil, yorug‘likda mayin tovlanadi, boshda chiroyli burmalanadi va yuzni yorqin ko‘rsatadi.\n\n17 xil rang: klassik qora, oq va sutrangdan tortib, nozik pushti, havorang, binafsha va to‘q ko‘k ranglargacha. Bir rangli bo‘lgani uchun har qanday libos — kundalik, ish yoki bayram kiyimi bilan oson moslashadi.\n\nHar bir rangdan keyin o‘sha ro‘molning yoyilgan ko‘rinishi bor — mato tuzilishi va asl rangini yaqindan ko‘ring.",
-      "details_ru": "Наши однотонные платки из твил шёлка — изящество в простоте. Ткань гладкая и лёгкая, мягко переливается на свету, красиво драпируется и делает лицо ярче.\n\n17 цветов: от классических чёрного, белого и молочного до нежного розового, голубого, фиолетового и тёмно-синего. Благодаря однотонности легко сочетается с любой одеждой — повседневной, деловой или праздничной.\n\nПосле каждого цвета есть фото этого платка в развёрнутом виде — рассмотрите структуру ткани и её настоящий цвет вблизи.",
-      "details_en": "Our solid colour twill silk scarves are elegance in simplicity. The fabric is smooth and light, softly shimmers in the light, drapes beautifully and brightens the face.\n\n17 colours: from classic black, white and milky white to delicate pink, sky blue, purple and navy. Being a single colour, it pairs easily with any outfit — everyday, work or festive.\n\nAfter each colour there is a photo of that scarf laid out flat — see the fabric texture and its true colour up close.",
+      "color": "6 xil: binafsha, sutrang, to‘q kulrang, och kulrang, och kulrang-pushti, oq",
+      "color_ru": "6 цветов: фиолетовый, молочный, тёмно-серый, светло-серый, светлый серо-розовый, белый",
+      "color_en": "6 colours: purple, milky white, dark grey, light grey, light grey-pink, white",
+      "description": "Bir rangli tvil shoyi — silliq, yumshoq jilo, 6 xil rangda.",
+      "description_ru": "Однотонный твил шёлк — гладкий, с мягким блеском, в 6 цветах.",
+      "description_en": "Solid colour twill silk — smooth, with a soft sheen, in 6 colours.",
+      "details": "Bir tonli tvil sholk ro‘mollarimiz — oddiylikdagi nafislik. Mato silliq va yengil, yorug‘likda mayin tovlanadi, boshda chiroyli burmalanadi va yuzni yorqin ko‘rsatadi.\n\n6 xil rang: klassik oq va sutrang, nozik och kulrang va och kulrang-pushti, to‘q kulrang hamda yorqin binafsha. Bir rangli bo‘lgani uchun har qanday libos — kundalik, ish yoki bayram kiyimi bilan oson moslashadi.",
+      "details_ru": "Наши однотонные платки из твил шёлка — изящество в простоте. Ткань гладкая и лёгкая, мягко переливается на свету, красиво драпируется и делает лицо ярче.\n\n6 цветов: классические белый и молочный, нежные светло-серый и серо-розовый, тёмно-серый и яркий фиолетовый. Благодаря однотонности легко сочетается с любой одеждой — повседневной, деловой или праздничной.",
+      "details_en": "Our solid colour twill silk scarves are elegance in simplicity. The fabric is smooth and light, softly shimmers in the light, drapes beautifully and brightens the face.\n\n6 colours: classic white and milky white, delicate light grey and grey-pink, dark grey and vivid purple. Being a single colour, it pairs easily with any outfit — everyday, work or festive.",
       "care": "30°C da qo‘lda yuving yoki kimyoviy tozalashga bering. Siqmang, soyada quriting. Past haroratda, mato orqali dazmollang.",
       "care_ru": "Стирать вручную при 30°C или сдавать в химчистку. Не отжимать, сушить в тени. Гладить через ткань при низкой температуре.",
       "care_en": "Hand wash at 30°C or dry clean. Do not wring, dry in the shade. Iron through a cloth at low temperature.",
@@ -5305,13 +5305,12 @@
       "tags": "bir rangli",
       "variants": [
         {
-          "name": "Qora",
-          "name_ru": "Чёрный",
-          "name_en": "Black",
-          "hex": "#1f1d1d",
+          "name": "Binafsha",
+          "name_ru": "Фиолетовый",
+          "name_en": "Purple",
+          "hex": "#7a4a94",
           "images": [
-            "images/atlas-1.jpg",
-            "images/atlas-mato-18.jpg"
+            "images/atlas-n1.jpg"
           ],
           "sold_out": false,
           "card_hide": false
@@ -5320,13 +5319,68 @@
           "name": "Sutrang",
           "name_ru": "Молочный",
           "name_en": "Milky white",
-          "hex": "#dccdbd",
+          "hex": "#e3dbd1",
           "images": [
-            "images/atlas-2.jpg",
-            "images/atlas-mato-10.jpg"
+            "images/atlas-n2.jpg"
           ],
           "sold_out": false,
           "card_hide": false
+        },
+        {
+          "name": "To‘q kulrang",
+          "name_ru": "Тёмно-серый",
+          "name_en": "Dark grey",
+          "hex": "#6d6f7b",
+          "images": [
+            "images/atlas-n3.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Och kulrang",
+          "name_ru": "Светло-серый",
+          "name_en": "Light grey",
+          "hex": "#c0bfcb",
+          "images": [
+            "images/atlas-n4.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Och kulrang-pushti",
+          "name_ru": "Светлый серо-розовый",
+          "name_en": "Light grey-pink",
+          "hex": "#bdb1b4",
+          "images": [
+            "images/atlas-n5.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Oq",
+          "name_ru": "Белый",
+          "name_en": "White",
+          "hex": "#e0e4e5",
+          "images": [
+            "images/atlas-n6.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qora",
+          "name_ru": "Чёрный",
+          "name_en": "Black",
+          "hex": "#1f1d1d",
+          "images": [
+            "images/atlas-1.jpg",
+            "images/atlas-mato-18.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "To‘q binafsha",
@@ -5338,20 +5392,8 @@
             "images/atlas-mato-2.jpg",
             "images/atlas-mato-17.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Binafsha",
-          "name_ru": "Фиолетовый",
-          "name_en": "Purple",
-          "hex": "#9c74ae",
-          "images": [
-            "images/atlas-4.jpg",
-            "images/atlas-mato-3.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Och pushti",
@@ -5362,8 +5404,8 @@
             "images/atlas-5.jpg",
             "images/atlas-mato-4.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Fuksiya",
@@ -5374,8 +5416,8 @@
             "images/atlas-6.jpg",
             "images/atlas-mato-5.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Pushti",
@@ -5386,8 +5428,8 @@
             "images/atlas-7.jpg",
             "images/atlas-mato-6.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Havorang",
@@ -5398,8 +5440,8 @@
             "images/atlas-8.jpg",
             "images/atlas-mato-7.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "To‘q ko‘k",
@@ -5410,20 +5452,8 @@
             "images/atlas-9.jpg",
             "images/atlas-mato-8.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "To‘q kulrang",
-          "name_ru": "Тёмно-серый",
-          "name_en": "Dark grey",
-          "hex": "#5b595c",
-          "images": [
-            "images/atlas-10.jpg",
-            "images/atlas-mato-9.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Kulrang",
@@ -5435,8 +5465,8 @@
             "images/atlas-mato-1.jpg",
             "images/atlas-mato-11.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Krem",
@@ -5447,20 +5477,8 @@
             "images/atlas-12.jpg",
             "images/atlas-mato-16.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Oq",
-          "name_ru": "Белый",
-          "name_en": "White",
-          "hex": "#e0dad8",
-          "images": [
-            "images/atlas-13.jpg",
-            "images/atlas-mato-13.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Bordo",
@@ -5471,8 +5489,8 @@
             "images/atlas-14.jpg",
             "images/atlas-mato-12.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Olxo‘ri-kulrang",
@@ -5483,8 +5501,8 @@
             "images/atlas-15.jpg",
             "images/atlas-mato-14.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Kulrang-jigarrang",
@@ -5495,8 +5513,8 @@
             "images/atlas-16.jpg",
             "images/atlas-mato-15.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Bej",
@@ -5506,8 +5524,8 @@
           "images": [
             "images/atlas-17.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         }
       ],
       "price_ru": "99 000 сум",
