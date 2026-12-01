@@ -1776,6 +1776,434 @@
       ]
     },
     {
+      "name": "Turkiya jatka ro‘mollar",
+      "name_ru": "Платки из турецкой жатки",
+      "name_en": "Turkish Jatka Scarves",
+      "images": [],
+      "cover": "",
+      "size": "100 × 100 sm",
+      "size_ru": "100 × 100 см",
+      "size_en": "100 × 100 cm",
+      "material": "Jatka — yumshoq Turkiya paxtasi (Turkiya fabrikasi)",
+      "material_ru": "Жатка — мягкий турецкий хлопок (турецкая фабрика)",
+      "material_en": "Crinkle cotton — soft Turkish cotton (Turkish factory)",
+      "color": "13 xil rang",
+      "color_ru": "13 цветов",
+      "color_en": "13 colours",
+      "description": "Turkiya jatka ro‘mollar — Turkiyadagi fabrikada ishlab chiqarilgan sifatli ro‘mol. 100 × 100 sm, 13 xil rang. Donasi 90 000 so‘m, 2 tasi 100 000 so‘m.",
+      "description_ru": "Платки из турецкой жатки — качественный платок турецкой фабрики. 100 × 100 см, 13 цветов. 90 000 сум, 2 шт. 100 000 сум.",
+      "description_en": "Turkish Jatka Scarves — a quality scarf made at a Turkish factory. 100 × 100 cm, 13 colours. 90,000 UZS each, 2 for 100,000 UZS.",
+      "details": "Turkiya jatka ro‘mollar — Turkiyadagi fabrikada ishlab chiqarilgan sifatli ro‘mollar, do‘konimizning eng ko‘p sotiladiganlaridan.\n\nYumshoq Turkiya paxtasi: havo o‘tkazadi, teriga yoqimli, boshda sirpanmaydi. Burma (jatka) teksturasi tufayli dazmol talab qilmaydi.\n\nO‘lchami 100 × 100 sm. Donasi 90 000 so‘m; 2 ta olsangiz, ikkinchisiga 90% chegirma — 2 tasi jami 100 000 so‘m (savatda o‘zi hisoblanadi).\n\nTo‘plamda 13 xil rang bor — har bir rangni tanlab, rasmini ko‘ring.",
+      "details_ru": "Платки из турецкой жатки — качественные платки турецкой фабрики, одни из самых продаваемых в нашем магазине.\n\nМягкий турецкий хлопок: пропускает воздух, приятен к коже, не соскальзывает. Благодаря жатой фактуре не требует глажки.\n\nРазмер 100 × 100 см. Цена 90 000 сум; при покупке двух на второй скидка 90% — 2 шт. всего 100 000 сум (считается в корзине автоматически).\n\nВ коллекции 13 цветов — выберите цвет, чтобы посмотреть фото.",
+      "details_en": "Turkish jatka scarves — quality scarves from a Turkish factory, among our best sellers.\n\nSoft Turkish cotton: breathable, pleasant on the skin and it doesn’t slip. The crinkled texture needs no ironing.\n\n100 × 100 cm. 90,000 UZS each; buy two and get 90% off the second — 2 for 100,000 UZS in total (applied in the cart automatically).\n\nThe collection has 13 colours — pick one to see its photo.",
+      "care": "30°C da qo‘lda yoki nozik rejimda yuving. Siqmang, tekis holda quriting. Dazmol talab qilmaydi.",
+      "care_ru": "Стирать вручную или в деликатном режиме при 30°C. Не отжимать, сушить в расправленном виде. Глажка не требуется.",
+      "care_en": "Hand or gentle wash at 30°C. Do not wring, dry flat. No ironing needed.",
+      "price": "90 000 so‘m",
+      "price_ru": "90 000 сум",
+      "price_en": "90,000 UZS",
+      "price_note": "2 tasi — 100 000 so‘m (ikkinchisiga 90% chegirma)",
+      "price_note_ru": "2 шт. — 100 000 сум (на второй скидка 90%)",
+      "price_note_en": "2 for 100,000 UZS (90% off the second)",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 90000,
+      "price_usd": 0,
+      "promo3": true,
+      "promo_qty": 2,
+      "promo_total": 100000,
+      "promo_usd": 0,
+      "promo_group": "turkiya-jatka",
+      "badge": "2 tasi 100 000",
+      "badge_ru": "2 за 100 000",
+      "badge_en": "2 for 100,000",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "bir rangli",
+      "ig_video": "",
+      "sold_week": 2,
+      "variants": [
+        {
+          "name": "№1 Bordo",
+          "name_ru": "№1 Бордовый",
+          "name_en": "No.1 Burgundy",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-1.jpg",
+            "images/jatka-bordo-mato.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-1-print.jpg"
+        },
+        {
+          "name": "№2 Qizil",
+          "name_ru": "№2 Красный",
+          "name_en": "No.2 Red",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-2.jpg",
+            "images/birrang-11.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-2-print.jpg"
+        },
+        {
+          "name": "№3 Fuksiya",
+          "name_ru": "№3 Фуксия",
+          "name_en": "№3 Fuchsia",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-3.jpg",
+            "images/jatka-fuksiya.jpg",
+            "images/birrang-2.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-3-print.jpg"
+        },
+        {
+          "name": "№4 To‘q binafsha",
+          "name_ru": "№4 Тёмно-фиолетовый",
+          "name_en": "№4 Dark purple",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-4.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-4-print.jpg"
+        },
+        {
+          "name": "№5 Xantal rang",
+          "name_ru": "№5 Горчичный",
+          "name_en": "No.5 Mustard",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-5.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-5-print.jpg"
+        },
+        {
+          "name": "№6 Karamel",
+          "name_ru": "№6 Карамельный",
+          "name_en": "No.6 Caramel",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-6.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-6-print.jpg"
+        },
+        {
+          "name": "№7 Kakao",
+          "name_ru": "№7 Какао",
+          "name_en": "No.7 Cocoa",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-7.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-7-print.jpg"
+        },
+        {
+          "name": "№8 Oq",
+          "name_ru": "№8 Белый",
+          "name_en": "No.8 White",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-8.jpg",
+            "images/jatka-oq.jpg",
+            "images/birrang-7.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-8-print.jpg"
+        },
+        {
+          "name": "№9 Sutrang",
+          "name_ru": "№9 Молочный",
+          "name_en": "No.9 Ivory",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-9.jpg",
+            "images/jatka-sutrang.jpg",
+            "images/birrang-1.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-9-print.jpg"
+        },
+        {
+          "name": "№10 Pudra",
+          "name_ru": "№10 Пудровый",
+          "name_en": "No.10 Powder",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-10.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-10-print.jpg"
+        },
+        {
+          "name": "№11 Och kulrang-pushti",
+          "name_ru": "№11 Светлый серо-розовый",
+          "name_en": "No.11 Light grey-pink",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-11.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-11-print.jpg"
+        },
+        {
+          "name": "№12 Kulrang-lilak",
+          "name_ru": "№12 Серо-сиреневый",
+          "name_en": "No.12 Grey-lilac",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-12.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-12-print.jpg"
+        },
+        {
+          "name": "№13 Lilak-pushti",
+          "name_ru": "№13 Сиренево-розовый",
+          "name_en": "No.13 Lilac-pink",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-13.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-13-print.jpg"
+        },
+        {
+          "name": "№14 To‘q ko‘k",
+          "name_ru": "№14 Тёмно-синий",
+          "name_en": "№14 Navy",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/birrang-3.jpg",
+            "images/jatka-toq-kok.jpg"
+          ],
+          "swatch": "images/birrang-3.jpg"
+        },
+        {
+          "name": "№15 Lila",
+          "name_ru": "№15 Сиреневый",
+          "name_en": "№15 Lilac",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/birrang-4.jpg"
+          ],
+          "swatch": "images/birrang-4.jpg"
+        },
+        {
+          "name": "№16 To‘q jigarrang",
+          "name_ru": "№16 Тёмно-коричневый",
+          "name_en": "№16 Dark brown",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/birrang-5.jpg"
+          ],
+          "swatch": "images/birrang-5.jpg"
+        },
+        {
+          "name": "№17 To‘q malina",
+          "name_ru": "№17 Тёмно-малиновый",
+          "name_en": "№17 Dark raspberry",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/birrang-6.jpg"
+          ],
+          "swatch": "images/birrang-6.jpg"
+        },
+        {
+          "name": "№18 Shaftoli",
+          "name_ru": "№18 Персиковый",
+          "name_en": "№18 Peach",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/birrang-8.jpg"
+          ],
+          "swatch": "images/birrang-8.jpg"
+        },
+        {
+          "name": "№19 Sariq",
+          "name_ru": "№19 Жёлтый",
+          "name_en": "№19 Yellow",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/birrang-9.jpg"
+          ],
+          "swatch": "images/birrang-9.jpg"
+        },
+        {
+          "name": "№20 Xaki",
+          "name_ru": "№20 Хаки",
+          "name_en": "№20 Khaki",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/birrang-10.jpg"
+          ],
+          "swatch": "images/birrang-10.jpg"
+        },
+        {
+          "name": "№21 Och binafsha",
+          "name_ru": "№21 Светло-фиолетовый",
+          "name_en": "№21 Light purple",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/birrang-12.jpg",
+            "images/jatka-binafsha.jpg"
+          ],
+          "swatch": "images/birrang-12.jpg"
+        },
+        {
+          "name": "№22 Terrakota",
+          "name_ru": "№22 Терракотовый",
+          "name_en": "№22 Terracotta",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/birrang-13.jpg"
+          ],
+          "swatch": "images/birrang-13.jpg"
+        },
+        {
+          "name": "№23 Qora",
+          "name_ru": "№23 Чёрный",
+          "name_en": "№23 Black",
+          "hex": "#1c1a1b",
+          "sold_out": true,
+          "images": [
+            "images/jatka-qora.jpg"
+          ],
+          "card_hide": true
+        },
+        {
+          "name": "№24 Bej",
+          "name_ru": "№24 Бежевый",
+          "name_en": "№24 Beige",
+          "hex": "#c49e7c",
+          "sold_out": true,
+          "images": [
+            "images/jatka-bej.jpg",
+            "images/jatka-bej-mato.jpg"
+          ],
+          "card_hide": true
+        },
+        {
+          "name": "№25 To‘q karamel",
+          "name_ru": "№25 Тёмная карамель",
+          "name_en": "№25 Dark caramel",
+          "hex": "#b77a51",
+          "sold_out": true,
+          "images": [
+            "images/jatka-karamel.jpg"
+          ],
+          "card_hide": true
+        },
+        {
+          "name": "№26 Pushti",
+          "name_ru": "№26 Розовый",
+          "name_en": "№26 Pink",
+          "hex": "#d8a2a4",
+          "sold_out": true,
+          "images": [
+            "images/jatka-pushti.jpg"
+          ],
+          "card_hide": true
+        },
+        {
+          "name": "№27 Kulrang",
+          "name_ru": "№27 Серый",
+          "name_en": "№27 Grey",
+          "hex": "#85878d",
+          "sold_out": true,
+          "images": [
+            "images/jatka-kulrang.jpg"
+          ],
+          "card_hide": true
+        },
+        {
+          "name": "№28 To‘q kulrang",
+          "name_ru": "№28 Тёмно-серый",
+          "name_en": "№28 Dark grey",
+          "hex": "#5b5556",
+          "sold_out": true,
+          "images": [
+            "images/jatka-toq-kulrang.jpg"
+          ],
+          "card_hide": true
+        },
+        {
+          "name": "№29 Kulrang-zaytun",
+          "name_ru": "№29 Серо-оливковый",
+          "name_en": "№29 Grey olive",
+          "hex": "#8f8f80",
+          "sold_out": true,
+          "images": [
+            "images/jatka-kulrang-zaytun.jpg"
+          ],
+          "card_hide": true
+        },
+        {
+          "name": "№30 Zaytun",
+          "name_ru": "№30 Оливковый",
+          "name_en": "№30 Olive",
+          "hex": "#9a9670",
+          "sold_out": true,
+          "images": [
+            "images/jatka-zaytun.jpg",
+            "images/jatka-zaytun-mato.jpg"
+          ],
+          "card_hide": true
+        },
+        {
+          "name": "№31 Fistashka",
+          "name_ru": "№31 Фисташковый",
+          "name_en": "№31 Pistachio",
+          "hex": "#a8ad6c",
+          "sold_out": true,
+          "images": [
+            "images/jatka-fistashka.jpg"
+          ],
+          "card_hide": true
+        }
+      ],
+      "promo_second_pct": 90
+    },
+    {
       "name": "Xitoy tvil sholk ro‘mollar",
       "name_ru": "Китайские платки из твил-шёлка",
       "name_en": "Chinese Twill Silk Scarves",
@@ -4719,434 +5147,6 @@
       "tags": "",
       "ig_video": "",
       "sold_week": 8
-    },
-    {
-      "name": "Turkiya jatka ro‘mollar",
-      "name_ru": "Платки из турецкой жатки",
-      "name_en": "Turkish Jatka Scarves",
-      "images": [],
-      "cover": "",
-      "size": "100 × 100 sm",
-      "size_ru": "100 × 100 см",
-      "size_en": "100 × 100 cm",
-      "material": "Jatka — yumshoq Turkiya paxtasi (Turkiya fabrikasi)",
-      "material_ru": "Жатка — мягкий турецкий хлопок (турецкая фабрика)",
-      "material_en": "Crinkle cotton — soft Turkish cotton (Turkish factory)",
-      "color": "13 xil rang",
-      "color_ru": "13 цветов",
-      "color_en": "13 colours",
-      "description": "Turkiya jatka ro‘mollar — Turkiyadagi fabrikada ishlab chiqarilgan sifatli ro‘mol. 100 × 100 sm, 13 xil rang. Donasi 90 000 so‘m, 2 tasi 100 000 so‘m.",
-      "description_ru": "Платки из турецкой жатки — качественный платок турецкой фабрики. 100 × 100 см, 13 цветов. 90 000 сум, 2 шт. 100 000 сум.",
-      "description_en": "Turkish Jatka Scarves — a quality scarf made at a Turkish factory. 100 × 100 cm, 13 colours. 90,000 UZS each, 2 for 100,000 UZS.",
-      "details": "Turkiya jatka ro‘mollar — Turkiyadagi fabrikada ishlab chiqarilgan sifatli ro‘mollar, do‘konimizning eng ko‘p sotiladiganlaridan.\n\nYumshoq Turkiya paxtasi: havo o‘tkazadi, teriga yoqimli, boshda sirpanmaydi. Burma (jatka) teksturasi tufayli dazmol talab qilmaydi.\n\nO‘lchami 100 × 100 sm. Donasi 90 000 so‘m; 2 ta olsangiz, ikkinchisiga 90% chegirma — 2 tasi jami 100 000 so‘m (savatda o‘zi hisoblanadi).\n\nTo‘plamda 13 xil rang bor — har bir rangni tanlab, rasmini ko‘ring.",
-      "details_ru": "Платки из турецкой жатки — качественные платки турецкой фабрики, одни из самых продаваемых в нашем магазине.\n\nМягкий турецкий хлопок: пропускает воздух, приятен к коже, не соскальзывает. Благодаря жатой фактуре не требует глажки.\n\nРазмер 100 × 100 см. Цена 90 000 сум; при покупке двух на второй скидка 90% — 2 шт. всего 100 000 сум (считается в корзине автоматически).\n\nВ коллекции 13 цветов — выберите цвет, чтобы посмотреть фото.",
-      "details_en": "Turkish jatka scarves — quality scarves from a Turkish factory, among our best sellers.\n\nSoft Turkish cotton: breathable, pleasant on the skin and it doesn’t slip. The crinkled texture needs no ironing.\n\n100 × 100 cm. 90,000 UZS each; buy two and get 90% off the second — 2 for 100,000 UZS in total (applied in the cart automatically).\n\nThe collection has 13 colours — pick one to see its photo.",
-      "care": "30°C da qo‘lda yoki nozik rejimda yuving. Siqmang, tekis holda quriting. Dazmol talab qilmaydi.",
-      "care_ru": "Стирать вручную или в деликатном режиме при 30°C. Не отжимать, сушить в расправленном виде. Глажка не требуется.",
-      "care_en": "Hand or gentle wash at 30°C. Do not wring, dry flat. No ironing needed.",
-      "price": "90 000 so‘m",
-      "price_ru": "90 000 сум",
-      "price_en": "90,000 UZS",
-      "price_note": "2 tasi — 100 000 so‘m (ikkinchisiga 90% chegirma)",
-      "price_note_ru": "2 шт. — 100 000 сум (на второй скидка 90%)",
-      "price_note_en": "2 for 100,000 UZS (90% off the second)",
-      "old_price": "",
-      "old_price_ru": "",
-      "old_price_en": "",
-      "price_number": 90000,
-      "price_usd": 0,
-      "promo3": true,
-      "promo_qty": 2,
-      "promo_total": 100000,
-      "promo_usd": 0,
-      "promo_group": "turkiya-jatka",
-      "badge": "2 tasi 100 000",
-      "badge_ru": "2 за 100 000",
-      "badge_en": "2 for 100,000",
-      "is_new": true,
-      "sold_out": false,
-      "sold_photos": "",
-      "tags": "bir rangli",
-      "ig_video": "",
-      "sold_week": 2,
-      "variants": [
-        {
-          "name": "№1 Bordo",
-          "name_ru": "№1 Бордовый",
-          "name_en": "No.1 Burgundy",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/turkiya-jatka-1.jpg",
-            "images/jatka-bordo-mato.jpg"
-          ],
-          "swatch": "images/turkiya-jatka-1-print.jpg"
-        },
-        {
-          "name": "№2 Qizil",
-          "name_ru": "№2 Красный",
-          "name_en": "No.2 Red",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/turkiya-jatka-2.jpg",
-            "images/birrang-11.jpg"
-          ],
-          "swatch": "images/turkiya-jatka-2-print.jpg"
-        },
-        {
-          "name": "№3 Fuksiya",
-          "name_ru": "№3 Фуксия",
-          "name_en": "№3 Fuchsia",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/turkiya-jatka-3.jpg",
-            "images/jatka-fuksiya.jpg",
-            "images/birrang-2.jpg"
-          ],
-          "swatch": "images/turkiya-jatka-3-print.jpg"
-        },
-        {
-          "name": "№4 To‘q binafsha",
-          "name_ru": "№4 Тёмно-фиолетовый",
-          "name_en": "№4 Dark purple",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/turkiya-jatka-4.jpg"
-          ],
-          "swatch": "images/turkiya-jatka-4-print.jpg"
-        },
-        {
-          "name": "№5 Xantal rang",
-          "name_ru": "№5 Горчичный",
-          "name_en": "No.5 Mustard",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/turkiya-jatka-5.jpg"
-          ],
-          "swatch": "images/turkiya-jatka-5-print.jpg"
-        },
-        {
-          "name": "№6 Karamel",
-          "name_ru": "№6 Карамельный",
-          "name_en": "No.6 Caramel",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/turkiya-jatka-6.jpg"
-          ],
-          "swatch": "images/turkiya-jatka-6-print.jpg"
-        },
-        {
-          "name": "№7 Kakao",
-          "name_ru": "№7 Какао",
-          "name_en": "No.7 Cocoa",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/turkiya-jatka-7.jpg"
-          ],
-          "swatch": "images/turkiya-jatka-7-print.jpg"
-        },
-        {
-          "name": "№8 Oq",
-          "name_ru": "№8 Белый",
-          "name_en": "No.8 White",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/turkiya-jatka-8.jpg",
-            "images/jatka-oq.jpg",
-            "images/birrang-7.jpg"
-          ],
-          "swatch": "images/turkiya-jatka-8-print.jpg"
-        },
-        {
-          "name": "№9 Sutrang",
-          "name_ru": "№9 Молочный",
-          "name_en": "No.9 Ivory",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/turkiya-jatka-9.jpg",
-            "images/jatka-sutrang.jpg",
-            "images/birrang-1.jpg"
-          ],
-          "swatch": "images/turkiya-jatka-9-print.jpg"
-        },
-        {
-          "name": "№10 Pudra",
-          "name_ru": "№10 Пудровый",
-          "name_en": "No.10 Powder",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/turkiya-jatka-10.jpg"
-          ],
-          "swatch": "images/turkiya-jatka-10-print.jpg"
-        },
-        {
-          "name": "№11 Och kulrang-pushti",
-          "name_ru": "№11 Светлый серо-розовый",
-          "name_en": "No.11 Light grey-pink",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/turkiya-jatka-11.jpg"
-          ],
-          "swatch": "images/turkiya-jatka-11-print.jpg"
-        },
-        {
-          "name": "№12 Kulrang-lilak",
-          "name_ru": "№12 Серо-сиреневый",
-          "name_en": "No.12 Grey-lilac",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/turkiya-jatka-12.jpg"
-          ],
-          "swatch": "images/turkiya-jatka-12-print.jpg"
-        },
-        {
-          "name": "№13 Lilak-pushti",
-          "name_ru": "№13 Сиренево-розовый",
-          "name_en": "No.13 Lilac-pink",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/turkiya-jatka-13.jpg"
-          ],
-          "swatch": "images/turkiya-jatka-13-print.jpg"
-        },
-        {
-          "name": "№14 To‘q ko‘k",
-          "name_ru": "№14 Тёмно-синий",
-          "name_en": "№14 Navy",
-          "hex": "",
-          "sold_out": true,
-          "card_hide": true,
-          "images": [
-            "images/birrang-3.jpg",
-            "images/jatka-toq-kok.jpg"
-          ],
-          "swatch": "images/birrang-3.jpg"
-        },
-        {
-          "name": "№15 Lila",
-          "name_ru": "№15 Сиреневый",
-          "name_en": "№15 Lilac",
-          "hex": "",
-          "sold_out": true,
-          "card_hide": true,
-          "images": [
-            "images/birrang-4.jpg"
-          ],
-          "swatch": "images/birrang-4.jpg"
-        },
-        {
-          "name": "№16 To‘q jigarrang",
-          "name_ru": "№16 Тёмно-коричневый",
-          "name_en": "№16 Dark brown",
-          "hex": "",
-          "sold_out": true,
-          "card_hide": true,
-          "images": [
-            "images/birrang-5.jpg"
-          ],
-          "swatch": "images/birrang-5.jpg"
-        },
-        {
-          "name": "№17 To‘q malina",
-          "name_ru": "№17 Тёмно-малиновый",
-          "name_en": "№17 Dark raspberry",
-          "hex": "",
-          "sold_out": true,
-          "card_hide": true,
-          "images": [
-            "images/birrang-6.jpg"
-          ],
-          "swatch": "images/birrang-6.jpg"
-        },
-        {
-          "name": "№18 Shaftoli",
-          "name_ru": "№18 Персиковый",
-          "name_en": "№18 Peach",
-          "hex": "",
-          "sold_out": true,
-          "card_hide": true,
-          "images": [
-            "images/birrang-8.jpg"
-          ],
-          "swatch": "images/birrang-8.jpg"
-        },
-        {
-          "name": "№19 Sariq",
-          "name_ru": "№19 Жёлтый",
-          "name_en": "№19 Yellow",
-          "hex": "",
-          "sold_out": true,
-          "card_hide": true,
-          "images": [
-            "images/birrang-9.jpg"
-          ],
-          "swatch": "images/birrang-9.jpg"
-        },
-        {
-          "name": "№20 Xaki",
-          "name_ru": "№20 Хаки",
-          "name_en": "№20 Khaki",
-          "hex": "",
-          "sold_out": true,
-          "card_hide": true,
-          "images": [
-            "images/birrang-10.jpg"
-          ],
-          "swatch": "images/birrang-10.jpg"
-        },
-        {
-          "name": "№21 Och binafsha",
-          "name_ru": "№21 Светло-фиолетовый",
-          "name_en": "№21 Light purple",
-          "hex": "",
-          "sold_out": true,
-          "card_hide": true,
-          "images": [
-            "images/birrang-12.jpg",
-            "images/jatka-binafsha.jpg"
-          ],
-          "swatch": "images/birrang-12.jpg"
-        },
-        {
-          "name": "№22 Terrakota",
-          "name_ru": "№22 Терракотовый",
-          "name_en": "№22 Terracotta",
-          "hex": "",
-          "sold_out": true,
-          "card_hide": true,
-          "images": [
-            "images/birrang-13.jpg"
-          ],
-          "swatch": "images/birrang-13.jpg"
-        },
-        {
-          "name": "№23 Qora",
-          "name_ru": "№23 Чёрный",
-          "name_en": "№23 Black",
-          "hex": "#1c1a1b",
-          "sold_out": true,
-          "images": [
-            "images/jatka-qora.jpg"
-          ],
-          "card_hide": true
-        },
-        {
-          "name": "№24 Bej",
-          "name_ru": "№24 Бежевый",
-          "name_en": "№24 Beige",
-          "hex": "#c49e7c",
-          "sold_out": true,
-          "images": [
-            "images/jatka-bej.jpg",
-            "images/jatka-bej-mato.jpg"
-          ],
-          "card_hide": true
-        },
-        {
-          "name": "№25 To‘q karamel",
-          "name_ru": "№25 Тёмная карамель",
-          "name_en": "№25 Dark caramel",
-          "hex": "#b77a51",
-          "sold_out": true,
-          "images": [
-            "images/jatka-karamel.jpg"
-          ],
-          "card_hide": true
-        },
-        {
-          "name": "№26 Pushti",
-          "name_ru": "№26 Розовый",
-          "name_en": "№26 Pink",
-          "hex": "#d8a2a4",
-          "sold_out": true,
-          "images": [
-            "images/jatka-pushti.jpg"
-          ],
-          "card_hide": true
-        },
-        {
-          "name": "№27 Kulrang",
-          "name_ru": "№27 Серый",
-          "name_en": "№27 Grey",
-          "hex": "#85878d",
-          "sold_out": true,
-          "images": [
-            "images/jatka-kulrang.jpg"
-          ],
-          "card_hide": true
-        },
-        {
-          "name": "№28 To‘q kulrang",
-          "name_ru": "№28 Тёмно-серый",
-          "name_en": "№28 Dark grey",
-          "hex": "#5b5556",
-          "sold_out": true,
-          "images": [
-            "images/jatka-toq-kulrang.jpg"
-          ],
-          "card_hide": true
-        },
-        {
-          "name": "№29 Kulrang-zaytun",
-          "name_ru": "№29 Серо-оливковый",
-          "name_en": "№29 Grey olive",
-          "hex": "#8f8f80",
-          "sold_out": true,
-          "images": [
-            "images/jatka-kulrang-zaytun.jpg"
-          ],
-          "card_hide": true
-        },
-        {
-          "name": "№30 Zaytun",
-          "name_ru": "№30 Оливковый",
-          "name_en": "№30 Olive",
-          "hex": "#9a9670",
-          "sold_out": true,
-          "images": [
-            "images/jatka-zaytun.jpg",
-            "images/jatka-zaytun-mato.jpg"
-          ],
-          "card_hide": true
-        },
-        {
-          "name": "№31 Fistashka",
-          "name_ru": "№31 Фисташковый",
-          "name_en": "№31 Pistachio",
-          "hex": "#a8ad6c",
-          "sold_out": true,
-          "images": [
-            "images/jatka-fistashka.jpg"
-          ],
-          "card_hide": true
-        }
-      ],
-      "promo_second_pct": 90
     },
     {
       "name": "«ADEL» namozlik",
