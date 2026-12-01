@@ -380,5 +380,17 @@
   "unpaid_title_en": "Payment not completed",
   "unpaid_text": "To‘lov o‘tmadi yoki bekor qilindi. Savatingiz saqlandi — qayta urinib ko‘ring yoki menejer orqali buyurtma bering.",
   "unpaid_text_ru": "Оплата не прошла или была отменена. Корзина сохранена — попробуйте снова или оформите заказ через менеджера.",
-  "unpaid_text_en": "The payment failed or was cancelled. Your cart is saved — try again or order through a manager."
+  "unpaid_text_en": "The payment failed or was cancelled. Your cart is saved — try again or order through a manager.",
+  "upsell_title": "Yana 1 ta oling — ikkinchisiga {p}% chegirma!",
+  "upsell_title_ru": "Возьмите ещё 1 — на второй скидка {p}%!",
+  "upsell_title_en": "Take one more — {p}% off the second!",
+  "upsell_text": "Atigi +{s}, 2 tasi {t}",
+  "upsell_text_ru": "Всего +{s}, 2 шт. за {t}",
+  "upsell_text_en": "Only +{s}, 2 for {t}",
+  "upsell_pick": "Rangini tanlang — savatga qo‘shiladi:",
+  "upsell_pick_ru": "Выберите цвет — он добавится в корзину:",
+  "upsell_pick_en": "Pick a colour to add it to the cart:",
+  "upsell_add": "Qo‘shish",
+  "upsell_add_ru": "Добавить",
+  "upsell_add_en": "Add"
 }

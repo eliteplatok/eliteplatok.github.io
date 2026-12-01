@@ -357,6 +357,12 @@ img.so{filter:grayscale(.55) opacity(.5)}
   .dr-foot .btn{width:100%}
   .ci{display:grid;grid-template-columns:76px 1fr auto;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);align-items:start}
   .ci img{width:76px;height:100px;object-fit:cover;background:var(--bg-2)}
+  .ups{background:var(--bg-2);border-left:2px solid var(--accent);padding:14px 16px;margin:14px 0 4px}
+  .ups b{display:block;font-family:var(--serif);font-weight:400;font-size:19px;line-height:1.25}
+  .ups p{font-size:13px;color:var(--accent);margin-top:4px}
+  .ups small{display:block;font-size:12px;color:var(--muted);margin-top:10px}
+  .ups-g{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+  .ups-g button{width:34px;height:34px;border-radius:50%;border:1px solid rgba(0,0,0,.18);background:var(--c);cursor:pointer;padding:0}
   .ci h4{font-family:var(--serif);font-weight:400;font-size:20px;line-height:1.2}
   .ci .pr{font-size:13px;color:var(--muted);margin-top:4px}
   .qty{display:inline-flex;align-items:center;border:1px solid var(--line);margin-top:12px}
@@ -897,6 +903,20 @@ function cartTotals(lines) {
   });
   return { sum, unknown, saved };
 }
+// Ikkinchi dona uchun taklif: promo_second_pct berilgan, 2 talik aksiyadagi mahsulot savatda toq sonda bo‘lsa — sotuvdagi ranglar bilan
+function upsellHtml(lines, i) {
+  const x = lines[i], p = x.p, pct = +p.promo_second_pct, unit = priceNum(p), total = +p.promo_total;
+  if (!pct || !p.promo3 || p.mk_sale || +p.promo_qty !== 2 || !unit || !(total > unit)) return '';
+  const same = lines.filter(y => y.slug === x.slug);
+  if (same[same.length - 1] !== x || same.reduce((a, y) => a + y.qty, 0) % 2 === 0) return '';
+  const free = k => { const v = p.vars[k], c = cart.find(y => y.slug === x.slug && (y.v || 0) === k), lim = stockOf(p, v); return !p.sold_out && !(v && v.sold_out) && (lim === null || (c ? c.qty : 0) < lim); };
+  const ks = p.vars.map((v, k) => k).filter(free);
+  if (p.vars.length ? !ks.length : !free(0)) return '';
+  const T = (k, d) => txt(String(S_[k] || d).replace('{p}', pct).replace('{s}', fmt(total - unit) + ' ' + S_.currency).replace('{t}', fmt(total) + ' ' + S_.currency));
+  return `<div class="ups"><b>${T('upsell_title', 'Yana 1 ta oling — ikkinchisiga {p}% chegirma!')}</b><p>${T('upsell_text', 'Atigi +{s}, 2 tasi {t}')}</p>${ks.length
+    ? `<small>${T('upsell_pick', 'Rangini tanlang — savatga qo‘shiladi:')}</small><div class="ups-g">${ks.map(k => `<button data-ups="${esc(x.slug)}" data-k="${k}" style="--c:${swBg(p.vars[k])}" aria-label="${esc(p.vars[k].name)}" title="${esc(p.vars[k].name)}"></button>`).join('')}</div>`
+    : `<button class="btn" data-ups="${esc(x.slug)}" data-k="0" style="margin-top:10px">${T('upsell_add', 'Qo‘shish')}</button>`}</div>`;
+}
 function renderCart(view = 'list') {
   const S = S_, dr = document.getElementById('drawer');
   cart = cart.filter(x => { const p = findP(x.slug); return p && (!x.v || p.vars[x.v]); });
@@ -990,14 +1010,15 @@ function renderCart(view = 'list') {
       dr.querySelectorAll('[data-edit]').forEach(b => b.onclick = () => renderCart('form'));
     }
   } else {
-    dr.innerHTML = head(S.cart_title) + `<div class="dr-body">${lines.map(x => `
+    dr.innerHTML = head(S.cart_title) + `<div class="dr-body">${lines.map((x, i) => `
       <div class="ci"><img ${smImg(x.im, 'alt=""')}>
         <div><h4>${txt(x.name)}</h4><div class="pr">${txt(priceText(x.p, S))}</div>
           <div class="qty"><button data-q="-1" data-s="${x.key}" aria-label="${esc(S.qty_less)}">−</button><span>${x.qty}</span><button data-q="1" data-s="${x.key}" aria-label="${esc(S.qty_more)}">+</button></div></div>
-        <button class="rm" data-rm="${x.key}">×</button></div>`).join('')}</div>
+        <button class="rm" data-rm="${x.key}">×</button></div>${upsellHtml(lines, i)}`).join('')}</div>
       <div class="dr-foot">${total}<button class="btn solid" data-go>${txt(S.cart_checkout)}</button></div>`;
     dr.querySelectorAll('[data-q]').forEach(b => b.onclick = () => cartQty(b.dataset.s, +b.dataset.q));
     dr.querySelectorAll('[data-rm]').forEach(b => b.onclick = () => cartQty(b.dataset.rm, -999));
+    dr.querySelectorAll('[data-ups]').forEach(b => b.onclick = () => { cartAdd(b.dataset.ups, +b.dataset.k); toast(S.cart_added); renderCart(); });
     dr.querySelector('[data-go]').onclick = () => renderCart('form');
   }
   dr.querySelectorAll('[data-x]').forEach(b => b.onclick = closeCart);
