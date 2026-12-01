@@ -1349,9 +1349,9 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
-            "images/bodom-sholk-n2.jpg"
+            "images/bodom-sholk-n1.jpg"
           ],
-          "swatch": "images/bodom-sholk-n2-print.jpg"
+          "swatch": "images/bodom-sholk-n1-print.jpg"
         },
         {
           "name": "Pushti",
@@ -1959,9 +1959,9 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
-            "images/bodom-sholk-n1.jpg"
+            "images/bodom-sholk-n2.jpg"
           ],
-          "swatch": "images/bodom-sholk-n1-print.jpg"
+          "swatch": "images/bodom-sholk-n2-print.jpg"
         },
         {
           "name": "Pushti-jigarrang bodom, jigarrang hoshiya",
