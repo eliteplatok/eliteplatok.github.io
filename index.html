@@ -338,7 +338,7 @@ img.so{filter:grayscale(.55) opacity(.5)}
   .qa button:hover{transform:scale(1.08)}
   .qa svg{width:18px;height:18px}
   .qa-fav.on svg,.fav-ic.on svg,.sv-x svg{fill:currentColor}
-  @media (hover:none){.qa{opacity:1;transform:none;top:auto;bottom:10px;flex-direction:row}.qa button{width:34px;height:34px}}
+  @media (hover:none){.qa{opacity:1;transform:none;top:44px;right:8px;gap:6px}.qa button{width:32px;height:32px}.qa svg{width:16px;height:16px}}
   .fav-ic{background:none;border:0;position:relative;cursor:pointer;color:var(--ink);padding:6px}
   .fav-ic svg{width:21px;height:21px;display:block}
   .fav-ic .n{position:absolute;top:-2px;right:-4px;min-width:17px;height:17px;border-radius:9px;background:var(--ink);color:var(--bg);font-size:10px;display:grid;place-items:center;padding:0 4px}
@@ -738,7 +738,7 @@ function card(p, S) {
       ${igVid(p) ? `<a class="igv" href="${esc(igVid(p))}" ${ext} aria-label="${esc(S.card_ig_video || 'Video')}">${IG_ICON}<span>${txt(S.card_ig_video || 'Video')}</span></a>` : ''}
       <span class="so-tag"${soldAt(0) ? '' : ' hidden'}>${txt(S.sold_out_label)}</span>
       <span class="order">${txt(S.card_order_label)}</span>
-      <div class="qa"><button class="qa-fav${isFav(slug) ? ' on' : ''}" data-qfav aria-label="${esc(S.fav_label || 'Saralanganlar')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M18.5 21 12 15.6 5.5 21V4.2c0-.7.5-1.2 1.2-1.2h10.6c.7 0 1.2.5 1.2 1.2z"/></svg></button><button class="qa-cart" data-qcart aria-label="${esc(S.product_add_button)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></button></div></div>
+      <div class="qa"><button class="qa-fav${isFav(slug) ? ' on' : ''}" data-qfav aria-label="${esc(S.fav_label || 'Saralanganlar')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M18.5 21 12 15.6 5.5 21V4.2c0-.7.5-1.2 1.2-1.2h10.6c.7 0 1.2.5 1.2 1.2z"/></svg></button><button class="qa-share" data-qshare aria-label="${esc(S.product_share_button)}" title="${esc(S.product_share_button)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7.5 7.5 12 3l4.5 4.5"/><path d="M5 12v7.5c0 .8.7 1.5 1.5 1.5h11c.8 0 1.5-.7 1.5-1.5V12"/></svg></button><button class="qa-cart" data-qcart aria-label="${esc(S.product_add_button)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></button></div></div>
     <h3>${txt(p.name)}</h3>${p.size || p.material ? `<div class="meta">${txt(p.size || p.material)}</div>` : ''}${sw}
     ${p.description ? `<p class="d">${txt(p.description)}</p>` : ''}
     ${priceHtml(p)}${stockHtml(p)}${soldWeekHtml(p)}
@@ -812,15 +812,7 @@ function openProduct(i, push = true, vi = 0) {
   pm.querySelector('[data-pcart]').onclick = () => { if (sold) return toast(S.sold_out_label); cartAdd(p.slug, vi); toast(S.cart_added); updatePmCart(); };
   updatePmCart();
   pm.querySelector('[data-add]').onclick = () => { if (sold) return; cartAdd(p.slug, vi); toast(S.cart_added); openCart(); };
-  pm.querySelector('[data-share]').onclick = async () => {
-    const url = location.origin + location.pathname + (LANG !== 'uz' ? '?lang=' + LANG : '') + '#' + hash;
-    let ok = false;
-    try { await navigator.clipboard.writeText(url); ok = true; } catch (e) {}
-    if (!ok) try { const ta = document.createElement('textarea'); ta.value = url; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0'; document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, url.length); ok = document.execCommand('copy'); ta.remove(); } catch (e) {}
-    if (ok) toast(S.product_link_copied);
-    if (navigator.share && matchMedia('(pointer:coarse)').matches) { try { await navigator.share({ title: p.name, url }); } catch (e) {} return; }
-    if (!ok) prompt('', url);
-  };
+  pm.querySelector('[data-share]').onclick = () => shareLink(p.name, '#' + hash);
   pm.scrollTop = 0;
   pm.classList.add('open'); document.body.classList.add('lock');
   document.title = `${p.name} — ${S.logo}`;
@@ -843,6 +835,15 @@ function closeProduct(fromPop) {
 function fromHash() {
   const [h, n] = location.hash.split('/'), i = PRODUCTS.findIndex(p => '#' + p.slug === h);
   i >= 0 ? openProduct(i, false, (+n || 1) - 1) : closeProduct(true);
+}
+async function shareLink(name, h) {
+  const url = location.origin + location.pathname + (LANG !== 'uz' ? '?lang=' + LANG : '') + h, S = S_, p = { name };
+    let ok = false;
+    try { await navigator.clipboard.writeText(url); ok = true; } catch (e) {}
+    if (!ok) try { const ta = document.createElement('textarea'); ta.value = url; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0'; document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, url.length); ok = document.execCommand('copy'); ta.remove(); } catch (e) {}
+    if (ok) toast(S.product_link_copied);
+    if (navigator.share && matchMedia('(pointer:coarse)').matches) { try { await navigator.share({ title: p.name, url }); } catch (e) {} return; }
+    if (!ok) prompt('', url);
 }
 /* --- cart --- */
 const MK_PAGE = new URLSearchParams(location.search).has('onalar'); // Onalar kuni sahifasi: /onalar-kuni → /?onalar (aksiya narxi faqat shu yerda, savati alohida)
@@ -1455,6 +1456,7 @@ function boot(again) {
     c.addEventListener('click', e => { if (Math.abs(e.clientX - sx) < 8 && !e.target.closest('.arr, .sw-mini, .qa, .igv')) open(); });
     const P = PRODUCTS[+c.dataset.p], curV = () => P.vars.length ? Math.max(0, map[Math.round(sl.scrollLeft / (sl.clientWidth || 1))] || 0) : 0;
     c.querySelector('[data-qfav]').onclick = e => { e.stopPropagation(); const on = toggleFav(P.slug); e.currentTarget.classList.toggle('on', on); toast(on ? (S_.fav_added || 'Saralanganlarga qo‘shildi') : (S_.fav_removed || 'Saralanganlardan olib tashlandi')); };
+    c.querySelector('[data-qshare]').onclick = e => { e.stopPropagation(); shareLink(P.name, '#' + P.slug + (P.vars.length ? '/' + (curV() + 1) : '')); };
     c.querySelector('[data-qcart]').onclick = e => { e.stopPropagation(); const k = curV(); if (P.sold_out || (P.vars[k] && P.vars[k].sold_out)) return toast(S_.sold_out_label); cartAdd(P.slug, k); toast(S_.cart_added); };
     c.addEventListener('keydown', e => { if (e.key === 'Enter') open(); });
   });
