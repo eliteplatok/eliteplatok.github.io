@@ -24,15 +24,15 @@
       "material": "Haqiqiy angora (Hindiston, Kashmir)",
       "material_ru": "Натуральная ангора (Индия, Кашмир)",
       "material_en": "Genuine angora (Kashmir, India)",
-      "color": "6 xil rang: havorang, kulrang-shaftoli, yashil-kulrang, pushti (2 xil naqsh), to‘q ko‘k",
-      "color_ru": "6 цветов: голубой, серо-персиковый, зелёно-серый, розовый (2 узора), тёмно-синий",
-      "color_en": "6 colours: sky blue, grey-peach, green-grey, pink (2 patterns), navy",
+      "color": "19 xil rang: havorang, kulrang-shaftoli, yashil-kulrang, pushti (2 xil naqsh), to‘q ko‘k va umumiy rasmdagi yana 13 xil rang",
+      "color_ru": "19 цветов: голубой, серо-персиковый, зелёно-серый, розовый (2 узора), тёмно-синий и ещё 13 цветов на общем фото",
+      "color_en": "19 colours: sky blue, grey-peach, green-grey, pink (2 patterns), navy and 13 more in the group photo",
       "description": "Qishki maxsus taklif: −50%! Pashmina 250 000 emas, 125 000 so‘m. Haqiqiy angoradan, Hindistonning Kashmir hududida qo‘lda to‘qilgan qalin kolleksiya. 180 sm, 320 g.",
       "description_ru": "Специальное зимнее предложение: −50%! Пашмина за 125 000 вместо 250 000 сум. Плотная коллекция из натуральной ангоры, сотканная вручную в Кашмире (Индия). 180 см, 320 г.",
       "description_en": "Special winter offer: 50% off! Pashmina for 125,000 instead of 250,000 UZS. A thick collection of genuine angora, hand-woven in Kashmir, India. 180 cm, 320 g.",
-      "details": "❄️ Qishki maxsus taklif: pashminaga −50% chegirma!\n\nPashmina — qalin kolleksiya. Haqiqiy angoradan ishlangan, Hindistonning Kashmir hududida qo‘lda yig‘ib to‘qilgan.\n\nUzunligi 180 sm, og‘irligi 320 g. Qishki maxsus taklifda narxi 250 000 emas, 125 000 so‘m.\n\n6 xil rang, bodom (paisley) naqshli. Har birini tanlab, rasmini ko‘ring.",
-      "details_ru": "❄️ Специальное зимнее предложение: скидка 50% на пашмину!\n\nПашмина — плотная коллекция. Из натуральной ангоры, собрана и соткана вручную в регионе Кашмир (Индия).\n\nДлина 180 см, вес 320 г. По специальному зимнему предложению — 125 000 вместо 250 000 сум.\n\n6 расцветок с узором пейсли. Выберите цвет, чтобы посмотреть фото.",
-      "details_en": "❄️ Special winter offer: 50% off pashmina!\n\nPashmina — a thick collection. Made of genuine angora, hand-gathered and hand-woven in the Kashmir region of India.\n\nLength 180 cm, weight 320 g. Special winter offer price: 125,000 instead of 250,000 UZS.\n\n6 colours with a paisley pattern. Pick one to see its photo.",
+      "details": "❄️ Qishki maxsus taklif: pashminaga −50% chegirma!\n\nPashmina — qalin kolleksiya. Haqiqiy angoradan ishlangan, Hindistonning Kashmir hududida qo‘lda yig‘ib to‘qilgan.\n\nUzunligi 180 sm, og‘irligi 320 g. Qishki maxsus taklifda narxi 250 000 emas, 125 000 so‘m.\n\n19 xil rang. Har birini tanlab, rasmini ko‘ring: 6 tasi alohida suratga olingan, qolgan 13 tasi do‘kondagi umumiy rasmda — nomida rasmdagi joyi yozilgan.",
+      "details_ru": "❄️ Специальное зимнее предложение: скидка 50% на пашмину!\n\nПашмина — плотная коллекция. Из натуральной ангоры, собрана и соткана вручную в регионе Кашмир (Индия).\n\nДлина 180 см, вес 320 г. По специальному зимнему предложению — 125 000 вместо 250 000 сум.\n\n19 расцветок. Выберите цвет, чтобы посмотреть фото: 6 сняты отдельно, остальные 13 — на общем фото из магазина, в названии указано место на фото.",
+      "details_en": "❄️ Special winter offer: 50% off pashmina!\n\nPashmina — a thick collection. Made of genuine angora, hand-gathered and hand-woven in the Kashmir region of India.\n\nLength 180 cm, weight 320 g. Special winter offer price: 125,000 instead of 250,000 UZS.\n\n19 colours. Pick one to see its photo: 6 are photographed separately, the other 13 are in the group shop photo — the name says where to find it.",
       "care": "",
       "care_ru": "",
       "care_en": "",
@@ -121,6 +121,149 @@
           ],
           "sold_out": false,
           "card_hide": false
+        },
+        {
+          "name": "Qora, yashil-qizil bodom naqshli (umumiy rasmda: yuqori qator, 2-chi)",
+          "name_ru": "Чёрный, зелёно-красный пейсли (на общем фото: верхний ряд, 2-й)",
+          "name_en": "Black, green-red paisley (in the group photo: top row, 2nd)",
+          "images": [
+            "images/pashmina-ranglar.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "hex": "#2a2e2a"
+        },
+        {
+          "name": "Qizil-terrakota gulli (umumiy rasmda: yuqori qator, 3-chi)",
+          "name_ru": "Красно-терракотовый с цветами (на общем фото: верхний ряд, 3-й)",
+          "name_en": "Terracotta red floral (in the group photo: top row, 3rd)",
+          "images": [
+            "images/pashmina-ranglar.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "hex": "#9c3a2e"
+        },
+        {
+          "name": "To‘q yashil, mayda naqshli (umumiy rasmda: yuqori qator, 4-chi)",
+          "name_ru": "Тёмно-зелёный, мелкий узор (на общем фото: верхний ряд, 4-й)",
+          "name_en": "Dark green, fine pattern (in the group photo: top row, 4th)",
+          "images": [
+            "images/pashmina-ranglar.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "hex": "#2f4a35"
+        },
+        {
+          "name": "Och bej, rangli naqshli (umumiy rasmda: yuqori qator, 5-chi)",
+          "name_ru": "Светло-бежевый с цветным узором (на общем фото: верхний ряд, 5-й)",
+          "name_en": "Light beige, colourful pattern (in the group photo: top row, 5th)",
+          "images": [
+            "images/pashmina-ranglar.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "hex": "#d9b9a0"
+        },
+        {
+          "name": "To‘q yashil gulli (umumiy rasmda: yuqori qator, 6-chi)",
+          "name_ru": "Тёмно-зелёный с цветами (на общем фото: верхний ряд, 6-й)",
+          "name_en": "Dark green floral (in the group photo: top row, 6th)",
+          "images": [
+            "images/pashmina-ranglar.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "hex": "#2e4a36"
+        },
+        {
+          "name": "Lila-kulrang gulli (umumiy rasmda: yuqori qator, o‘ngda)",
+          "name_ru": "Сиренево-серый с цветами (на общем фото: верхний ряд, справа)",
+          "name_en": "Lilac-grey floral (in the group photo: top row, right)",
+          "images": [
+            "images/pashmina-ranglar.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "hex": "#a9a6bd"
+        },
+        {
+          "name": "Qora, qizil-pushti gulli (umumiy rasmda: o‘rta qator, 1-chi)",
+          "name_ru": "Чёрный, красно-розовые цветы (на общем фото: средний ряд, 1-й)",
+          "name_en": "Black, red-pink floral (in the group photo: middle row, 1st)",
+          "images": [
+            "images/pashmina-ranglar.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "hex": "#2a2224"
+        },
+        {
+          "name": "Kumushrang-oq gulli (umumiy rasmda: o‘rta qator, 2-chi)",
+          "name_ru": "Серебристо-белый с цветами (на общем фото: средний ряд, 2-й)",
+          "name_en": "Silver-white floral (in the group photo: middle row, 2nd)",
+          "images": [
+            "images/pashmina-ranglar.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "hex": "#c9c5b8"
+        },
+        {
+          "name": "Xantal rang, katta bodom naqshli (umumiy rasmda: o‘rta qator, 3-chi)",
+          "name_ru": "Горчичный, крупный пейсли (на общем фото: средний ряд, 3-й)",
+          "name_en": "Mustard, large paisley (in the group photo: middle row, 3rd)",
+          "images": [
+            "images/pashmina-ranglar.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "hex": "#b8893a"
+        },
+        {
+          "name": "Oq, havorang hoshiyali (umumiy rasmda: o‘rta qator, 4-chi)",
+          "name_ru": "Белый с голубой каймой (на общем фото: средний ряд, 4-й)",
+          "name_en": "White, sky-blue border (in the group photo: middle row, 4th)",
+          "images": [
+            "images/pashmina-ranglar.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "hex": "#e8e3da"
+        },
+        {
+          "name": "Apelsin-xantal gulli (umumiy rasmda: o‘rta qator, 5-chi)",
+          "name_ru": "Оранжево-горчичный с цветами (на общем фото: средний ряд, 5-й)",
+          "name_en": "Orange-mustard floral (in the group photo: middle row, 5th)",
+          "images": [
+            "images/pashmina-ranglar.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "hex": "#c58a3a"
+        },
+        {
+          "name": "Qizil, katta bodom naqshli (umumiy rasmda: pastki qator, chapda)",
+          "name_ru": "Красный, крупный пейсли (на общем фото: нижний ряд, слева)",
+          "name_en": "Red, large paisley (in the group photo: bottom row, left)",
+          "images": [
+            "images/pashmina-ranglar.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "hex": "#8e2a22"
+        },
+        {
+          "name": "Zaytun-jigarrang, oltinrang naqshli (umumiy rasmda: pastki qator, o‘ngda)",
+          "name_ru": "Оливково-коричневый с золотистым узором (на общем фото: нижний ряд, справа)",
+          "name_en": "Olive-brown, golden pattern (in the group photo: bottom row, right)",
+          "images": [
+            "images/pashmina-ranglar.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "hex": "#5e4a2a"
         }
       ]
     },
