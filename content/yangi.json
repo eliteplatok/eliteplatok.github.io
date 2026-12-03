@@ -16,25 +16,23 @@
       "name": "Pashmina ro‘mollar",
       "name_ru": "Палантины пашмина",
       "name_en": "Pashmina Shawls",
-      "images": [
-        "images/pashmina-2.jpg"
-      ],
-      "cover": "",
+      "images": [],
+      "cover": "images/pashmina-v5.jpg",
       "size": "Uzunligi 180 sm, og‘irligi 320 g",
       "size_ru": "Длина 180 см, вес 320 г",
       "size_en": "Length 180 cm, weight 320 g",
       "material": "Haqiqiy angora (Hindiston, Kashmir)",
       "material_ru": "Натуральная ангора (Индия, Кашмир)",
       "material_en": "Genuine angora (Kashmir, India)",
-      "color": "",
-      "color_ru": "",
-      "color_en": "",
+      "color": "6 xil rang: havorang, kulrang-shaftoli, yashil-kulrang, malina, och pushti, to‘q ko‘k",
+      "color_ru": "6 цветов: голубой, серо-персиковый, зелёно-серый, малиновый, светло-розовый, тёмно-синий",
+      "color_en": "6 colours: sky blue, grey-peach, green-grey, raspberry, light pink, navy",
       "description": "Qishki maxsus taklif: −50%! Pashmina 250 000 emas, 125 000 so‘m. Haqiqiy angoradan, Hindistonning Kashmir hududida qo‘lda to‘qilgan qalin kolleksiya. 180 sm, 320 g.",
       "description_ru": "Специальное зимнее предложение: −50%! Пашмина за 125 000 вместо 250 000 сум. Плотная коллекция из натуральной ангоры, сотканная вручную в Кашмире (Индия). 180 см, 320 г.",
       "description_en": "Special winter offer: 50% off! Pashmina for 125,000 instead of 250,000 UZS. A thick collection of genuine angora, hand-woven in Kashmir, India. 180 cm, 320 g.",
-      "details": "❄️ Qishki maxsus taklif: pashminaga −50% chegirma!\n\nPashmina — qalin kolleksiya. Haqiqiy angoradan ishlangan, Hindistonning Kashmir hududida qo‘lda yig‘ib to‘qilgan.\n\nUzunligi 180 sm, og‘irligi 320 g. Qishki maxsus taklifda narxi 250 000 emas, 125 000 so‘m.\n\nBarcha ranglarni Instagramdagi videoda ko‘ring — suratlar tez orada saytga qo‘shiladi.",
-      "details_ru": "❄️ Специальное зимнее предложение: скидка 50% на пашмину!\n\nПашмина — плотная коллекция. Из натуральной ангоры, собрана и соткана вручную в регионе Кашмир (Индия).\n\nДлина 180 см, вес 320 г. По специальному зимнему предложению — 125 000 вместо 250 000 сум.\n\nВсе расцветки смотрите в видео в Instagram — фото скоро появятся на сайте.",
-      "details_en": "❄️ Special winter offer: 50% off pashmina!\n\nPashmina — a thick collection. Made of genuine angora, hand-gathered and hand-woven in the Kashmir region of India.\n\nLength 180 cm, weight 320 g. Special winter offer price: 125,000 instead of 250,000 UZS.\n\nSee all colours in the Instagram video — photos will be added to the site soon.",
+      "details": "❄️ Qishki maxsus taklif: pashminaga −50% chegirma!\n\nPashmina — qalin kolleksiya. Haqiqiy angoradan ishlangan, Hindistonning Kashmir hududida qo‘lda yig‘ib to‘qilgan.\n\nUzunligi 180 sm, og‘irligi 320 g. Qishki maxsus taklifda narxi 250 000 emas, 125 000 so‘m.\n\n6 xil rang, bodom (paisley) naqshli. Har birini tanlab, rasmini ko‘ring.",
+      "details_ru": "❄️ Специальное зимнее предложение: скидка 50% на пашмину!\n\nПашмина — плотная коллекция. Из натуральной ангоры, собрана и соткана вручную в регионе Кашмир (Индия).\n\nДлина 180 см, вес 320 г. По специальному зимнему предложению — 125 000 вместо 250 000 сум.\n\n6 расцветок с узором пейсли. Выберите цвет, чтобы посмотреть фото.",
+      "details_en": "❄️ Special winter offer: 50% off pashmina!\n\nPashmina — a thick collection. Made of genuine angora, hand-gathered and hand-woven in the Kashmir region of India.\n\nLength 180 cm, weight 320 g. Special winter offer price: 125,000 instead of 250,000 UZS.\n\n6 colours with a paisley pattern. Pick one to see its photo.",
       "care": "",
       "care_ru": "",
       "care_en": "",
@@ -60,9 +58,71 @@
       "is_new": true,
       "sold_out": false,
       "sold_photos": "",
-      "tags": "",
+      "tags": "printli",
       "ig_video": "https://www.instagram.com/reel/DgK8FsWsvLg/",
-      "sold_week": 2
+      "sold_week": 2,
+      "variants": [
+        {
+          "name": "Havorang, bodom naqshli",
+          "name_ru": "Голубой пейсли",
+          "name_en": "Sky blue paisley",
+          "images": [
+            "images/pashmina-v1.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Kulrang-shaftoli",
+          "name_ru": "Серо-персиковый",
+          "name_en": "Grey-peach",
+          "images": [
+            "images/pashmina-v2.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Yashil-kulrang",
+          "name_ru": "Зелёно-серый",
+          "name_en": "Green-grey",
+          "images": [
+            "images/pashmina-v3.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Malina",
+          "name_ru": "Малиновый",
+          "name_en": "Raspberry",
+          "images": [
+            "images/pashmina-v4.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Och pushti, rangli bodom naqshli",
+          "name_ru": "Светло-розовый с цветным пейсли",
+          "name_en": "Light pink, colourful paisley",
+          "images": [
+            "images/pashmina-v5.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "To‘q ko‘k, rangli bodom naqshli",
+          "name_ru": "Тёмно-синий с цветным пейсли",
+          "name_en": "Navy, colourful paisley",
+          "images": [
+            "images/pashmina-v6.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
     },
     {
       "name": "Kashemir 90/90",
@@ -4337,22 +4397,22 @@
       "images": [
         "images/bandamka.jpg"
       ],
-      "cover": "",
+      "cover": "images/bandamka-13.jpg",
       "size": "60 × 60 sm",
       "size_ru": "60 × 60 см",
       "size_en": "60 × 60 cm",
       "material": "Italyan sholki",
       "material_ru": "Итальянский шёлк",
       "material_en": "Italian silk",
-      "color": "",
-      "color_ru": "",
-      "color_en": "",
+      "color": "16 xil print",
+      "color_ru": "16 принтов",
+      "color_en": "16 prints",
       "description": "Trenddagi bandamkalar (kosinka) — italyan sholki, 60 × 60 sm. Donasi 99 000 so‘m, 3 tasi 200 000 so‘m.",
       "description_ru": "Трендовые бандамки (косынки) — итальянский шёлк, 60 × 60 см. 99 000 сум, 3 шт. 200 000 сум.",
       "description_en": "Trendy bandana scarves — Italian silk, 60 × 60 cm. 99,000 UZS each, 3 for 200,000 UZS.",
-      "details": "Bandamka (kosinka) — trenddagi kichik ro‘mol: boshga, bo‘yinga yoki sumkaga bog‘lash mumkin. Italyan sholkidan, mayin va yengil. O‘lchami 60 × 60 sm.\n\nDonasi 99 000 so‘m, istalgan 3 tasi — 200 000 so‘m (maxsus narx savatda o‘zi hisoblanadi).\n\nBarcha ranglar va printlarni Instagramdagi videoda ko‘ring — suratlar tez orada saytga qo‘shiladi.",
-      "details_ru": "Бандамка (косынка) — трендовый небольшой платок: можно повязать на голову, шею или сумку. Итальянский шёлк, нежный и лёгкий. Размер 60 × 60 см.\n\nЦена 99 000 сум, любые 3 — 200 000 сум (специальная цена считается в корзине автоматически).\n\nВсе расцветки и принты смотрите в видео в Instagram — фото скоро появятся на сайте.",
-      "details_en": "Bandana scarf — a trendy small scarf to tie on the head, neck or bag. Italian silk, soft and light. 60 × 60 cm.\n\n99,000 UZS each, any 3 for 200,000 UZS (the special price is applied in the cart automatically).\n\nSee all colours and prints in the Instagram video — photos will be added to the site soon.",
+      "details": "Bandamka (kosinka) — trenddagi kichik ro‘mol: boshga, bo‘yinga yoki sumkaga bog‘lash mumkin. Italyan sholkidan, mayin va yengil. O‘lchami 60 × 60 sm.\n\nDonasi 99 000 so‘m, istalgan 3 tasi — 200 000 so‘m (maxsus narx savatda o‘zi hisoblanadi).\n\n16 xil print: gulli, no‘xatli, chiziqli va geometrik. Har birini tanlab, rasmini ko‘ring.",
+      "details_ru": "Бандамка (косынка) — трендовый небольшой платок: можно повязать на голову, шею или сумку. Итальянский шёлк, нежный и лёгкий. Размер 60 × 60 см.\n\nЦена 99 000 сум, любые 3 — 200 000 сум (специальная цена считается в корзине автоматически).\n\n16 принтов: цветочные, в горошек, в полоску и геометрические. Выберите принт, чтобы посмотреть фото.",
+      "details_en": "Bandana scarf — a trendy small scarf to tie on the head, neck or bag. Italian silk, soft and light. 60 × 60 cm.\n\n99,000 UZS each, any 3 for 200,000 UZS (the special price is applied in the cart automatically).\n\n16 prints: floral, polka dot, striped and geometric. Pick a print to see its photo.",
       "care": "",
       "care_ru": "",
       "care_en": "",
@@ -4378,8 +4438,170 @@
       "is_new": true,
       "sold_out": false,
       "sold_photos": "",
-      "tags": "",
-      "ig_video": "https://www.instagram.com/reel/Dd1IqeIxa6t/"
+      "tags": "printli",
+      "ig_video": "https://www.instagram.com/reel/Dd1IqeIxa6t/",
+      "variants": [
+        {
+          "name": "№1 Pushti, qizil gulli",
+          "name_ru": "№1 Розовый с красными цветами",
+          "name_en": "№1 Pink, red floral",
+          "images": [
+            "images/bandamka-1.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№2 Sutrang, pushti gulli",
+          "name_ru": "№2 Молочный с розовыми цветами",
+          "name_en": "№2 Milky, pink floral",
+          "images": [
+            "images/bandamka-2.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№3 Oq-qora, chiziqli gulli",
+          "name_ru": "№3 Чёрно-белый, полоски и цветы",
+          "name_en": "№3 Black-white, stripes and flowers",
+          "images": [
+            "images/bandamka-3.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№4 Oq-qora manzarali",
+          "name_ru": "№4 Чёрно-белый пейзажный",
+          "name_en": "№4 Black-white landscape",
+          "images": [
+            "images/bandamka-4.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№5 Bej, yulduzchali",
+          "name_ru": "№5 Бежевый со звёздочками",
+          "name_en": "№5 Beige with stars",
+          "images": [
+            "images/bandamka-5.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№6 Qizil-qora, zanjirli",
+          "name_ru": "№6 Красно-чёрный с цепями",
+          "name_en": "№6 Red-black with chains",
+          "images": [
+            "images/bandamka-6.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№7 Oq, qora no‘xatli",
+          "name_ru": "№7 Белый в чёрный горошек",
+          "name_en": "№7 White, black polka dots",
+          "images": [
+            "images/bandamka-7.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№8 Yashil-sutrang",
+          "name_ru": "№8 Зелёно-молочный",
+          "name_en": "№8 Green-milky",
+          "images": [
+            "images/bandamka-8.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№9 Oq-qora atirgulli",
+          "name_ru": "№9 Чёрно-белый с розами",
+          "name_en": "№9 Black-white roses",
+          "images": [
+            "images/bandamka-9.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№10 Sutrang, mayda gulli",
+          "name_ru": "№10 Молочный в мелкий цветок",
+          "name_en": "№10 Milky, small flowers",
+          "images": [
+            "images/bandamka-10.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№11 Jigarrang no‘xatli",
+          "name_ru": "№11 Коричневый в горошек",
+          "name_en": "№11 Brown polka dots",
+          "images": [
+            "images/bandamka-11.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№12 Pushti, chiziqli",
+          "name_ru": "№12 Розовый в полоску",
+          "name_en": "№12 Pink stripes",
+          "images": [
+            "images/bandamka-12.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№13 Sariq-ko‘k rombli",
+          "name_ru": "№13 Жёлто-синий с ромбами",
+          "name_en": "№13 Yellow-blue diamonds",
+          "images": [
+            "images/bandamka-13.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№14 Oq-zaytun manzarali",
+          "name_ru": "№14 Бело-оливковый пейзажный",
+          "name_en": "№14 White-olive landscape",
+          "images": [
+            "images/bandamka-14.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№15 Oq, qizil lolali",
+          "name_ru": "№15 Белый с красными тюльпанами",
+          "name_en": "№15 White, red tulips",
+          "images": [
+            "images/bandamka-15.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№16 Ko‘k-sariq geometrik",
+          "name_ru": "№16 Сине-жёлтый геометрический",
+          "name_en": "№16 Blue-yellow geometric",
+          "images": [
+            "images/bandamka-16.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
     },
     {
       "name": "«MOONIS» abaya",
@@ -4444,22 +4666,22 @@
       "name_ru": "Дагестанские платки из твил-шёлка",
       "name_en": "Dagestan Twill Silk Scarves",
       "images": [],
-      "cover": "images/dagiston-tvil-5.jpg",
+      "cover": "images/dagiston-p2544.jpg",
       "size": "90 × 90 sm",
       "size_ru": "90 × 90 см",
       "size_en": "90 × 90 cm",
       "material": "Tvil sholk",
       "material_ru": "Твил-шёлк",
       "material_en": "Twill silk",
-      "color": "13 xil print: mashhur brendlar uslubi va yevro stil",
-      "color_ru": "13 принтов: в стиле известных брендов и евростиль",
-      "color_en": "13 prints: famous-brand style and Euro style",
+      "color": "23 xil print: mashhur brendlar uslubi va yevro stil",
+      "color_ru": "23 принта: в стиле известных брендов и евростиль",
+      "color_en": "23 prints: famous-brand style and Euro style",
       "description": "Dog‘iston tvil sholk, 90 × 90 sm — 115 000 so‘m, 2 tasi 180 000 so‘m (2026-yil oxirigacha).",
       "description_ru": "Дагестанский твил-шёлк, 90 × 90 см — 115 000 сум, 2 шт. 180 000 сум (до конца 2026 года).",
       "description_en": "Dagestan twill silk, 90 × 90 cm — 115,000 UZS, 2 for 180,000 UZS (until the end of 2026).",
-      "details": "Dog‘iston tvil sholk ro‘mollari — zich, silliq va mayin jiloli mato. Boshda chiroyli turadi, shaklini yaxshi ushlaydi va kam g‘ijimlanadi. O‘lchami 90 × 90 sm.\n\nTo‘plamda 13 xil print: mashhur brendlar uslubidagi monogramma va zanjir naqshlari hamda yevro stildagi gulli, geometrik va halqali dizaynlar. Har bir printni tanlab, rasmini ko‘ring.\n\nDonasi 115 000 so‘m, istalgan 2 tasi — 180 000 so‘m. Maxsus narx 2026-yil oxirigacha amal qiladi (savatda o‘zi hisoblanadi).",
-      "details_ru": "Дагестанские платки из твил-шёлка — плотная гладкая ткань с мягким блеском. Красиво ложится, хорошо держит форму и мало мнётся. Размер 90 × 90 см.\n\nВ коллекции 13 принтов: монограммы и цепи в стиле известных брендов, а также цветочные, геометрические и кольцевые узоры в евростиле. Выберите принт, чтобы посмотреть фото.\n\nЦена 115 000 сум, любые 2 — 180 000 сум. Специальная цена действует до конца 2026 года (считается в корзине автоматически).",
-      "details_en": "Dagestan twill silk scarves — dense, smooth fabric with a soft sheen. Drapes beautifully, holds its shape and barely creases. Size 90 × 90 cm.\n\nThe collection has 13 prints: monograms and chains in the style of famous brands, plus Euro-style florals, geometrics and ring patterns. Pick a print to see its photo.\n\n115,000 UZS each, any 2 for 180,000 UZS. The special price is valid until the end of 2026 (applied in the cart automatically).",
+      "details": "Dog‘iston tvil sholk ro‘mollari — zich, silliq va mayin jiloli mato. Boshda chiroyli turadi, shaklini yaxshi ushlaydi va kam g‘ijimlanadi. O‘lchami 90 × 90 sm.\n\nTo‘plamda 23 xil print: mashhur brendlar uslubidagi monogramma va zanjir naqshlari hamda yevro stildagi gulli, geometrik va halqali dizaynlar. Har bir printni tanlab, rasmini ko‘ring.\n\nDonasi 115 000 so‘m, istalgan 2 tasi — 180 000 so‘m. Maxsus narx 2026-yil oxirigacha amal qiladi (savatda o‘zi hisoblanadi).",
+      "details_ru": "Дагестанские платки из твил-шёлка — плотная гладкая ткань с мягким блеском. Красиво ложится, хорошо держит форму и мало мнётся. Размер 90 × 90 см.\n\nВ коллекции 23 принта: монограммы и цепи в стиле известных брендов, а также цветочные, геометрические и кольцевые узоры в евростиле. Выберите принт, чтобы посмотреть фото.\n\nЦена 115 000 сум, любые 2 — 180 000 сум. Специальная цена действует до конца 2026 года (считается в корзине автоматически).",
+      "details_en": "Dagestan twill silk scarves — dense, smooth fabric with a soft sheen. Drapes beautifully, holds its shape and barely creases. Size 90 × 90 cm.\n\nThe collection has 23 prints: monograms and chains in the style of famous brands, plus Euro-style florals, geometrics and ring patterns. Pick a print to see its photo.\n\n115,000 UZS each, any 2 for 180,000 UZS. The special price is valid until the end of 2026 (applied in the cart automatically).",
       "care": "30°C da qo‘lda yuving. Siqmang, soyada quriting. Past haroratda teskari tomonidan dazmollang.",
       "care_ru": "Ручная стирка при 30°C. Не отжимать, сушить в тени. Гладить с изнанки при низкой температуре.",
       "care_en": "Hand wash at 30°C. Do not wring, dry in the shade. Iron inside out at low temperature.",
@@ -4495,6 +4717,7 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
+            "images/dagiston-p2560.jpg",
             "images/dagiston-tvil-1.jpg"
           ],
           "swatch": "images/dagiston-tvil-1.jpg"
@@ -4507,6 +4730,7 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
+            "images/dagiston-p2558.jpg",
             "images/dagiston-tvil-2.jpg"
           ],
           "swatch": "images/dagiston-tvil-2.jpg"
@@ -4519,6 +4743,7 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
+            "images/dagiston-p2543.jpg",
             "images/dagiston-tvil-3.jpg"
           ],
           "swatch": "images/dagiston-tvil-3.jpg"
@@ -4531,6 +4756,7 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
+            "images/dagiston-p2551.jpg",
             "images/dagiston-tvil-4.jpg"
           ],
           "swatch": "images/dagiston-tvil-4.jpg"
@@ -4543,6 +4769,7 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
+            "images/dagiston-p2544.jpg",
             "images/dagiston-tvil-5.jpg"
           ],
           "swatch": "images/dagiston-tvil-5.jpg"
@@ -4555,6 +4782,7 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
+            "images/dagiston-p2547.jpg",
             "images/dagiston-tvil-6.jpg"
           ],
           "swatch": "images/dagiston-tvil-6.jpg"
@@ -4567,6 +4795,7 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
+            "images/dagiston-p2545.jpg",
             "images/dagiston-tvil-7.jpg"
           ],
           "swatch": "images/dagiston-tvil-7.jpg"
@@ -4579,6 +4808,7 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
+            "images/dagiston-p2548.jpg",
             "images/dagiston-tvil-8.jpg"
           ],
           "swatch": "images/dagiston-tvil-8.jpg"
@@ -4591,6 +4821,7 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
+            "images/dagiston-p2546.jpg",
             "images/dagiston-tvil-9.jpg"
           ],
           "swatch": "images/dagiston-tvil-9.jpg"
@@ -4603,6 +4834,7 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
+            "images/dagiston-p2561.jpg",
             "images/dagiston-tvil-10.jpg"
           ],
           "swatch": "images/dagiston-tvil-10.jpg"
@@ -4615,6 +4847,7 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
+            "images/dagiston-p2541.jpg",
             "images/dagiston-tvil-11.jpg"
           ],
           "swatch": "images/dagiston-tvil-11.jpg"
@@ -4627,6 +4860,7 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
+            "images/dagiston-p2540.jpg",
             "images/dagiston-tvil-12.jpg"
           ],
           "swatch": "images/dagiston-tvil-12.jpg"
@@ -4639,9 +4873,110 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
+            "images/dagiston-p2559.jpg",
             "images/dagiston-tvil-13.jpg"
           ],
           "swatch": "images/dagiston-tvil-13.jpg"
+        },
+        {
+          "name": "№14 Jigarrang, oq no‘xatli",
+          "name_ru": "№14 Коричневый в белый горошек",
+          "name_en": "№14 Brown, white polka dots",
+          "images": [
+            "images/dagiston-p2539.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№15 Bordo-oq gulli",
+          "name_ru": "№15 Бордово-белый цветочный",
+          "name_en": "№15 Burgundy-white floral",
+          "images": [
+            "images/dagiston-p2542.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№16 To‘q ko‘k gulli",
+          "name_ru": "№16 Тёмно-синий цветочный",
+          "name_en": "№16 Navy floral",
+          "images": [
+            "images/dagiston-p2549.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№17 Kulrang-oq yirik gulli",
+          "name_ru": "№17 Серо-белый с крупными цветами",
+          "name_en": "№17 Grey-white large floral",
+          "images": [
+            "images/dagiston-p2550.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№18 Qora bodom naqshli",
+          "name_ru": "№18 Чёрный пейсли",
+          "name_en": "№18 Black paisley",
+          "images": [
+            "images/dagiston-p2552.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№19 Oq-kulrang bodom naqshli",
+          "name_ru": "№19 Бело-серый пейсли",
+          "name_en": "№19 White-grey paisley",
+          "images": [
+            "images/dagiston-p2553.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№20 Qora, oq no‘xatli",
+          "name_ru": "№20 Чёрный в белый горошек",
+          "name_en": "№20 Black, white polka dots",
+          "images": [
+            "images/dagiston-p2554.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№21 Oq-ko‘k to‘lqinli",
+          "name_ru": "№21 Бело-синий с волнами",
+          "name_en": "№21 White-blue waves",
+          "images": [
+            "images/dagiston-p2555.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№22 Oq, qora no‘xatli",
+          "name_ru": "№22 Белый в чёрный горошек",
+          "name_en": "№22 White, black polka dots",
+          "images": [
+            "images/dagiston-p2556.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№23 Yashil bodom naqshli",
+          "name_ru": "№23 Зелёный пейсли",
+          "name_en": "№23 Green paisley",
+          "images": [
+            "images/dagiston-p2557.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
         }
       ],
       "sold_week": 24,
@@ -5852,22 +6187,22 @@
       "name_ru": "Жаккардовые платки",
       "name_en": "Jacquard scarves",
       "images": [],
-      "cover": "images/jakkard-1.jpg",
+      "cover": "images/jakkard-n15.jpg",
       "size": "1 × 1 m (100 × 100 sm)",
       "size_ru": "1 × 1 м (100 × 100 см)",
       "size_en": "1 × 1 m (100 × 100 cm)",
       "material": "Jakkard, tovlanuvchi ipaksimon mato",
       "material_ru": "Жаккард, переливающаяся шелковистая ткань",
       "material_en": "Jacquard, shimmering silky fabric",
-      "color": "15 xil rang: oltinrang, bordo, to‘q ko‘k, yashil, jigarrang, lila-mis va boshqalar",
-      "color_ru": "15 цветов: золотистый, бордовый, тёмно-синий, зелёный, коричневый, розовый, лилово-медный и другие",
-      "color_en": "15 colours: gold, burgundy, navy, green, brown, pink, lilac-copper and more",
+      "color": "16 xil rang: bordo, lila, kumush-lila, lila-mis, to‘q ko‘k-zaytun, pushti-oltin va boshqalar",
+      "color_ru": "16 цветов: бордовый, лиловый, серебристо-лиловый, лилово-медный, тёмно-синий с оливковым, розово-золотистый и другие",
+      "color_en": "16 colours: burgundy, lilac, silver-lilac, lilac-copper, navy-olive, pink-gold and more",
       "description": "Tovlanuvchi bodom naqsh va oltin hoshiya — har qanday tadbirda e’tibor markazida bo‘lasiz.",
       "description_ru": "Переливающийся узор пейсли и золотая кайма — вы будете в центре внимания на любом мероприятии.",
       "description_en": "A shimmering paisley pattern and gold border — you’ll be the centre of attention at any event.",
-      "details": "Jakkard ro‘mollarimiz — tantanali kunlar uchun yaratilgan. Bodom (paisley) naqshi matoga bosilmagan, balki uning ichiga to‘qilgan: shuning uchun naqsh yuvilganda o‘chmaydi va har bir burilishda yorug‘likda nafis tovlanadi. Chetidagi oltinrang hoshiya ro‘molga qimmatbaho, boy ko‘rinish beradi.\n\nO‘lchami 1 × 1 metr — boshni to‘liq yopadi, ko‘krak qismigacha chiroyli tushadi va har xil usulda o‘rashga yetadi. Mato silliq, og‘irligi o‘rtacha: sirpanib ketmaydi, burmalari tartibli turadi, ignasiz ham shaklini ushlaydi.\n\n15 xil rangdan o‘zingizga mosini tanlang: oltinrang va mis tuslari kechki tadbirlar uchun, bordo va to‘q ko‘k — klassik obraz uchun, pushti va lila — nozik, ayollarga xos ko‘rinish uchun. To‘y, nikoh, mavlud, bayram va mehmondorchilik — har biriga mos. Onangiz, opa-singlingiz yoki dugonangizga sovg‘a sifatida ham ajoyib tanlov.",
-      "details_ru": "Наши жаккардовые платки созданы для торжественных дней. Узор пейсли не напечатан на ткани, а вплетён в неё: поэтому он не стирается и изящно переливается на свету при каждом повороте. Золотистая кайма по краю придаёт платку дорогой, богатый вид.\n\nРазмер 1 × 1 метр — полностью закрывает голову, красиво ниспадает до груди и подходит для разных способов завязывания. Ткань гладкая, средней плотности: не соскальзывает, складки лежат аккуратно, держит форму даже без булавок.\n\nВыберите свой из 15 цветов: золотистые и медные оттенки — для вечерних мероприятий, бордовый и тёмно-синий — для классического образа, розовый и лиловый — для нежного, женственного вида. Свадьба, никах, мавлид, праздник и походы в гости — подойдёт для каждого случая. Прекрасный выбор и в подарок маме, сестре или подруге.",
-      "details_en": "Our jacquard scarves are made for celebrations. The paisley pattern isn’t printed on the fabric but woven into it, so it never washes out and shimmers elegantly in the light with every turn. The gold border adds a rich, luxurious look.\n\nThe 1 × 1 metre size fully covers the head, drapes beautifully down to the chest and is enough for many ways of wrapping. The fabric is smooth and of medium weight: it doesn’t slip, the folds stay neat and it holds its shape even without pins.\n\nChoose yours from 15 colours: gold and copper tones for evening events, burgundy and navy for a classic look, pink and lilac for a delicate, feminine style. Weddings, nikah, mawlid, holidays and visits — it suits every occasion. A wonderful gift for your mother, sister or friend, too.",
+      "details": "Jakkard ro‘mollarimiz — tantanali kunlar uchun yaratilgan. Bodom (paisley) naqshi matoga bosilmagan, balki uning ichiga to‘qilgan: shuning uchun naqsh yuvilganda o‘chmaydi va har bir burilishda yorug‘likda nafis tovlanadi. Chetidagi oltinrang hoshiya ro‘molga qimmatbaho, boy ko‘rinish beradi.\n\nO‘lchami 1 × 1 metr — boshni to‘liq yopadi, ko‘krak qismigacha chiroyli tushadi va har xil usulda o‘rashga yetadi. Mato silliq, og‘irligi o‘rtacha: sirpanib ketmaydi, burmalari tartibli turadi, ignasiz ham shaklini ushlaydi.\n\n16 xil rangdan o‘zingizga mosini tanlang: oltinrang va mis tuslari kechki tadbirlar uchun, bordo va to‘q ko‘k — klassik obraz uchun, pushti va lila — nozik, ayollarga xos ko‘rinish uchun. To‘y, nikoh, mavlud, bayram va mehmondorchilik — har biriga mos. Onangiz, opa-singlingiz yoki dugonangizga sovg‘a sifatida ham ajoyib tanlov.",
+      "details_ru": "Наши жаккардовые платки созданы для торжественных дней. Узор пейсли не напечатан на ткани, а вплетён в неё: поэтому он не стирается и изящно переливается на свету при каждом повороте. Золотистая кайма по краю придаёт платку дорогой, богатый вид.\n\nРазмер 1 × 1 метр — полностью закрывает голову, красиво ниспадает до груди и подходит для разных способов завязывания. Ткань гладкая, средней плотности: не соскальзывает, складки лежат аккуратно, держит форму даже без булавок.\n\nВыберите свой из 16 цветов: золотистые и медные оттенки — для вечерних мероприятий, бордовый и тёмно-синий — для классического образа, розовый и лиловый — для нежного, женственного вида. Свадьба, никах, мавлид, праздник и походы в гости — подойдёт для каждого случая. Прекрасный выбор и в подарок маме, сестре или подруге.",
+      "details_en": "Our jacquard scarves are made for celebrations. The paisley pattern isn’t printed on the fabric but woven into it, so it never washes out and shimmers elegantly in the light with every turn. The gold border adds a rich, luxurious look.\n\nThe 1 × 1 metre size fully covers the head, drapes beautifully down to the chest and is enough for many ways of wrapping. The fabric is smooth and of medium weight: it doesn’t slip, the folds stay neat and it holds its shape even without pins.\n\nChoose yours from 16 colours: gold and copper tones for evening events, burgundy and navy for a classic look, pink and lilac for a delicate, feminine style. Weddings, nikah, mawlid, holidays and visits — it suits every occasion. A wonderful gift for your mother, sister or friend, too.",
       "care": "Faqat qo‘lda, sovuq suvda (30°C gacha) yuving yoki kimyoviy tozalashga bering. Siqmang va burab chirmamang — soyada, tekis holda quriting. Past haroratda, mato orqali dazmollang.",
       "care_ru": "Только ручная стирка в холодной воде (до 30°C) или химчистка. Не отжимать и не скручивать — сушить в тени, в расправленном виде. Гладить через ткань при низкой температуре.",
       "care_en": "Hand wash only in cold water (up to 30°C), or dry clean. Do not wring or twist — dry flat in the shade. Iron through a cloth at low temperature.",
@@ -5893,6 +6228,166 @@
       "promo_group": "",
       "variants": [
         {
+          "name": "№1 To‘q kulrang-zaytun",
+          "name_ru": "№1 Тёмно-серый с оливковым",
+          "name_en": "№1 Dark grey-olive",
+          "images": [
+            "images/jakkard-n1.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№2 To‘q ko‘k-zaytun",
+          "name_ru": "№2 Тёмно-синий с оливковым",
+          "name_en": "№2 Navy-olive",
+          "images": [
+            "images/jakkard-n2.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№3 Ko‘k-zaytun bodom naqshli",
+          "name_ru": "№3 Сине-оливковый пейсли",
+          "name_en": "№3 Blue-olive paisley",
+          "images": [
+            "images/jakkard-n3.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№4 To‘q yashil, chiziqli",
+          "name_ru": "№4 Тёмно-зелёный, штрихи",
+          "name_en": "№4 Dark green, stroke pattern",
+          "images": [
+            "images/jakkard-n4.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№5 Kumush-lila",
+          "name_ru": "№5 Серебристо-лиловый",
+          "name_en": "№5 Silver-lilac",
+          "images": [
+            "images/jakkard-n5.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№6 Lila-mis",
+          "name_ru": "№6 Лилово-медный",
+          "name_en": "№6 Lilac-copper",
+          "images": [
+            "images/jakkard-n6.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№7 Krem-binafsha bodom naqshli",
+          "name_ru": "№7 Кремово-фиолетовый пейсли",
+          "name_en": "№7 Cream-purple paisley",
+          "images": [
+            "images/jakkard-n7.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№8 Lila-mis bodom naqshli",
+          "name_ru": "№8 Лилово-медный пейсли",
+          "name_en": "№8 Lilac-copper paisley",
+          "images": [
+            "images/jakkard-n8.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№9 Pushti-oltin",
+          "name_ru": "№9 Розово-золотистый",
+          "name_en": "№9 Pink-gold",
+          "images": [
+            "images/jakkard-n9.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№10 Jigarrang-oltin bodom naqshli",
+          "name_ru": "№10 Коричнево-золотистый пейсли",
+          "name_en": "№10 Brown-gold paisley",
+          "images": [
+            "images/jakkard-n10.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№11 Och lila",
+          "name_ru": "№11 Светло-лиловый",
+          "name_en": "№11 Light lilac",
+          "images": [
+            "images/jakkard-n11.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№12 Lila",
+          "name_ru": "№12 Лиловый",
+          "name_en": "№12 Lilac",
+          "images": [
+            "images/jakkard-n12.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№13 Och pushti-lila",
+          "name_ru": "№13 Светлый розово-лиловый",
+          "name_en": "№13 Light pink-lilac",
+          "images": [
+            "images/jakkard-n13.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№14 Oltin-lila, chiziqli",
+          "name_ru": "№14 Золотисто-лиловый, штрихи",
+          "name_en": "№14 Gold-lilac, stroke pattern",
+          "images": [
+            "images/jakkard-n14.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№15 Bordo",
+          "name_ru": "№15 Бордовый",
+          "name_en": "№15 Burgundy",
+          "images": [
+            "images/jakkard-n15.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№16 To‘q bordo",
+          "name_ru": "№16 Тёмно-бордовый",
+          "name_en": "№16 Dark burgundy",
+          "images": [
+            "images/jakkard-n16.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
           "name": "Oltinrang",
           "name_ru": "Золотистый",
           "name_en": "Gold",
@@ -5900,8 +6395,8 @@
           "images": [
             "images/jakkard-1.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Kumush-lila",
@@ -5911,8 +6406,8 @@
           "images": [
             "images/jakkard-2.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Bordo",
@@ -5922,8 +6417,8 @@
           "images": [
             "images/jakkard-3.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "To‘q ko‘k",
@@ -5933,8 +6428,8 @@
           "images": [
             "images/jakkard-4.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Yashil",
@@ -5944,8 +6439,8 @@
           "images": [
             "images/jakkard-5.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "To‘q yashil",
@@ -5955,8 +6450,8 @@
           "images": [
             "images/jakkard-6.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Lila-mis",
@@ -5966,8 +6461,8 @@
           "images": [
             "images/jakkard-7.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Jigarrang-oltin",
@@ -5977,8 +6472,8 @@
           "images": [
             "images/jakkard-8.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Kulrang-lila",
@@ -5988,8 +6483,8 @@
           "images": [
             "images/jakkard-9.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Bej-jigarrang",
@@ -5999,8 +6494,8 @@
           "images": [
             "images/jakkard-10.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Lila-oltin",
@@ -6010,8 +6505,8 @@
           "images": [
             "images/jakkard-11.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Och lila",
@@ -6021,8 +6516,8 @@
           "images": [
             "images/jakkard-12.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Kulrang-mis",
@@ -6032,8 +6527,8 @@
           "images": [
             "images/jakkard-13.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Qizil-bordo",
@@ -6043,8 +6538,8 @@
           "images": [
             "images/jakkard-14.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Kumushrang",
@@ -6054,8 +6549,8 @@
           "images": [
             "images/jakkard-15.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         }
       ],
       "ig_video": "https://www.instagram.com/reel/DfzEIi8MZAW/",
