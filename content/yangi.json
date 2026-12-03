@@ -24,9 +24,9 @@
       "material": "Haqiqiy angora (Hindiston, Kashmir)",
       "material_ru": "Натуральная ангора (Индия, Кашмир)",
       "material_en": "Genuine angora (Kashmir, India)",
-      "color": "6 xil rang: havorang, kulrang-shaftoli, yashil-kulrang, malina, och pushti, to‘q ko‘k",
-      "color_ru": "6 цветов: голубой, серо-персиковый, зелёно-серый, малиновый, светло-розовый, тёмно-синий",
-      "color_en": "6 colours: sky blue, grey-peach, green-grey, raspberry, light pink, navy",
+      "color": "6 xil rang: havorang, kulrang-shaftoli, yashil-kulrang, pushti (2 xil naqsh), to‘q ko‘k",
+      "color_ru": "6 цветов: голубой, серо-персиковый, зелёно-серый, розовый (2 узора), тёмно-синий",
+      "color_en": "6 colours: sky blue, grey-peach, green-grey, pink (2 patterns), navy",
       "description": "Qishki maxsus taklif: −50%! Pashmina 250 000 emas, 125 000 so‘m. Haqiqiy angoradan, Hindistonning Kashmir hududida qo‘lda to‘qilgan qalin kolleksiya. 180 sm, 320 g.",
       "description_ru": "Специальное зимнее предложение: −50%! Пашмина за 125 000 вместо 250 000 сум. Плотная коллекция из натуральной ангоры, сотканная вручную в Кашмире (Индия). 180 см, 320 г.",
       "description_en": "Special winter offer: 50% off! Pashmina for 125,000 instead of 250,000 UZS. A thick collection of genuine angora, hand-woven in Kashmir, India. 180 cm, 320 g.",
@@ -93,9 +93,9 @@
           "card_hide": false
         },
         {
-          "name": "Malina",
-          "name_ru": "Малиновый",
-          "name_en": "Raspberry",
+          "name": "Pushti",
+          "name_ru": "Розовый",
+          "name_en": "Pink",
           "images": [
             "images/pashmina-v4.jpg"
           ],
@@ -103,9 +103,9 @@
           "card_hide": false
         },
         {
-          "name": "Och pushti, rangli bodom naqshli",
-          "name_ru": "Светло-розовый с цветным пейсли",
-          "name_en": "Light pink, colourful paisley",
+          "name": "Pushti, rangli bodom naqshli",
+          "name_ru": "Розовый с цветным пейсли",
+          "name_en": "Pink, colourful paisley",
           "images": [
             "images/pashmina-v5.jpg"
           ],
