@@ -17,22 +17,22 @@
       "name_ru": "Палантины пашмина",
       "name_en": "Pashmina Shawls",
       "images": [],
-      "cover": "images/pashmina-v5.jpg",
+      "cover": "images/pashmina-qizil.jpg",
       "size": "Uzunligi 180 sm, og‘irligi 320 g",
       "size_ru": "Длина 180 см, вес 320 г",
       "size_en": "Length 180 cm, weight 320 g",
       "material": "Haqiqiy angora (Hindiston, Kashmir)",
       "material_ru": "Натуральная ангора (Индия, Кашмир)",
       "material_en": "Genuine angora (Kashmir, India)",
-      "color": "19 xil rang: havorang, kulrang-shaftoli, yashil-kulrang, pushti (2 xil naqsh), to‘q ko‘k va umumiy rasmdagi yana 13 xil rang",
-      "color_ru": "19 цветов: голубой, серо-персиковый, зелёно-серый, розовый (2 узора), тёмно-синий и ещё 13 цветов на общем фото",
-      "color_en": "19 colours: sky blue, grey-peach, green-grey, pink (2 patterns), navy and 13 more in the group photo",
+      "color": "19 xil rang: qizil, zaytun-jigarrang, havorang, kulrang-shaftoli, yashil-kulrang, pushti (2 xil naqsh), to‘q ko‘k va umumiy rasmdagi yana 11 xil rang",
+      "color_ru": "19 цветов: красный, оливково-коричневый, голубой, серо-персиковый, зелёно-серый, розовый (2 узора), тёмно-синий и ещё 11 цветов на общем фото",
+      "color_en": "19 colours: red, olive-brown, sky blue, grey-peach, green-grey, pink (2 patterns), navy and 11 more in the group photo",
       "description": "Qishki maxsus taklif: −50%! Pashmina 250 000 emas, 125 000 so‘m. Haqiqiy angoradan, Hindistonning Kashmir hududida qo‘lda to‘qilgan qalin kolleksiya. 180 sm, 320 g.",
       "description_ru": "Специальное зимнее предложение: −50%! Пашмина за 125 000 вместо 250 000 сум. Плотная коллекция из натуральной ангоры, сотканная вручную в Кашмире (Индия). 180 см, 320 г.",
       "description_en": "Special winter offer: 50% off! Pashmina for 125,000 instead of 250,000 UZS. A thick collection of genuine angora, hand-woven in Kashmir, India. 180 cm, 320 g.",
-      "details": "❄️ Qishki maxsus taklif: pashminaga −50% chegirma!\n\nPashmina — qalin kolleksiya. Haqiqiy angoradan ishlangan, Hindistonning Kashmir hududida qo‘lda yig‘ib to‘qilgan.\n\nUzunligi 180 sm, og‘irligi 320 g. Qishki maxsus taklifda narxi 250 000 emas, 125 000 so‘m.\n\n19 xil rang. Har birini tanlab, rasmini ko‘ring: 6 tasi alohida suratga olingan, qolgan 13 tasi do‘kondagi umumiy rasmda — nomida rasmdagi joyi yozilgan.",
-      "details_ru": "❄️ Специальное зимнее предложение: скидка 50% на пашмину!\n\nПашмина — плотная коллекция. Из натуральной ангоры, собрана и соткана вручную в регионе Кашмир (Индия).\n\nДлина 180 см, вес 320 г. По специальному зимнему предложению — 125 000 вместо 250 000 сум.\n\n19 расцветок. Выберите цвет, чтобы посмотреть фото: 6 сняты отдельно, остальные 13 — на общем фото из магазина, в названии указано место на фото.",
-      "details_en": "❄️ Special winter offer: 50% off pashmina!\n\nPashmina — a thick collection. Made of genuine angora, hand-gathered and hand-woven in the Kashmir region of India.\n\nLength 180 cm, weight 320 g. Special winter offer price: 125,000 instead of 250,000 UZS.\n\n19 colours. Pick one to see its photo: 6 are photographed separately, the other 13 are in the group shop photo — the name says where to find it.",
+      "details": "❄️ Qishki maxsus taklif: pashminaga −50% chegirma!\n\nPashmina — qalin kolleksiya. Haqiqiy angoradan ishlangan, Hindistonning Kashmir hududida qo‘lda yig‘ib to‘qilgan.\n\nUzunligi 180 sm, og‘irligi 320 g. Qishki maxsus taklifda narxi 250 000 emas, 125 000 so‘m.\n\n19 xil rang. Har birini tanlab, rasmini ko‘ring: 8 tasi alohida suratga olingan, qolgan 11 tasi do‘kondagi umumiy rasmda — nomida rasmdagi joyi yozilgan.",
+      "details_ru": "❄️ Специальное зимнее предложение: скидка 50% на пашмину!\n\nПашмина — плотная коллекция. Из натуральной ангоры, собрана и соткана вручную в регионе Кашмир (Индия).\n\nДлина 180 см, вес 320 г. По специальному зимнему предложению — 125 000 вместо 250 000 сум.\n\n19 расцветок. Выберите цвет, чтобы посмотреть фото: 8 сняты отдельно, остальные 11 — на общем фото из магазина, в названии указано место на фото.",
+      "details_en": "❄️ Special winter offer: 50% off pashmina!\n\nPashmina — a thick collection. Made of genuine angora, hand-gathered and hand-woven in the Kashmir region of India.\n\nLength 180 cm, weight 320 g. Special winter offer price: 125,000 instead of 250,000 UZS.\n\n19 colours. Pick one to see its photo: 8 are photographed separately, the other 11 are in the group shop photo — the name says where to find it.",
       "care": "",
       "care_ru": "",
       "care_en": "",
@@ -62,6 +62,26 @@
       "ig_video": "https://www.instagram.com/reel/DgK8FsWsvLg/",
       "sold_week": 2,
       "variants": [
+        {
+          "name": "Qizil, oltinrang mayda bodom naqshli",
+          "name_ru": "Красный с золотистым мелким пейсли",
+          "name_en": "Red with small golden paisley",
+          "images": [
+            "images/pashmina-qizil.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Zaytun-jigarrang, oltinrang mayda bodom naqshli",
+          "name_ru": "Оливково-коричневый с золотистым мелким пейсли",
+          "name_en": "Olive-brown with small golden paisley",
+          "images": [
+            "images/pashmina-zaytun.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
         {
           "name": "Havorang, bodom naqshli",
           "name_ru": "Голубой пейсли",
@@ -132,17 +152,6 @@
           "sold_out": false,
           "card_hide": false,
           "hex": "#2a2e2a"
-        },
-        {
-          "name": "Qizil-terrakota gulli (umumiy rasmda: yuqori qator, 3-chi)",
-          "name_ru": "Красно-терракотовый с цветами (на общем фото: верхний ряд, 3-й)",
-          "name_en": "Terracotta red floral (in the group photo: top row, 3rd)",
-          "images": [
-            "images/pashmina-ranglar.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "hex": "#9c3a2e"
         },
         {
           "name": "To‘q yashil, mayda naqshli (umumiy rasmda: yuqori qator, 4-chi)",
@@ -253,17 +262,6 @@
           "sold_out": false,
           "card_hide": false,
           "hex": "#8e2a22"
-        },
-        {
-          "name": "Zaytun-jigarrang, oltinrang naqshli (umumiy rasmda: pastki qator, o‘ngda)",
-          "name_ru": "Оливково-коричневый с золотистым узором (на общем фото: нижний ряд, справа)",
-          "name_en": "Olive-brown, golden pattern (in the group photo: bottom row, right)",
-          "images": [
-            "images/pashmina-ranglar.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "hex": "#5e4a2a"
         }
       ]
     },
