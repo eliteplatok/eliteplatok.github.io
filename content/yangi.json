@@ -24,15 +24,15 @@
       "material": "Haqiqiy angora (Hindiston, Kashmir)",
       "material_ru": "Натуральная ангора (Индия, Кашмир)",
       "material_en": "Genuine angora (Kashmir, India)",
-      "color": "26 xil rang: qizil (300 000 so‘m, chegirmasiz), jigarrang, havorang, pushti (3 xil naqsh), to‘q ko‘k, kulrang, kumushrang, qora, oq, xantal, bordo, yashil va boshqalar",
-      "color_ru": "26 цветов: красный (300 000 сум, без скидки), коричневый, голубой, розовый (3 узора), тёмно-синий, серый, серебристый, чёрный, белый, горчичный, бордовый, зелёный и другие",
-      "color_en": "26 colours: red (300,000 UZS, no discount), brown, sky blue, pink (3 patterns), navy, grey, silver, black, white, mustard, burgundy, green and more",
+      "color": "27 xil rang: qizil (300 000 so‘m, chegirmasiz), jigarrang, havorang, pushti (3 xil naqsh), to‘q ko‘k, kulrang, kumushrang, qora, oq, xantal, bordo, yashil va boshqalar",
+      "color_ru": "27 цветов: красный (300 000 сум, без скидки), коричневый, голубой, розовый (3 узора), тёмно-синий, серый, серебристый, чёрный, белый, горчичный, бордовый, зелёный и другие",
+      "color_en": "27 colours: red (300,000 UZS, no discount), brown, sky blue, pink (3 patterns), navy, grey, silver, black, white, mustard, burgundy, green and more",
       "description": "Qishki maxsus taklif: −50%! Pashmina 300 000 emas, 150 000 so‘m. Haqiqiy angoradan, Hindistonning Kashmir hududida qo‘lda to‘qilgan qalin kolleksiya. 180 sm, 320 g.",
       "description_ru": "Специальное зимнее предложение: −50%! Пашмина за 150 000 вместо 300 000 сум. Плотная коллекция из натуральной ангоры, сотканная вручную в Кашмире (Индия). 180 см, 320 г.",
       "description_en": "Special winter offer: 50% off! Pashmina for 150,000 instead of 300,000 UZS. A thick collection of genuine angora, hand-woven in Kashmir, India. 180 cm, 320 g.",
-      "details": "❄️ Qishki maxsus taklif: pashminaga −50% chegirma!\n\nPashmina — qalin kolleksiya. Haqiqiy angoradan ishlangan, Hindistonning Kashmir hududida qo‘lda yig‘ib to‘qilgan.\n\nUzunligi 180 sm, og‘irligi 320 g. Qishki maxsus taklifda narxi 300 000 emas, 150 000 so‘m.\n\n26 xil rang va naqsh. Har birini tanlab, rasmini ko‘ring.\n\n2 tasi — 250 000 so‘m (donasi 125 000 so‘mdan).\n\nQizil rang — 300 000 so‘m, unga chegirma va aksiya yo‘q.",
-      "details_ru": "❄️ Специальное зимнее предложение: скидка 50% на пашмину!\n\nПашмина — плотная коллекция. Из натуральной ангоры, собрана и соткана вручную в регионе Кашмир (Индия).\n\nДлина 180 см, вес 320 г. По специальному зимнему предложению — 150 000 вместо 300 000 сум.\n\n26 расцветок и узоров. Выберите цвет, чтобы посмотреть фото.\n\n2 шт. — 250 000 сум (по 125 000 сум).\n\nКрасный цвет — 300 000 сум, без скидки.",
-      "details_en": "❄️ Special winter offer: 50% off pashmina!\n\nPashmina — a thick collection. Made of genuine angora, hand-gathered and hand-woven in the Kashmir region of India.\n\nLength 180 cm, weight 320 g. Special winter offer price: 150,000 instead of 300,000 UZS.\n\n26 colours and patterns. Pick one to see its photo.\n\n2 for 250,000 UZS (125,000 each).\n\nThe red colour is 300,000 UZS, no discount.",
+      "details": "❄️ Qishki maxsus taklif: pashminaga −50% chegirma!\n\nPashmina — qalin kolleksiya. Haqiqiy angoradan ishlangan, Hindistonning Kashmir hududida qo‘lda yig‘ib to‘qilgan.\n\nUzunligi 180 sm, og‘irligi 320 g. Qishki maxsus taklifda narxi 300 000 emas, 150 000 so‘m.\n\n27 xil rang va naqsh. Har birini tanlab, rasmini ko‘ring.\n\n2 tasi — 250 000 so‘m (donasi 125 000 so‘mdan).\n\nQizil rang — 300 000 so‘m, unga chegirma va aksiya yo‘q.",
+      "details_ru": "❄️ Специальное зимнее предложение: скидка 50% на пашмину!\n\nПашмина — плотная коллекция. Из натуральной ангоры, собрана и соткана вручную в регионе Кашмир (Индия).\n\nДлина 180 см, вес 320 г. По специальному зимнему предложению — 150 000 вместо 300 000 сум.\n\n27 расцветок и узоров. Выберите цвет, чтобы посмотреть фото.\n\n2 шт. — 250 000 сум (по 125 000 сум).\n\nКрасный цвет — 300 000 сум, без скидки.",
+      "details_en": "❄️ Special winter offer: 50% off pashmina!\n\nPashmina — a thick collection. Made of genuine angora, hand-gathered and hand-woven in the Kashmir region of India.\n\nLength 180 cm, weight 320 g. Special winter offer price: 150,000 instead of 300,000 UZS.\n\n27 colours and patterns. Pick one to see its photo.\n\n2 for 250,000 UZS (125,000 each).\n\nThe red colour is 300,000 UZS, no discount.",
       "care": "",
       "care_ru": "",
       "care_en": "",
@@ -77,7 +77,8 @@
           "price_number": 300000,
           "price_note": "Bu rangga chegirma yo‘q",
           "price_note_ru": "На этот цвет скидки нет",
-          "price_note_en": "No discount on this colour"
+          "price_note_en": "No discount on this colour",
+          "stock": 5
         },
         {
           "name": "Jigarrang, mayda bodom naqshli",
@@ -87,7 +88,8 @@
             "images/pashmina-p1722.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 9
         },
         {
           "name": "Havorang, bodom naqshli",
@@ -97,7 +99,8 @@
             "images/pashmina-p1783.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 2
         },
         {
           "name": "Pushti",
@@ -107,7 +110,8 @@
             "images/pashmina-p1733.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 9
         },
         {
           "name": "Pushti, rangli bodom naqshli",
@@ -117,7 +121,8 @@
             "images/pashmina-p1774.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 9
         },
         {
           "name": "To‘q ko‘k, rangli bodom naqshli",
@@ -127,7 +132,8 @@
             "images/pashmina-p1789.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 3
         },
         {
           "name": "Havorang, mayda gulli",
@@ -137,7 +143,8 @@
             "images/pashmina-p1726.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 9
         },
         {
           "name": "Kulrang, mayda gulli",
@@ -147,7 +154,8 @@
             "images/pashmina-p1728.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 9
         },
         {
           "name": "Kulrang-jigarrang, mayda gulli",
@@ -157,7 +165,8 @@
             "images/pashmina-p1729.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 9
         },
         {
           "name": "To‘q bordo, mayda gulli",
@@ -167,7 +176,8 @@
             "images/pashmina-p1731.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 9
         },
         {
           "name": "Och bej-kulrang, mayda gulli",
@@ -177,7 +187,8 @@
             "images/pashmina-p1735.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 9
         },
         {
           "name": "Qora, bordo-pushti bodom hoshiyali",
@@ -187,7 +198,8 @@
             "images/pashmina-p1739.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 9
         },
         {
           "name": "Kulrang, katta bodom hoshiyali",
@@ -197,7 +209,8 @@
             "images/pashmina-p1744.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 9
         },
         {
           "name": "Xantal-jigarrang, katta bodom hoshiyali",
@@ -207,7 +220,8 @@
             "images/pashmina-p1747.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 9
         },
         {
           "name": "Bej-shaftoli, katta bodom hoshiyali",
@@ -217,7 +231,8 @@
             "images/pashmina-p1752.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 9
         },
         {
           "name": "Qora-kulrang, katta bodom hoshiyali",
@@ -227,7 +242,8 @@
             "images/pashmina-p1755.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 9
         },
         {
           "name": "Pushti, kulrang katta bodom hoshiyali",
@@ -237,7 +253,8 @@
             "images/pashmina-p1758.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 9
         },
         {
           "name": "Kumushrang, katta bodom hoshiyali",
@@ -247,7 +264,8 @@
             "images/pashmina-p1760.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 9
         },
         {
           "name": "To‘q yashil, katta bodom hoshiyali",
@@ -257,7 +275,8 @@
             "images/pashmina-p1764.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 9
         },
         {
           "name": "Ko‘k, katta bodom hoshiyali",
@@ -267,7 +286,8 @@
             "images/pashmina-p1795.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 9
         },
         {
           "name": "Oq, rangli bodom naqshli",
@@ -277,7 +297,8 @@
             "images/pashmina-p1770.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 7
         },
         {
           "name": "Xantal rang, bodom naqshli",
@@ -287,7 +308,8 @@
             "images/pashmina-p1772.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 9
         },
         {
           "name": "Qora, kulrang bodom naqshli",
@@ -297,7 +319,8 @@
             "images/pashmina-p1777.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 9
         },
         {
           "name": "Och kulrang, qora bodom naqshli",
@@ -307,7 +330,8 @@
             "images/pashmina-p1780.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 9
         },
         {
           "name": "To‘q bordo, rangli bodom naqshli",
@@ -317,7 +341,8 @@
             "images/pashmina-p1786.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 3
         },
         {
           "name": "To‘q yashil, bodom naqshli",
@@ -327,7 +352,19 @@
             "images/pashmina-p1793.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 9
+        },
+        {
+          "name": "Qizil, katta bodom naqshli",
+          "name_ru": "Красный, крупный пейсли",
+          "name_en": "Red, large paisley",
+          "images": [
+            "images/pashmina-ranglar.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "stock": 4
         },
         {
           "name": "Kulrang-shaftoli",
@@ -458,17 +495,6 @@
           "sold_out": true,
           "card_hide": true,
           "hex": "#c58a3a"
-        },
-        {
-          "name": "Qizil, katta bodom naqshli (umumiy rasmda: pastki qator, chapda)",
-          "name_ru": "Красный, крупный пейсли (на общем фото: нижний ряд, слева)",
-          "name_en": "Red, large paisley (in the group photo: bottom row, left)",
-          "images": [
-            "images/pashmina-ranglar.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true,
-          "hex": "#8e2a22"
         }
       ]
     },
@@ -476,8 +502,13 @@
       "name": "Buket Pashmina",
       "name_ru": "Букет с пашминой",
       "name_en": "Pashmina Bouquet",
-      "images": [],
-      "cover": "",
+      "images": [
+        "images/buket-pashmina-1.jpg",
+        "images/buket-pashmina-2.jpg",
+        "images/buket-pashmina-3.jpg",
+        "images/buket-pashmina-4.jpg"
+      ],
+      "cover": "images/buket-pashmina-1.jpg",
       "size": "60 sm quti",
       "size_ru": "Коробка 60 см",
       "size_en": "60 cm box",
