@@ -17,6 +17,7 @@ content:
       - { name: top_bar_en, label: "Eng tepadagi qora chiziq matni (EN)", type: string }
       - { name: phone, label: "Telefon raqami", type: string }
       - { name: telegram, label: "Telegram havolasi (https://t.me/...)", type: string }
+      - { name: telegram_bot, label: "Telegram bot (Madina) — buyurtma tugmalari shu yerga", type: string }
       - { name: email, label: "Elektron pochta", type: string }
       - { name: instagram, label: "Instagram havolasi", type: string }
       - { name: whatsapp, label: "WhatsApp havolasi (https://wa.me/998...)", type: string }

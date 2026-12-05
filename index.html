@@ -865,7 +865,7 @@ function updateBadges() {
   const fab = document.querySelector('.fab-order');
   if (fab) {
     if (n) { fab.textContent = `${S_.cart_title} · ${n}`; fab.removeAttribute('target'); fab.href = '#'; fab.onclick = e => { e.preventDefault(); openCart(); }; }
-    else { fab.textContent = S_.order_button_mobile; fab.href = S_.telegram; fab.target = '_blank'; fab.onclick = null; }
+    else { fab.textContent = S_.order_button_mobile; fab.href = botLink(S_); fab.target = '_blank'; fab.onclick = null; }
   }
 }
 function openCart(view) {
@@ -1246,7 +1246,18 @@ function tgAsk(S, p, v, im) {
   const base = location.origin + location.pathname.replace(/[^/]*$/, '');
   const photo = im ? base + String(img(im)).replace(/^\.?\//, '') : '';
   const msg = [S.product_tg_message || 'Assalomu Alaykum, shu modelni batafsil malumoti kerak', p.name + (v && v.name ? ' — ' + v.name : ''), photo].filter(Boolean).join('\n');
+  if (S.telegram_bot) return botLink(S, p.slug);   // Madina (bot) tovarni start belgisidan biladi
   return S.telegram + (S.telegram.includes('?') ? '&' : '?') + 'text=' + encodeURIComponent(msg);
+}
+
+/* «Telegramda buyurtma» tugmalari Madinaga (@eliteplatok_bot) boradi; start belgisi guruhda «saytdan kelgan» deb ko'rsatadi
+   (Xurshid aka 2026-12-05). sayt[_ig|_fb|_tg][_p_<tovar>] — saytga qayerdan kelgani va qaysi tovarni ko'rib turgani. */
+function botLink(S, pid) {
+  if (!S.telegram_bot) return S.telegram;
+  const u = (new URLSearchParams(location.search).get('utm_source') || '').toLowerCase();
+  const via = /^(ig|instagram)$/.test(u) ? '_ig' : /^(fb|facebook)$/.test(u) ? '_fb' : /^(tg|telegram)$/.test(u) ? '_tg' : '';
+  const code = 'sayt' + via + (pid ? '_p_' + String(pid).toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 52) : '');
+  return S.telegram_bot + (S.telegram_bot.includes('?') ? '&' : '?') + 'start=' + code.slice(0, 64);
 }
 
 function products(id, d, S, alt) {
@@ -1315,14 +1326,14 @@ ${MIN ? '' : products('yangi', C['yangi'], S)}
     <h2>${txt(A.title)}</h2>
     <p class="lead">${txt(A.text)}</p>
     <ul>${(A.items || []).map(a => `<li><b>${txt(a.name)}</b><small>${txt(a.note)}</small></li>`).join('')}</ul>
-    <a href="${esc(S.telegram)}" ${ext} class="btn">${txt(A.button)}</a>
+    <a href="${esc(botLink(S))}" ${ext} class="btn">${txt(A.button)}</a>
   </div>
 </div></section>
 ${(() => { const Y = C['yetkazish']; return Y && Y.title ? `<section id="yetkazish" class="alt"><div class="wrap">
   ${head(Y)}
   <div class="steps">${(Y.steps || []).map(x => `<div class="step r"><b>${txt(x.number)}</b><h3>${txt(x.title)}</h3><p>${txt(x.text)}</p></div>`).join('')}</div>
   <div class="dinfo">${(Y.info || []).map(x => `<div class="r"><h4>${txt(x.title)}</h4><p>${txt(x.text)}</p></div>`).join('')}</div>
-  <div class="dbtns r"><a href="${esc(S.telegram)}" ${ext} class="btn solid">${txt(Y.button)}</a>${S.phone ? `<a href="${tel(S.phone)}" class="btn">${txt(Y.call_button)}</a>` : ''}</div>
+  <div class="dbtns r"><a href="${esc(botLink(S))}" ${ext} class="btn solid">${txt(Y.button)}</a>${S.phone ? `<a href="${tel(S.phone)}" class="btn">${txt(Y.call_button)}</a>` : ''}</div>
 </div></section>` : ''; })()}
 ${products('', C['top'], S, true)}
 
@@ -1394,7 +1405,7 @@ ${O.show !== false ? `<section class="offer" id="aksiya">
   <div class="rekv">YaTT Iminova Feruza Xamra qizi · JShShIR 42005966600042 · Toshkent sh., Yakkasaroy tumani, Seul ko‘chasi, 7/2, «Seoul Mun», D58</div>
 </div></footer>
 
-<a href="${esc(S.telegram)}" ${ext} class="fab-order">${txt(S.order_button_mobile)}</a>
+<a href="${esc(botLink(S))}" ${ext} class="fab-order">${txt(S.order_button_mobile)}</a>
 <div class="shade" id="shade"></div>
 <aside class="drawer" id="drawer" aria-label="${esc(S.cart_title)}"></aside>
 <div class="pm" id="pm" role="dialog" aria-modal="true"></div>
