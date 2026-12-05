@@ -690,6 +690,8 @@ function head(d, link, center) {
 
 const PRODUCTS = [];
 const VARS = p => (Array.isArray(p.variants) ? p.variants : []).map(v => ({ ...v, ims: imgsOf(v) })).filter(v => v.ims.length);
+// rangning o‘z narxi bo‘lsa (variant.price_number) — o‘sha rang uchun shu narx, chegirmasiz
+const vP = (p, v) => v && +v.price_number > 0 ? { ...p, price: v.price, price_uz: v.price_uz || v.price, price_number: +v.price_number, price_usd: 0, old_price: '', price_note: v.price_note || '', badge: '', promo3: false, mk_sale: false } : p;
 const imgsOf = p => (Array.isArray(p.images) && p.images.length ? p.images : (p.image ? [p.image] : [])).map(x => typeof x === 'string' ? x : x && x.image).filter(Boolean);
 const slugify = s => String(s || '').toLowerCase().replace(/[‘’ʻʼ'`]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const dots = n => n > 8 ? `<div class="count">1 / ${n}</div>`
@@ -781,9 +783,9 @@ function openProduct(i, push = true, vi = 0) {
         ${ims.length > 1 ? `<div class="pm-thumbs">${ims.map((s, k) => `<button class="${k ? '' : 'on'}" data-k="${k}"><img ${smImg(s, 'alt="" loading="lazy" decoding="async"')}></button>`).join('')}</div>` : ''}
       </div>
       <div class="pm-info">
-        ${p.badge ? `<span class="badge${p.old_price ? ' dark' : ''}">${txt(p.badge)}${p.flash_to ? ` <b class="ft" data-ft="${esc(p.flash_to)}"></b>` : ''}</span>` : ''}
+        ${vP(p, v).badge ? `<span class="badge${p.old_price ? ' dark' : ''}">${txt(p.badge)}${p.flash_to ? ` <b class="ft" data-ft="${esc(p.flash_to)}"></b>` : ''}</span>` : ''}
         <h2>${txt(p.name)}</h2>
-        ${priceHtml(p)}${stockHtml(p, v)}${soldWeekHtml(p)}
+        ${priceHtml(vP(p, v))}${stockHtml(p, v)}${soldWeekHtml(p)}
         ${p.vars.length ? `<div class="sw"><div class="sw-h">${txt(v.hex ? S.product_label_color : (S.product_label_pattern || S.product_label_color))} —<b>${txt(v.name)}</b></div><div class="sw-g">${p.vars.map((x, k) => `<button class="${k === vi ? 'on' : ''}${x.sold_out || p.sold_out ? ' so' : ''}" data-v="${k}" style="--c:${swBg(x)}" aria-label="${esc(x.name)}" title="${esc(x.name)}"></button>`).join('')}</div></div>` : ''}
         ${p.description ? `<p class="lead">${txt(p.description)}</p>` : ''}
         <dl class="spec">${row(S.product_label_size, p.size)}${row(S.product_label_material, p.material)}${p.vars.length ? "" : row(S.product_label_color, p.color)}</dl>
@@ -880,7 +882,7 @@ function closeCart() {
 }
 function cartLines() {
   return cart.map(x => { const p = findP(x.slug), v = p && p.vars[x.v || 0];
-    return p && { ...x, p, key: keyOf(x), name: p.name + (v ? ' — ' + v.name : ''), name_uz: (p.name_uz || p.name) + (v ? ' — ' + (v.name_uz || v.name) : ''), im: v ? v.ims[0] : p.ims[0] }; }).filter(Boolean);
+    return p && { ...x, p: vP(p, v), key: keyOf(x), name: p.name + (v ? ' — ' + v.name : ''), name_uz: (p.name_uz || p.name) + (v ? ' — ' + (v.name_uz || v.name) : ''), im: v ? v.ims[0] : p.ims[0] }; }).filter(Boolean);
 }
 // Set narxi: q dona uchun eng arzon yig‘ma (dona narxi + {soni: summa} setlari). To‘lov serveridagi setTotal bilan bir xil.
 function setTotal(q, unit, sets) { const best = [0]; for (let i = 1; i <= q; i++) { best[i] = best[i - 1] + unit; for (const n in sets) if (+n <= i && +sets[n] > 0) best[i] = Math.min(best[i], best[i - n] + +sets[n]); } return best[q]; }
