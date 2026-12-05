@@ -59,7 +59,7 @@
       "sold_out": false,
       "sold_photos": "",
       "tags": "printli",
-      "ig_video": "https://www.instagram.com/reel/DgK8FsWsvLg/",
+      "ig_video": "https://www.instagram.com/reel/Dgj7TIaxtZ8/",
       "sold_week": 50,
       "variants": [
         {
@@ -545,7 +545,7 @@
       "sold_out": false,
       "sold_photos": "",
       "tags": "sovga",
-      "ig_video": "https://www.instagram.com/reel/DghZvlTx-mn/",
+      "ig_video": "https://www.instagram.com/reel/DgjuWqAR-Qr/",
       "sold_week": 0,
       "variants": [
         {
@@ -571,6 +571,109 @@
             "images/buket-pashmina-b3.jpg",
             "images/buket-pashmina-b4.jpg",
             "images/buket-pashmina-b5.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
+    },
+    {
+      "name": "Angora sharf",
+      "name_ru": "Шарф из ангоры",
+      "name_en": "Angora Scarf",
+      "images": [],
+      "cover": "images/angora-sharf-3.jpg",
+      "size": "",
+      "size_ru": "",
+      "size_en": "",
+      "material": "Kashemir-angora, sifatli to‘qima",
+      "material_ru": "Кашемир-ангора, качественное плетение",
+      "material_en": "Cashmere-angora, quality weave",
+      "color": "Havorang, pushti, oq, qora, bej — katakli",
+      "color_ru": "Голубой, розовый, белый, чёрный, бежевый — в клетку",
+      "color_en": "Sky blue, pink, white, black, beige — check",
+      "description": "Angora sharf — kashemir-angora, sifatli to‘qima. Qalin matoli, yumshoq va issiq sharf. Qishki maxsus taklif: 300 000 emas, 150 000 so‘m.",
+      "description_ru": "Шарф из ангоры — кашемир-ангора, качественное плетение. Плотный, мягкий и тёплый. Зимнее предложение: 150 000 вместо 300 000 сум.",
+      "description_en": "Angora scarf — cashmere-angora, quality weave. Thick, soft and warm. Winter offer: 150,000 instead of 300,000 UZS.",
+      "details": "❄️ Qishki maxsus taklif: −50%!\n\nAngora sharf — kashemir-angoradan, sifatli to‘qimada. Matosi qalin, juda yumshoq va issiqqina — sovuq kunlar uchun.\n\nNarxi 300 000 emas, 150 000 so‘m.\n\n5 xil rang: havorang, pushti, oq, qora va bej, hammasi katakli. Rangni tanlab, rasmini ko‘ring.",
+      "details_ru": "❄️ Зимнее спецпредложение: −50%!\n\nШарф из кашемир-ангоры, качественное плетение. Плотный, очень мягкий и тёплый — для холодных дней.\n\nЦена 150 000 вместо 300 000 сум.\n\n5 цветов: голубой, розовый, белый, чёрный и бежевый, все в клетку. Выберите цвет, чтобы увидеть фото.",
+      "details_en": "❄️ Special winter offer: −50%!\n\nAngora scarf made of cashmere-angora in a quality weave. Thick, very soft and warm — for cold days.\n\nPrice 150,000 instead of 300,000 UZS.\n\n5 colours: sky blue, pink, white, black and beige, all in check. Pick a colour to see its photo.",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "150 000 so‘m",
+      "price_ru": "150 000 сум",
+      "price_en": "150,000 UZS",
+      "price_note": "Qishki maxsus taklif",
+      "price_note_ru": "Зимнее спецпредложение",
+      "price_note_en": "Special winter offer",
+      "old_price": "300 000 so‘m",
+      "old_price_ru": "300 000 сум",
+      "old_price_en": "300,000 UZS",
+      "price_number": 150000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "−50%",
+      "badge_ru": "−50%",
+      "badge_en": "−50%",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sharf",
+      "ig_video": "https://www.instagram.com/reel/Dgh7A1zsClq/",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Havorang, katakli",
+          "name_ru": "Голубой, в клетку",
+          "name_en": "Sky blue, check",
+          "images": [
+            "images/angora-sharf-1.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Pushti, katakli",
+          "name_ru": "Розовый, в клетку",
+          "name_en": "Pink, check",
+          "images": [
+            "images/angora-sharf-2.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Oq, qora-qizil katakli",
+          "name_ru": "Белый, чёрно-красная клетка",
+          "name_en": "White, black-red check",
+          "images": [
+            "images/angora-sharf-3.jpg",
+            "images/angora-sharf-umumiy.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qora, qizil-oq katakli (umumiy rasmda: o‘rtada)",
+          "name_ru": "Чёрный, красно-белая клетка (на общем фото: посередине)",
+          "name_en": "Black, red-white check (in the group photo: middle)",
+          "images": [
+            "images/angora-sharf-umumiy.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Bej, qora-qizil katakli (umumiy rasmda: yuqorida)",
+          "name_ru": "Бежевый, чёрно-красная клетка (на общем фото: сверху)",
+          "name_en": "Beige, black-red check (in the group photo: top)",
+          "images": [
+            "images/angora-sharf-umumiy.jpg"
           ],
           "sold_out": false,
           "card_hide": false
