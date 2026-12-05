@@ -17,7 +17,7 @@
       "name_ru": "Палантины пашмина",
       "name_en": "Pashmina Shawls",
       "images": [],
-      "cover": "images/pashmina-qizil.jpg",
+      "cover": "images/pashmina-v5.jpg",
       "size": "Uzunligi 180 sm, og‘irligi 320 g",
       "size_ru": "Длина 180 см, вес 320 г",
       "size_en": "Length 180 cm, weight 320 g",
@@ -69,7 +69,7 @@
           "images": [
             "images/pashmina-qizil.jpg"
           ],
-          "sold_out": false,
+          "sold_out": true,
           "card_hide": false
         },
         {
