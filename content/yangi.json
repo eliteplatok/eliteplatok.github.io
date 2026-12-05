@@ -502,13 +502,8 @@
       "name": "Buket Pashmina",
       "name_ru": "Букет с пашминой",
       "name_en": "Pashmina Bouquet",
-      "images": [
-        "images/buket-pashmina-1.jpg",
-        "images/buket-pashmina-2.jpg",
-        "images/buket-pashmina-3.jpg",
-        "images/buket-pashmina-4.jpg"
-      ],
-      "cover": "images/buket-pashmina-1.jpg",
+      "images": [],
+      "cover": "images/buket-pashmina-b1.jpg",
       "size": "60 sm quti",
       "size_ru": "Коробка 60 см",
       "size_en": "60 cm box",
@@ -521,9 +516,9 @@
       "description": "Buket Pashmina — 11 ta yuqori sifatli Gollandiya atirgulidan buket, pashmina ro‘molga o‘ralgan. Narxiga pashmina ham kiradi: 500 000 so‘m.",
       "description_ru": "Букет с пашминой — 11 голландских роз премиум-качества, обёрнутых палантином пашмина. Пашмина входит в цену: 500 000 сум.",
       "description_en": "Pashmina Bouquet — 11 premium Dutch roses wrapped in a pashmina shawl. The pashmina is included: 500,000 UZS.",
-      "details": "Buket Pashmina — sovg‘a uchun tayyor to‘plam.\n\n11 dona yuqori sifatli Gollandiya atirgulidan to‘liq buket yasaladi, qog‘ozga o‘raladi va ustidan pashmina ro‘mol bilan o‘rab beriladi. Pashmina narxga kiradi.\n\nBuket 60 sm li katta qutiga va brendlangan karton paketga solinadi, 2 ta to‘nog‘ich klips va lenta bilan qadoqlanadi.\n\nAtirgul rangini va pashminani o‘zingiz tanlaysiz.\n\nNarxi 500 000 so‘m.\n\nBuyurtma uchun Telegram’da Shahnozaga yozing: https://t.me/shahnoza_nodirovna — pashminani birga tanlab beramiz.",
-      "details_ru": "Букет с пашминой — готовый подарочный набор.\n\nПолноценный букет из 11 голландских роз премиум-качества в бумажной упаковке, сверху обёрнут палантином пашмина. Пашмина входит в цену.\n\nБукет кладётся в большую коробку 60 см и фирменный картонный пакет, упаковывается с 2 клипсами-заколками и лентой.\n\nЦвет роз и пашмину выбираете сами.\n\nЦена 500 000 сум.\n\nДля заказа напишите Шахнозе в Telegram: https://t.me/shahnoza_nodirovna — поможем выбрать пашмину.",
-      "details_en": "Pashmina Bouquet — a ready-made gift set.\n\nA full bouquet of 11 premium Dutch roses in paper wrapping, wrapped on top with a pashmina shawl. The pashmina is included in the price.\n\nThe bouquet comes in a large 60 cm box and a branded paper bag, packed with 2 clip pins and a ribbon.\n\nYou choose the rose colour and the pashmina.\n\nPrice 500,000 UZS.\n\nTo order, message Shahnoza on Telegram: https://t.me/shahnoza_nodirovna — we will help you choose the pashmina.",
+      "details": "Buket Pashmina — sovg‘a uchun tayyor to‘plam.\n\n11 dona yuqori sifatli Gollandiya atirgulidan to‘liq buket yasaladi, qog‘ozga o‘raladi va ustidan pashmina ro‘mol bilan o‘rab beriladi. Pashmina narxga kiradi.\n\nBuket 60 sm li katta qutiga va brendlangan karton paketga solinadi, 2 ta to‘nog‘ich klips va lenta bilan qadoqlanadi.\n\nAtirgul rangini, qog‘oz rangini va pashminani o‘zingiz tanlaysiz — 2 xil variant rasmlarini ko‘ring.\n\nNarxi 500 000 so‘m.\n\nBuyurtma uchun Telegram’da Shahnozaga yozing: https://t.me/shahnoza_nodirovna — pashminani birga tanlab beramiz.",
+      "details_ru": "Букет с пашминой — готовый подарочный набор.\n\nПолноценный букет из 11 голландских роз премиум-качества в бумажной упаковке, сверху обёрнут палантином пашмина. Пашмина входит в цену.\n\nБукет кладётся в большую коробку 60 см и фирменный картонный пакет, упаковывается с 2 клипсами-заколками и лентой.\n\nЦвет роз, бумаги и пашмину выбираете сами — посмотрите фото 2 вариантов.\n\nЦена 500 000 сум.\n\nДля заказа напишите Шахнозе в Telegram: https://t.me/shahnoza_nodirovna — поможем выбрать пашмину.",
+      "details_en": "Pashmina Bouquet — a ready-made gift set.\n\nA full bouquet of 11 premium Dutch roses in paper wrapping, wrapped on top with a pashmina shawl. The pashmina is included in the price.\n\nThe bouquet comes in a large 60 cm box and a branded paper bag, packed with 2 clip pins and a ribbon.\n\nYou choose the rose colour, the paper colour and the pashmina — see the photos of 2 options.\n\nPrice 500,000 UZS.\n\nTo order, message Shahnoza on Telegram: https://t.me/shahnoza_nodirovna — we will help you choose the pashmina.",
       "care": "",
       "care_ru": "",
       "care_en": "",
@@ -552,7 +547,35 @@
       "tags": "sovga",
       "ig_video": "https://www.instagram.com/reel/DghZvlTx-mn/",
       "sold_week": 0,
-      "variants": []
+      "variants": [
+        {
+          "name": "1-variant: oq-pushti atirgullar, oq qog‘oz",
+          "name_ru": "Вариант 1: бело-розовые розы, белая бумага",
+          "name_en": "Option 1: white-pink roses, white paper",
+          "images": [
+            "images/buket-pashmina-1.jpg",
+            "images/buket-pashmina-2.jpg",
+            "images/buket-pashmina-3.jpg",
+            "images/buket-pashmina-4.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "2-variant: pushti atirgullar, pushti qog‘oz",
+          "name_ru": "Вариант 2: розовые розы, розовая бумага",
+          "name_en": "Option 2: pink roses, pink paper",
+          "images": [
+            "images/buket-pashmina-b1.jpg",
+            "images/buket-pashmina-b2.jpg",
+            "images/buket-pashmina-b3.jpg",
+            "images/buket-pashmina-b4.jpg",
+            "images/buket-pashmina-b5.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
     },
     {
       "name": "Kashemir 90/90",
