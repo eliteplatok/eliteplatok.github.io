@@ -489,7 +489,29 @@
           "card_hide": true,
           "hex": "#c58a3a"
         }
-      ]
+      ],
+      "flash_to": "2026-12-09T00:00:00+05:00",
+      "flash_orig": {
+        "price": "200 000 so‘m",
+        "price_ru": "200 000 сум",
+        "price_en": "200,000 UZS",
+        "price_number": 200000,
+        "old_price": "",
+        "old_price_ru": "",
+        "old_price_en": "",
+        "badge": "",
+        "badge_ru": "",
+        "badge_en": "",
+        "price_note": "Barcha ranglar bir xil narxda",
+        "price_note_ru": "Все цвета по одной цене",
+        "price_note_en": "All colours, one price",
+        "description": "Pashmina — haqiqiy angoradan, Hindistonning Kashmir hududida qo‘lda to‘qilgan qalin kolleksiya. 180 sm, 320 g. Narxi 200 000 so‘m.",
+        "description_ru": "Пашмина — плотная коллекция из натуральной ангоры, сотканная вручную в Кашмире (Индия). 180 см, 320 г. Цена 200 000 сум.",
+        "description_en": "Pashmina — a thick collection of genuine angora, hand-woven in Kashmir, India. 180 cm, 320 g. Price 200,000 UZS.",
+        "details": "Pashmina — qalin kolleksiya. Haqiqiy angoradan ishlangan, Hindistonning Kashmir hududida qo‘lda yig‘ib to‘qilgan.\n\nUzunligi 180 sm, og‘irligi 320 g. Narxi 200 000 so‘m.\n\n27 xil rang va naqsh. Har birini tanlab, rasmini ko‘ring. Barcha ranglar bir xil narxda.",
+        "details_ru": "Пашмина — плотная коллекция. Из натуральной ангоры, собрана и соткана вручную в регионе Кашмир (Индия).\n\nДлина 180 см, вес 320 г. Цена 200 000 сум.\n\n27 расцветок и узоров. Выберите цвет, чтобы посмотреть фото. Все цвета по одной цене.",
+        "details_en": "Pashmina — a thick collection. Made of genuine angora, hand-gathered and hand-woven in the Kashmir region of India.\n\nLength 180 cm, weight 320 g. Price 200,000 UZS.\n\n27 colours and patterns. Pick one to see its photo. All colours, one price."
+      }
     },
     {
       "name": "Pashmina sharf",
