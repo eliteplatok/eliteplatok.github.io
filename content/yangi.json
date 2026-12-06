@@ -496,7 +496,7 @@
       "name_ru": "Шарф пашмина",
       "name_en": "Pashmina Scarf",
       "images": [],
-      "cover": "images/pashmina-sharf-1a.jpg",
+      "cover": "images/pashmina-sharf-1v.jpg",
       "size": "",
       "size_ru": "",
       "size_en": "",
@@ -546,6 +546,7 @@
           "name_ru": "Красный, крупный золотистый пейсли",
           "name_en": "Red, large golden paisley",
           "images": [
+            "images/pashmina-sharf-1v.jpg",
             "images/pashmina-sharf-1a.jpg",
             "images/pashmina-sharf-1b.jpg"
           ],
@@ -558,6 +559,7 @@
           "name_ru": "Оливково-коричневый, мелкий золотистый узор",
           "name_en": "Olive-brown, small golden pattern",
           "images": [
+            "images/pashmina-sharf-2v.jpg",
             "images/pashmina-sharf-2a.jpg",
             "images/pashmina-sharf-2b.jpg"
           ],
@@ -570,6 +572,7 @@
           "name_ru": "Красный, мелкий узор",
           "name_en": "Red, small pattern",
           "images": [
+            "images/pashmina-sharf-3v.jpg",
             "images/pashmina-sharf-3a.jpg",
             "images/pashmina-sharf-3b.jpg"
           ],
@@ -582,6 +585,7 @@
           "name_ru": "Чёрный, ржаво-рыжий пейсли",
           "name_en": "Black, rust paisley",
           "images": [
+            "images/pashmina-sharf-4v.jpg",
             "images/pashmina-sharf-4a.jpg",
             "images/pashmina-sharf-4b.jpg"
           ],
@@ -605,6 +609,7 @@
           "name_ru": "Бордовый, мелкий золотистый узор",
           "name_en": "Burgundy, small golden pattern",
           "images": [
+            "images/pashmina-sharf-6v.jpg",
             "images/pashmina-sharf-6a.jpg",
             "images/pashmina-sharf-6b.jpg"
           ],
@@ -632,28 +637,28 @@
       "description": "Buket Pashmina — 11 ta yuqori sifatli Gollandiya atirgulidan buket, pashmina ro‘molga o‘ralgan. Narxiga pashmina ham kiradi: 500 000 so‘m.",
       "description_ru": "Букет с пашминой — 11 голландских роз премиум-качества, обёрнутых палантином пашмина. Пашмина входит в цену: 500 000 сум.",
       "description_en": "Pashmina Bouquet — 11 premium Dutch roses wrapped in a pashmina shawl. The pashmina is included: 500,000 UZS.",
-      "details": "Buket Pashmina — sovg‘a uchun tayyor to‘plam.\n\n11 dona yuqori sifatli Gollandiya atirgulidan to‘liq buket yasaladi, qog‘ozga o‘raladi va ustidan pashmina ro‘mol bilan o‘rab beriladi. Pashmina narxga kiradi.\n\nBuket 60 sm li katta qutiga va brendlangan karton paketga solinadi, 2 ta to‘nog‘ich klips va lenta bilan qadoqlanadi.\n\nAtirgul rangini, qog‘oz rangini va pashminani o‘zingiz tanlaysiz — 2 xil variant rasmlarini ko‘ring.\n\nNarxi 500 000 so‘m.\n\nBuyurtma uchun Telegram’da Shahnozaga yozing: https://t.me/shahnoza_nodirovna — pashminani birga tanlab beramiz.",
-      "details_ru": "Букет с пашминой — готовый подарочный набор.\n\nПолноценный букет из 11 голландских роз премиум-качества в бумажной упаковке, сверху обёрнут палантином пашмина. Пашмина входит в цену.\n\nБукет кладётся в большую коробку 60 см и фирменный картонный пакет, упаковывается с 2 клипсами-заколками и лентой.\n\nЦвет роз, бумаги и пашмину выбираете сами — посмотрите фото 2 вариантов.\n\nЦена 500 000 сум.\n\nДля заказа напишите Шахнозе в Telegram: https://t.me/shahnoza_nodirovna — поможем выбрать пашмину.",
-      "details_en": "Pashmina Bouquet — a ready-made gift set.\n\nA full bouquet of 11 premium Dutch roses in paper wrapping, wrapped on top with a pashmina shawl. The pashmina is included in the price.\n\nThe bouquet comes in a large 60 cm box and a branded paper bag, packed with 2 clip pins and a ribbon.\n\nYou choose the rose colour, the paper colour and the pashmina — see the photos of 2 options.\n\nPrice 500,000 UZS.\n\nTo order, message Shahnoza on Telegram: https://t.me/shahnoza_nodirovna — we will help you choose the pashmina.",
+      "details": "Buket Pashmina — sovg‘a uchun tayyor to‘plam.\n\n11 dona yuqori sifatli Gollandiya atirgulidan to‘liq buket yasaladi, qog‘ozga o‘raladi va ustidan pashmina ro‘mol bilan o‘rab beriladi. Pashmina narxga kiradi.\n\nBuket 60 sm li katta qutiga va brendlangan karton paketga solinadi, 2 ta to‘nog‘ich klips va lenta bilan qadoqlanadi.\n\nAtirgul rangini, qog‘oz rangini va pashminani o‘zingiz tanlaysiz — 2 xil variant rasmlarini ko‘ring.\n\nNarxi 500 000 so‘m.\n\nBuyurtma uchun Telegram’da Shahnozaga yozing: https://t.me/shahnoza_nodirovna — pashminani birga tanlab beramiz.\n\n2 ta buket olsangiz — donasi 400 000 so‘m, jami 800 000 so‘m.",
+      "details_ru": "Букет с пашминой — готовый подарочный набор.\n\nПолноценный букет из 11 голландских роз премиум-качества в бумажной упаковке, сверху обёрнут палантином пашмина. Пашмина входит в цену.\n\nБукет кладётся в большую коробку 60 см и фирменный картонный пакет, упаковывается с 2 клипсами-заколками и лентой.\n\nЦвет роз, бумаги и пашмину выбираете сами — посмотрите фото 2 вариантов.\n\nЦена 500 000 сум.\n\nДля заказа напишите Шахнозе в Telegram: https://t.me/shahnoza_nodirovna — поможем выбрать пашмину.\n\nПри покупке 2 букетов — по 400 000 сум, всего 800 000 сум.",
+      "details_en": "Pashmina Bouquet — a ready-made gift set.\n\nA full bouquet of 11 premium Dutch roses in paper wrapping, wrapped on top with a pashmina shawl. The pashmina is included in the price.\n\nThe bouquet comes in a large 60 cm box and a branded paper bag, packed with 2 clip pins and a ribbon.\n\nYou choose the rose colour, the paper colour and the pashmina — see the photos of 2 options.\n\nPrice 500,000 UZS.\n\nTo order, message Shahnoza on Telegram: https://t.me/shahnoza_nodirovna — we will help you choose the pashmina.\n\nBuy 2 bouquets — 400,000 UZS each, 800,000 UZS in total.",
       "care": "",
       "care_ru": "",
       "care_en": "",
       "price": "500 000 so‘m",
       "price_ru": "500 000 сум",
       "price_en": "500,000 UZS",
-      "price_note": "Pashmina narxga kiradi",
-      "price_note_ru": "Пашмина входит в цену",
-      "price_note_en": "Pashmina included",
+      "price_note": "Pashmina narxga kiradi · 2 tasi 800 000 so‘m (donasi 400 000)",
+      "price_note_ru": "Пашмина входит в цену · 2 шт. — 800 000 сум (по 400 000)",
+      "price_note_en": "Pashmina included · 2 for 800,000 UZS (400,000 each)",
       "old_price": "",
       "old_price_ru": "",
       "old_price_en": "",
       "price_number": 500000,
       "price_usd": 0,
-      "promo3": false,
-      "promo_qty": 0,
-      "promo_total": 0,
+      "promo3": true,
+      "promo_qty": 2,
+      "promo_total": 800000,
       "promo_usd": 0,
-      "promo_group": "",
+      "promo_group": "buket",
       "badge": "Sovg‘a",
       "badge_ru": "Подарок",
       "badge_en": "Gift",
