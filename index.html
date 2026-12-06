@@ -817,6 +817,7 @@ function openProduct(i, push = true, vi = 0) {
   pm.querySelector('[data-share]').onclick = () => shareLink(p.name, '#' + hash);
   pm.scrollTop = 0;
   pm.classList.add('open'); document.body.classList.add('lock');
+  if (statSeen !== p.slug) { statSeen = p.slug; stat('view_item', [statItem(p, v)]); }
   document.title = `${p.name} — ${S.logo}`;
   if (push && location.hash !== '#' + hash) {
     if (pushed) history.replaceState({ p: i }, '', '#' + hash);
@@ -826,7 +827,7 @@ function openProduct(i, push = true, vi = 0) {
 function closeProduct(fromPop) {
   const pm = document.getElementById('pm');
   if (!pm.classList.contains('open')) return;
-  pm.classList.remove('open'); document.body.classList.remove('lock');
+  pm.classList.remove('open'); document.body.classList.remove('lock'); statSeen = '';
   document.title = S_.seo_title || S_.logo;
   if (!fromPop && PRODUCTS.some(p => '#' + p.slug === location.hash.split('/')[0])) {
     if (pushed) history.back();
@@ -856,7 +857,12 @@ const saveCart = () => { try { localStorage.setItem(CART_KEY, JSON.stringify(car
 const findP = slug => PRODUCTS.find(p => p.slug === slug);
 const fmt = n => n.toLocaleString(LANG === 'en' ? 'en-US' : 'ru-RU').replace(/ /g, ' ');
 const keyOf = x => x.slug + (x.v ? '/' + x.v : '');
-function cartAdd(slug, v = 0) { const it = cart.find(x => x.slug === slug && (x.v || 0) === v); const P = findP(slug), lim = P ? stockOf(P, P.vars[v]) : null; if (lim !== null && (it ? it.qty : 0) >= lim) { setTimeout(() => toast(String(S_.stock_left || 'Faqat {n} ta qoldi').replace('{n}', lim)), 50); return; } it ? it.qty++ : cart.push(v ? { slug, v, qty: 1 } : { slug, qty: 1 }); saveCart(); }
+/* Statistika hodisalari (GA4 + Yandex Metrika) — stat.js navbatdan oladi. Faqat tovar ma'lumoti; xaridor ismi, telefoni, manzili HECH QACHON yuborilmaydi. */
+function stat(ev, items, extra) { (window.epQ = window.epQ || []).push([ev, items || [], extra || {}]); }
+function statItem(p, v, qty) { const k = v ? p.vars.indexOf(v) : 0; return { item_id: p.slug + (k > 0 ? '/' + k : ''), item_name: p.name_uz || p.name, item_variant: v ? (v.name_uz || v.name) : '', price: priceNum(vP(p, v)), quantity: qty || 1 }; }
+function statLines() { return cartLines().map(x => ({ item_id: x.key, item_name: x.name_uz, price: priceNum(x.p), quantity: x.qty })); }
+let statSeen = '';
+function cartAdd(slug, v = 0) { const it = cart.find(x => x.slug === slug && (x.v || 0) === v); const P = findP(slug), lim = P ? stockOf(P, P.vars[v]) : null; if (lim !== null && (it ? it.qty : 0) >= lim) { setTimeout(() => toast(String(S_.stock_left || 'Faqat {n} ta qoldi').replace('{n}', lim)), 50); return; } it ? it.qty++ : cart.push(v ? { slug, v, qty: 1 } : { slug, qty: 1 }); saveCart(); if (P) stat('add_to_cart', [statItem(P, P.vars[v])]); }
 function cartQty(key, d) { const it = cart.find(x => keyOf(x) === key); if (!it) return; if (d > 0) { const P = findP(it.slug), lim = P ? stockOf(P, P.vars[it.v || 0]) : null; if (lim !== null && it.qty >= lim) return toast(String(S_.stock_left || 'Faqat {n} ta qoldi').replace('{n}', lim)); } it.qty += d; if (it.qty < 1) cart = cart.filter(x => x !== it); saveCart(); renderCart(); }
 function cartCount() { return cart.reduce((a, x) => a + x.qty, 0); }
 function updateBadges() {
@@ -1022,7 +1028,7 @@ function renderCart(view = 'list') {
     dr.querySelectorAll('[data-q]').forEach(b => b.onclick = () => cartQty(b.dataset.s, +b.dataset.q));
     dr.querySelectorAll('[data-rm]').forEach(b => b.onclick = () => cartQty(b.dataset.rm, -999));
     dr.querySelectorAll('[data-ups]').forEach(b => b.onclick = () => { cartAdd(b.dataset.ups, +b.dataset.k); toast(S.cart_added); renderCart(); });
-    dr.querySelector('[data-go]').onclick = () => renderCart('form');
+    dr.querySelector('[data-go]').onclick = () => { stat('begin_checkout', statLines()); renderCart('form'); };
   }
   dr.querySelectorAll('[data-x]').forEach(b => b.onclick = closeCart);
 }
@@ -1063,7 +1069,8 @@ async function sendOrder(pv) {
   o.total = t.sum; o.unknown = t.unknown; o.lang = LANG; o.text = orderText(o);
   btn.disabled = true; btn.textContent = S.form_sending;
   const pay = ['payme', 'click', 'rahmat'].includes(pv) ? pv : 'manager';
-  const sent = () => { saveDraft({ ...o, comment: '' }); cart = []; saveCart(); renderCart('ok'); };
+  const si = statLines(); stat('add_payment_info', si, { value: t.sum, payment_type: pay });
+  const sent = () => { stat('generate_lead', si, { value: t.sum, payment_type: pay }); saveDraft({ ...o, comment: '' }); cart = []; saveCart(); renderCart('ok'); };
   const payErr = (m) => { err.textContent = m || S.pay_error || 'To‘lovni boshlab bo‘lmadi. Qayta urinib ko‘ring yoki «Menejer bilan kelishish»ni tanlang.'; btn.disabled = false; btn.textContent = payBtnLabel(pay); };
   if (pay === 'click' || pay === 'rahmat') { // Click va Rahmat — O‘zbekistondagi o‘z to‘lov xizmatimiz (eliteplatok.uz/tolov)
     if (!S.tolov_api) return payErr();
@@ -1101,7 +1108,7 @@ async function sendOrder(pv) {
     if (S.order_endpoint) alert(S.fallback_text);
     const url = `${S.telegram}${S.telegram.includes('?') ? '&' : '?'}text=${encodeURIComponent(o.text)}`;
     const w = window.open(url, '_blank');
-    if (!w) { saveDraft({ ...o, comment: '' }); cart = []; saveCart(); location.href = url; return; }
+    if (!w) { stat('generate_lead', si, { value: t.sum, payment_type: pay }); saveDraft({ ...o, comment: '' }); cart = []; saveCart(); location.href = url; return; }
   }
   sent();
 }
@@ -1557,7 +1564,7 @@ async function checkPaid() {
     if (['paid', 'cancelled', 'refunded'].includes(st)) break;
     await new Promise(r => setTimeout(r, 2000));
   }
-  if (st === 'paid') { cart = []; saveCart(); try { localStorage.removeItem('ep-cart-mk'); } catch (e) {} } // to‘lovdan qaytish bosh sahifaga keladi — Onalar kuni savati ham tozalanadi
+  if (st === 'paid') { stat('purchase', statLines(), { transaction_id: t, value: cartTotals(cartLines()).sum }); cart = []; saveCart(); try { localStorage.removeItem('ep-cart-mk'); } catch (e) {} } // to‘lovdan qaytish bosh sahifaga keladi — Onalar kuni savati ham tozalanadi
   openCart(st === 'paid' ? 'paid' : 'unpaid');
 }
 /* To‘lov sahifasidan «Orqaga» bosilsa, brauzer sahifani keshdan tiklaydi — «Yuborilmoqda» holatida qotgan tugmani qayta faollashtiramiz */
