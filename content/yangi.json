@@ -69,9 +69,8 @@
           "images": [
             "images/pashmina-p1737.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false,
-          "stock": 5
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Jigarrang, mayda bodom naqshli",
@@ -488,6 +487,124 @@
           "sold_out": true,
           "card_hide": true,
           "hex": "#c58a3a"
+        }
+      ]
+    },
+    {
+      "name": "Pashmina sharf",
+      "name_ru": "Шарф пашмина",
+      "name_en": "Pashmina Scarf",
+      "images": [],
+      "cover": "images/pashmina-sharf-1a.jpg",
+      "size": "",
+      "size_ru": "",
+      "size_en": "",
+      "material": "",
+      "material_ru": "",
+      "material_en": "",
+      "color": "Qizil, zaytun-jigarrang, qora, terrakota, bordo — bodom va mayda naqshli",
+      "color_ru": "Красный, оливково-коричневый, чёрный, терракотовый, бордовый — пейсли и мелкий узор",
+      "color_en": "Red, olive-brown, black, terracotta, burgundy — paisley and small patterns",
+      "description": "Pashmina sharf — yangi kolleksiya, 6 xil rang va naqsh. Chegirmada: 250 000 emas, 150 000 so‘m.",
+      "description_ru": "Шарф пашмина — новая коллекция, 6 расцветок и узоров. Со скидкой: 150 000 вместо 250 000 сум.",
+      "description_en": "Pashmina scarf — new collection, 6 colours and patterns. On sale: 150,000 instead of 250,000 UZS.",
+      "details": "Pashmina sharf — yangi kolleksiya.\n\nNarxi 250 000 emas, 150 000 so‘m.\n\n6 xil rang va naqsh: qizil (katta bodom va mayda naqsh), zaytun-jigarrang, qora, terrakota va bordo. Rangni tanlab, rasmini ko‘ring.",
+      "details_ru": "Шарф пашмина — новая коллекция.\n\nЦена 150 000 вместо 250 000 сум.\n\n6 расцветок и узоров: красный (крупный пейсли и мелкий узор), оливково-коричневый, чёрный, терракотовый и бордовый. Выберите цвет, чтобы увидеть фото.",
+      "details_en": "Pashmina scarf — new collection.\n\nPrice 150,000 instead of 250,000 UZS.\n\n6 colours and patterns: red (large paisley and small pattern), olive-brown, black, terracotta and burgundy. Pick a colour to see its photo.",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "150 000 so‘m",
+      "price_ru": "150 000 сум",
+      "price_en": "150,000 UZS",
+      "price_note": "Chegirma",
+      "price_note_ru": "Скидка",
+      "price_note_en": "Sale",
+      "old_price": "250 000 so‘m",
+      "old_price_ru": "250 000 сум",
+      "old_price_en": "250,000 UZS",
+      "price_number": 150000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "−40%",
+      "badge_ru": "−40%",
+      "badge_en": "−40%",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sharf",
+      "ig_video": "https://www.instagram.com/reel/DgnBmIPMter/",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Qizil, oltinrang katta bodom naqshli",
+          "name_ru": "Красный, крупный золотистый пейсли",
+          "name_en": "Red, large golden paisley",
+          "images": [
+            "images/pashmina-sharf-1a.jpg",
+            "images/pashmina-sharf-1b.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Zaytun-jigarrang, mayda oltinrang naqshli",
+          "name_ru": "Оливково-коричневый, мелкий золотистый узор",
+          "name_en": "Olive-brown, small golden pattern",
+          "images": [
+            "images/pashmina-sharf-2a.jpg",
+            "images/pashmina-sharf-2b.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qizil, mayda naqshli",
+          "name_ru": "Красный, мелкий узор",
+          "name_en": "Red, small pattern",
+          "images": [
+            "images/pashmina-sharf-3a.jpg",
+            "images/pashmina-sharf-3b.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qora, zang rang bodom naqshli",
+          "name_ru": "Чёрный, ржаво-рыжий пейсли",
+          "name_en": "Black, rust paisley",
+          "images": [
+            "images/pashmina-sharf-4a.jpg",
+            "images/pashmina-sharf-4b.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Terrakota, qora bodom naqshli",
+          "name_ru": "Терракотовый, чёрный пейсли",
+          "name_en": "Terracotta, black paisley",
+          "images": [
+            "images/pashmina-sharf-5a.jpg",
+            "images/pashmina-sharf-5b.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Bordo, mayda oltinrang naqshli",
+          "name_ru": "Бордовый, мелкий золотистый узор",
+          "name_en": "Burgundy, small golden pattern",
+          "images": [
+            "images/pashmina-sharf-6a.jpg",
+            "images/pashmina-sharf-6b.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
         }
       ]
     },
