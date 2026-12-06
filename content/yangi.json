@@ -93,7 +93,7 @@
           ],
           "sold_out": false,
           "card_hide": false,
-          "stock": 2
+          "stock": 3
         },
         {
           "name": "Pushti",
@@ -115,7 +115,7 @@
           ],
           "sold_out": false,
           "card_hide": false,
-          "stock": 9
+          "stock": 3
         },
         {
           "name": "To‘q ko‘k, rangli bodom naqshli",
@@ -170,7 +170,7 @@
           ],
           "sold_out": false,
           "card_hide": false,
-          "stock": 9
+          "stock": 2
         },
         {
           "name": "Och bej-kulrang, mayda gulli",
@@ -258,7 +258,7 @@
           ],
           "sold_out": false,
           "card_hide": false,
-          "stock": 9
+          "stock": 4
         },
         {
           "name": "To‘q yashil, katta bodom hoshiyali",
@@ -269,7 +269,7 @@
           ],
           "sold_out": false,
           "card_hide": false,
-          "stock": 9
+          "stock": 3
         },
         {
           "name": "Ko‘k, katta bodom hoshiyali",
@@ -302,7 +302,7 @@
           ],
           "sold_out": false,
           "card_hide": false,
-          "stock": 9
+          "stock": 2
         },
         {
           "name": "Qora, kulrang bodom naqshli",
@@ -346,7 +346,7 @@
           ],
           "sold_out": false,
           "card_hide": false,
-          "stock": 9
+          "stock": 3
         },
         {
           "name": "Qizil, katta bodom naqshli",
