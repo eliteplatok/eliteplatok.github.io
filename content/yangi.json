@@ -550,7 +550,8 @@
             "images/pashmina-sharf-1b.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 10
         },
         {
           "name": "Zaytun-jigarrang, mayda oltinrang naqshli",
@@ -561,7 +562,8 @@
             "images/pashmina-sharf-2b.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 2
         },
         {
           "name": "Qizil, mayda naqshli",
@@ -572,7 +574,8 @@
             "images/pashmina-sharf-3b.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 9
         },
         {
           "name": "Qora, zang rang bodom naqshli",
@@ -583,7 +586,8 @@
             "images/pashmina-sharf-4b.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 4
         },
         {
           "name": "Terrakota, qora bodom naqshli",
@@ -605,7 +609,8 @@
             "images/pashmina-sharf-6b.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "stock": 10
         }
       ]
     },
