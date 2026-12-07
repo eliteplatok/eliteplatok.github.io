@@ -24,15 +24,15 @@
       "material": "Angora kashemir",
       "material_ru": "Ангора-кашемир",
       "material_en": "Angora cashmere",
-      "color": "11 xil rang: qizil, bordo, qora (zang rang naqshli), qora-kulrang, terrakota, zaytun-jigarrang, zaytun-yashil, firuza, pushti-lila",
-      "color_ru": "11 цветов: красный, бордовый, чёрный (ржавый узор), чёрно-серый, терракотовый, оливково-коричневый, оливково-зелёный, бирюзовый, розово-лиловый",
-      "color_en": "11 colours: red, burgundy, black (rust pattern), black-grey, terracotta, olive-brown, olive green, teal, pink-lilac",
+      "color": "10 xil rang: qizil, bordo, qora-jigarrang (zang rang hoshiyali), qora-kulrang, terrakota, zaytun-jigarrang, zaytun-yashil, firuza, pushti-lila",
+      "color_ru": "10 цветов: красный, бордовый, чёрно-коричневый (ржавая кайма), чёрно-серый, терракотовый, оливково-коричневый, оливково-зелёный, бирюзовый, розово-лиловый",
+      "color_en": "10 colours: red, burgundy, black-brown (rust border), black-grey, terracotta, olive-brown, olive green, teal, pink-lilac",
       "description": "−50% chegirma, faqat 3 kun! Pashmina kashemir 250 000 emas, 150 000 so‘m. Yumshoq, issiq va mayin, chetlari popukli.",
       "description_ru": "Скидка −50%, только 3 дня! Пашмина кашемир за 150 000 вместо 250 000 сум. Мягкая, тёплая и нежная, с кистями по краям.",
       "description_en": "50% off, 3 days only! Pashmina Cashmere for 150,000 instead of 250,000 UZS. Soft, warm and gentle, with fringed edges.",
-      "details": "❄️ Qishki maxsus taklif: pashminaga −50% chegirma!\n\nPashmina kashemir — yumshoq, issiq va mayin. Katushkalanmaydi, elektrlanmaydi, ranglari yuvilib ketmaydi — yillar davomida o‘z holatini o‘zgartirmay beminnat xizmat qiladi.\n\nQishki maxsus taklifda narxi 250 000 emas, 150 000 so‘m.\n\n11 xil rang va naqsh. Har birini tanlab, rasmini ko‘ring. Barcha ranglar, qizili ham, bir xil narxda — 150 000 so‘m.",
-      "details_ru": "❄️ Специальное зимнее предложение: скидка 50% на пашмину!\n\nПашмина кашемир — мягкая, тёплая и нежная. Не скатывается, не электризуется, цвета не линяют — годами служит, не теряя вида.\n\nПо специальному зимнему предложению — 150 000 вместо 250 000 сум.\n\n11 расцветок и узоров. Выберите цвет, чтобы посмотреть фото. Все цвета, включая красный, по одной цене — 150 000 сум.",
-      "details_en": "❄️ Special winter offer: 50% off pashmina!\n\nPashmina Cashmere — soft, warm and gentle. No pilling, no static, colours don’t fade — it keeps its look for years.\n\nSpecial winter offer price: 150,000 instead of 250,000 UZS.\n\n11 colours and patterns. Pick one to see its photo. All colours, red included, are the same price — 150,000 UZS.",
+      "details": "❄️ Qishki maxsus taklif: pashminaga −50% chegirma!\n\nPashmina kashemir — yumshoq, issiq va mayin. Katushkalanmaydi, elektrlanmaydi, ranglari yuvilib ketmaydi — yillar davomida o‘z holatini o‘zgartirmay beminnat xizmat qiladi.\n\nQishki maxsus taklifda narxi 250 000 emas, 150 000 so‘m.\n\n10 xil rang va naqsh. Har birini tanlab, rasmini ko‘ring. Barcha ranglar, qizili ham, bir xil narxda — 150 000 so‘m.",
+      "details_ru": "❄️ Специальное зимнее предложение: скидка 50% на пашмину!\n\nПашмина кашемир — мягкая, тёплая и нежная. Не скатывается, не электризуется, цвета не линяют — годами служит, не теряя вида.\n\nПо специальному зимнему предложению — 150 000 вместо 250 000 сум.\n\n10 расцветок и узоров. Выберите цвет, чтобы посмотреть фото. Все цвета, включая красный, по одной цене — 150 000 сум.",
+      "details_en": "❄️ Special winter offer: 50% off pashmina!\n\nPashmina Cashmere — soft, warm and gentle. No pilling, no static, colours don’t fade — it keeps its look for years.\n\nSpecial winter offer price: 150,000 instead of 250,000 UZS.\n\n10 colours and patterns. Pick one to see its photo. All colours, red included, are the same price — 150,000 UZS.",
       "care": "",
       "care_ru": "",
       "care_en": "",
@@ -156,17 +156,6 @@
           "stock": 11
         },
         {
-          "name": "Qora, zang rang bodom naqshli",
-          "name_ru": "Чёрный, ржаво-рыжий пейсли",
-          "name_en": "Black, rust paisley",
-          "images": [
-            "images/pashmina-qora-zang.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "stock": 4
-        },
-        {
           "name": "Terrakota, qora bodom naqshli",
           "name_ru": "Терракотовый, чёрный пейсли",
           "name_en": "Terracotta, black paisley",
@@ -227,9 +216,9 @@
         "description": "Pashmina kashemir — yumshoq, issiq va mayin, chetlari popukli. Narxi 200 000 so‘m.",
         "description_ru": "Пашмина кашемир — мягкая, тёплая и нежная, с кистями. Цена 200 000 сум.",
         "description_en": "Pashmina Cashmere — soft, warm and gentle, with fringed edges. Price 200,000 UZS.",
-        "details": "Pashmina kashemir — yumshoq, issiq va mayin. Katushkalanmaydi, elektrlanmaydi, ranglari yuvilib ketmaydi — yillar davomida o‘z holatini o‘zgartirmay beminnat xizmat qiladi.\n\nNarxi 200 000 so‘m.\n\n11 xil rang va naqsh. Har birini tanlab, rasmini ko‘ring. Barcha ranglar bir xil narxda.",
-        "details_ru": "Пашмина кашемир — мягкая, тёплая и нежная. Не скатывается, не электризуется, цвета не линяют — годами служит, не теряя вида.\n\nЦена 200 000 сум.\n\n11 расцветок и узоров. Выберите цвет, чтобы посмотреть фото. Все цвета по одной цене.",
-        "details_en": "Pashmina Cashmere — soft, warm and gentle. No pilling, no static, colours don’t fade — it keeps its look for years.\n\nPrice 200,000 UZS.\n\n11 colours and patterns. Pick one to see its photo. All colours one price."
+        "details": "Pashmina kashemir — yumshoq, issiq va mayin. Katushkalanmaydi, elektrlanmaydi, ranglari yuvilib ketmaydi — yillar davomida o‘z holatini o‘zgartirmay beminnat xizmat qiladi.\n\nNarxi 200 000 so‘m.\n\n10 xil rang va naqsh. Har birini tanlab, rasmini ko‘ring. Barcha ranglar bir xil narxda.",
+        "details_ru": "Пашмина кашемир — мягкая, тёплая и нежная. Не скатывается, не электризуется, цвета не линяют — годами служит, не теряя вида.\n\nЦена 200 000 сум.\n\n10 расцветок и узоров. Выберите цвет, чтобы посмотреть фото. Все цвета по одной цене.",
+        "details_en": "Pashmina Cashmere — soft, warm and gentle. No pilling, no static, colours don’t fade — it keeps its look for years.\n\nPrice 200,000 UZS.\n\n10 colours and patterns. Pick one to see its photo. All colours one price."
       }
     },
     {
