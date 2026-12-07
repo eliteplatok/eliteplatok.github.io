@@ -24,15 +24,15 @@
       "material": "Haqiqiy angora (Hindiston, Kashmir)",
       "material_ru": "Натуральная ангора (Индия, Кашмир)",
       "material_en": "Genuine angora (Kashmir, India)",
-      "color": "21 xil rang: qizil, pushti (3 xil naqsh), to‘q bordo, kumushrang, to‘q yashil, xantal, xantal-jigarrang, kulrang, qora-kulrang, och kulrang, oq, zaytun-jigarrang, qora (zang rang naqshli), bordo",
-      "color_ru": "21 цвет: красный, розовый (3 узора), тёмно-бордовый, серебристый, тёмно-зелёный, горчичный, горчично-коричневый, серый, чёрно-серый, светло-серый, белый, оливково-коричневый, чёрный (ржавый узор), бордовый",
-      "color_en": "21 colours: red, pink (3 patterns), dark burgundy, silver, dark green, mustard, mustard-brown, grey, black-grey, light grey, white, olive-brown, black (rust pattern), burgundy",
+      "color": "26 xil rang: qizil, pushti (3 xil naqsh), to‘q bordo, kumushrang, to‘q yashil, xantal, xantal-jigarrang, kulrang, qora-kulrang, och kulrang, bej-shaftoli, ko‘k, jigarrang, oq, zaytun-jigarrang, qora (zang rang naqshli), bordo",
+      "color_ru": "26 цветов: красный, розовый (3 узора), тёмно-бордовый, серебристый, тёмно-зелёный, горчичный, горчично-коричневый, серый, чёрно-серый, светло-серый, белый, оливково-коричневый, чёрный (ржавый узор), бордовый",
+      "color_en": "26 colours: red, pink (3 patterns), dark burgundy, silver, dark green, mustard, mustard-brown, grey, black-grey, light grey, white, olive-brown, black (rust pattern), burgundy",
       "description": "−50% chegirma, faqat 3 kun! Pashmina 250 000 emas, 150 000 so‘m. Haqiqiy angoradan, Hindistonning Kashmir hududida qo‘lda to‘qilgan qalin kolleksiya. 180 sm, 320 g.",
       "description_ru": "Скидка −50%, только 3 дня! Пашмина за 150 000 вместо 250 000 сум. Плотная коллекция из натуральной ангоры, сотканная вручную в Кашмире (Индия). 180 см, 320 г.",
       "description_en": "50% off, 3 days only! Pashmina for 150,000 instead of 250,000 UZS. A thick collection of genuine angora, hand-woven in Kashmir, India. 180 cm, 320 g.",
-      "details": "❄️ Qishki maxsus taklif: pashminaga −50% chegirma!\n\nPashmina — qalin kolleksiya. Haqiqiy angoradan ishlangan, Hindistonning Kashmir hududida qo‘lda yig‘ib to‘qilgan.\n\nUzunligi 180 sm, og‘irligi 320 g. Qishki maxsus taklifda narxi 250 000 emas, 150 000 so‘m.\n\n21 xil rang va naqsh. Har birini tanlab, rasmini ko‘ring. Barcha ranglar, qizili ham, bir xil narxda — 150 000 so‘m.",
-      "details_ru": "❄️ Специальное зимнее предложение: скидка 50% на пашмину!\n\nПашмина — плотная коллекция. Из натуральной ангоры, собрана и соткана вручную в регионе Кашмир (Индия).\n\nДлина 180 см, вес 320 г. По специальному зимнему предложению — 150 000 вместо 250 000 сум.\n\n21 расцветка и узоров. Выберите цвет, чтобы посмотреть фото. Все цвета, включая красный, по одной цене — 150 000 сум.",
-      "details_en": "❄️ Special winter offer: 50% off pashmina!\n\nPashmina — a thick collection. Made of genuine angora, hand-gathered and hand-woven in the Kashmir region of India.\n\nLength 180 cm, weight 320 g. Special winter offer price: 150,000 instead of 250,000 UZS.\n\n21 colours and patterns. Pick one to see its photo. All colours, red included, are the same price — 150,000 UZS.",
+      "details": "❄️ Qishki maxsus taklif: pashminaga −50% chegirma!\n\nPashmina — qalin kolleksiya. Haqiqiy angoradan ishlangan, Hindistonning Kashmir hududida qo‘lda yig‘ib to‘qilgan.\n\nUzunligi 180 sm, og‘irligi 320 g. Qishki maxsus taklifda narxi 250 000 emas, 150 000 so‘m.\n\n26 xil rang va naqsh. Har birini tanlab, rasmini ko‘ring. Barcha ranglar, qizili ham, bir xil narxda — 150 000 so‘m.",
+      "details_ru": "❄️ Специальное зимнее предложение: скидка 50% на пашмину!\n\nПашмина — плотная коллекция. Из натуральной ангоры, собрана и соткана вручную в регионе Кашмир (Индия).\n\nДлина 180 см, вес 320 г. По специальному зимнему предложению — 150 000 вместо 250 000 сум.\n\n26 расцветок и узоров. Выберите цвет, чтобы посмотреть фото. Все цвета, включая красный, по одной цене — 150 000 сум.",
+      "details_en": "❄️ Special winter offer: 50% off pashmina!\n\nPashmina — a thick collection. Made of genuine angora, hand-gathered and hand-woven in the Kashmir region of India.\n\nLength 180 cm, weight 320 g. Special winter offer price: 150,000 instead of 250,000 UZS.\n\n26 colours and patterns. Pick one to see its photo. All colours, red included, are the same price — 150,000 UZS.",
       "care": "",
       "care_ru": "",
       "care_en": "",
@@ -74,24 +74,37 @@
           "stock": 4
         },
         {
+          "name": "Qizil, oltinrang katta bodom naqshli",
+          "name_ru": "Красный, крупный золотистый пейсли",
+          "name_en": "Red, large golden paisley",
+          "images": [
+            "images/pashmina-sharf-1v.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "stock": 10
+        },
+        {
+          "name": "Qizil, mayda naqshli",
+          "name_ru": "Красный, мелкий узор",
+          "name_en": "Red, small pattern",
+          "images": [
+            "images/pashmina-sharf-3v.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "stock": 9
+        },
+        {
           "name": "Jigarrang, mayda bodom naqshli",
           "name_ru": "Коричневый, мелкий пейсли",
           "name_en": "Brown, small paisley",
           "images": [
             "images/pashmina-p1722.jpg"
           ],
-          "sold_out": true,
-          "card_hide": true
-        },
-        {
-          "name": "Havorang, bodom naqshli",
-          "name_ru": "Голубой пейсли",
-          "name_en": "Sky blue paisley",
-          "images": [
-            "images/pashmina-p1783.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
+          "sold_out": false,
+          "card_hide": false,
+          "stock": 2
         },
         {
           "name": "Pushti",
@@ -116,26 +129,6 @@
           "stock": 3
         },
         {
-          "name": "To‘q ko‘k, rangli bodom naqshli",
-          "name_ru": "Тёмно-синий с цветным пейсли",
-          "name_en": "Navy, colourful paisley",
-          "images": [
-            "images/pashmina-p1789.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
-        },
-        {
-          "name": "Havorang, mayda gulli",
-          "name_ru": "Голубой, мелкий цветочный узор",
-          "name_en": "Sky blue, small floral",
-          "images": [
-            "images/pashmina-p1726.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
-        },
-        {
           "name": "Kulrang, mayda gulli",
           "name_ru": "Серый, мелкий цветочный узор",
           "name_en": "Grey, small floral",
@@ -155,7 +148,7 @@
           ],
           "sold_out": false,
           "card_hide": false,
-          "stock": 3
+          "stock": 2
         },
         {
           "name": "To‘q bordo, mayda gulli",
@@ -169,24 +162,15 @@
           "stock": 2
         },
         {
-          "name": "Och bej-kulrang, mayda gulli",
-          "name_ru": "Светлый бежево-серый, мелкий цветочный узор",
-          "name_en": "Light beige-grey, small floral",
-          "images": [
-            "images/pashmina-p1735.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
-        },
-        {
           "name": "Qora, bordo-pushti bodom hoshiyali",
           "name_ru": "Чёрный, бордово-розовый пейсли по краям",
           "name_en": "Black, burgundy-pink paisley border",
           "images": [
             "images/pashmina-p1739.jpg"
           ],
-          "sold_out": true,
-          "card_hide": true
+          "sold_out": false,
+          "card_hide": false,
+          "stock": 2
         },
         {
           "name": "Kulrang, katta bodom hoshiyali",
@@ -197,7 +181,7 @@
           ],
           "sold_out": false,
           "card_hide": false,
-          "stock": 3
+          "stock": 1
         },
         {
           "name": "Xantal-jigarrang, katta bodom hoshiyali",
@@ -217,8 +201,9 @@
           "images": [
             "images/pashmina-p1752.jpg"
           ],
-          "sold_out": true,
-          "card_hide": true
+          "sold_out": false,
+          "card_hide": false,
+          "stock": 2
         },
         {
           "name": "Qora-kulrang, katta bodom hoshiyali",
@@ -232,16 +217,6 @@
           "stock": 3
         },
         {
-          "name": "Pushti, kulrang katta bodom hoshiyali",
-          "name_ru": "Розовый, серый крупный пейсли по краям",
-          "name_en": "Pink, grey large paisley border",
-          "images": [
-            "images/pashmina-p1758.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
-        },
-        {
           "name": "Kumushrang, katta bodom hoshiyali",
           "name_ru": "Серебристый, крупный пейсли по краям",
           "name_en": "Silver, large paisley border",
@@ -250,7 +225,7 @@
           ],
           "sold_out": false,
           "card_hide": false,
-          "stock": 4
+          "stock": 3
         },
         {
           "name": "To‘q yashil, katta bodom hoshiyali",
@@ -270,8 +245,9 @@
           "images": [
             "images/pashmina-p1795.jpg"
           ],
-          "sold_out": true,
-          "card_hide": true
+          "sold_out": false,
+          "card_hide": false,
+          "stock": 2
         },
         {
           "name": "Oq, rangli bodom naqshli",
@@ -296,16 +272,6 @@
           "stock": 2
         },
         {
-          "name": "Qora, kulrang bodom naqshli",
-          "name_ru": "Чёрный, серый пейсли",
-          "name_en": "Black, grey paisley",
-          "images": [
-            "images/pashmina-p1777.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
-        },
-        {
           "name": "Och kulrang, qora bodom naqshli",
           "name_ru": "Светло-серый, чёрный пейсли",
           "name_en": "Light grey, black paisley",
@@ -314,7 +280,7 @@
           ],
           "sold_out": false,
           "card_hide": false,
-          "stock": 3
+          "stock": 1
         },
         {
           "name": "To‘q bordo, rangli bodom naqshli",
@@ -325,7 +291,7 @@
           ],
           "sold_out": false,
           "card_hide": false,
-          "stock": 3
+          "stock": 2
         },
         {
           "name": "To‘q yashil, bodom naqshli",
@@ -337,6 +303,110 @@
           "sold_out": false,
           "card_hide": false,
           "stock": 3
+        },
+        {
+          "name": "Zaytun-jigarrang, mayda oltinrang naqshli",
+          "name_ru": "Оливково-коричневый, мелкий золотистый узор",
+          "name_en": "Olive-brown, small golden pattern",
+          "images": [
+            "images/pashmina-sharf-2v.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "stock": 2
+        },
+        {
+          "name": "Qora, zang rang bodom naqshli",
+          "name_ru": "Чёрный, ржаво-рыжий пейсли",
+          "name_en": "Black, rust paisley",
+          "images": [
+            "images/pashmina-qora-zang.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "stock": 4
+        },
+        {
+          "name": "Bordo, mayda oltinrang naqshli",
+          "name_ru": "Бордовый, мелкий золотистый узор",
+          "name_en": "Burgundy, small golden pattern",
+          "images": [
+            "images/pashmina-bordo-oltin.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "stock": 9
+        },
+        {
+          "name": "Oq, sariq-kulrang mayda gulli, bodom hoshiyali",
+          "name_ru": "Белый, мелкий оранжево-серый цветочный узор, пейсли по краям",
+          "name_en": "White, small orange-grey floral, paisley border",
+          "images": [
+            "images/pashmina-oq-gulli.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "stock": 1
+        },
+        {
+          "name": "Havorang, bodom naqshli",
+          "name_ru": "Голубой пейсли",
+          "name_en": "Sky blue paisley",
+          "images": [
+            "images/pashmina-p1783.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "To‘q ko‘k, rangli bodom naqshli",
+          "name_ru": "Тёмно-синий с цветным пейсли",
+          "name_en": "Navy, colourful paisley",
+          "images": [
+            "images/pashmina-p1789.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "Havorang, mayda gulli",
+          "name_ru": "Голубой, мелкий цветочный узор",
+          "name_en": "Sky blue, small floral",
+          "images": [
+            "images/pashmina-p1726.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "Och bej-kulrang, mayda gulli",
+          "name_ru": "Светлый бежево-серый, мелкий цветочный узор",
+          "name_en": "Light beige-grey, small floral",
+          "images": [
+            "images/pashmina-p1735.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "Pushti, kulrang katta bodom hoshiyali",
+          "name_ru": "Розовый, серый крупный пейсли по краям",
+          "name_en": "Pink, grey large paisley border",
+          "images": [
+            "images/pashmina-p1758.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "Qora, kulrang bodom naqshli",
+          "name_ru": "Чёрный, серый пейсли",
+          "name_en": "Black, grey paisley",
+          "images": [
+            "images/pashmina-p1777.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Qizil, katta bodom naqshli",
@@ -479,50 +549,6 @@
           "hex": "#c58a3a"
         },
         {
-          "name": "Qizil, oltinrang katta bodom naqshli",
-          "name_ru": "Красный, крупный золотистый пейсли",
-          "name_en": "Red, large golden paisley",
-          "images": [
-            "images/pashmina-sharf-1v.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "stock": 10
-        },
-        {
-          "name": "Zaytun-jigarrang, mayda oltinrang naqshli",
-          "name_ru": "Оливково-коричневый, мелкий золотистый узор",
-          "name_en": "Olive-brown, small golden pattern",
-          "images": [
-            "images/pashmina-sharf-2v.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "stock": 2
-        },
-        {
-          "name": "Qizil, mayda naqshli",
-          "name_ru": "Красный, мелкий узор",
-          "name_en": "Red, small pattern",
-          "images": [
-            "images/pashmina-sharf-3v.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "stock": 9
-        },
-        {
-          "name": "Qora, zang rang bodom naqshli",
-          "name_ru": "Чёрный, ржаво-рыжий пейсли",
-          "name_en": "Black, rust paisley",
-          "images": [
-            "images/pashmina-sharf-4v.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "stock": 4
-        },
-        {
           "name": "Terrakota, qora bodom naqshli",
           "name_ru": "Терракотовый, чёрный пейсли",
           "name_en": "Terracotta, black paisley",
@@ -531,16 +557,6 @@
           ],
           "sold_out": true,
           "card_hide": true
-        },
-        {
-          "name": "Bordo, mayda oltinrang naqshli",
-          "name_ru": "Бордовый, мелкий золотистый узор",
-          "name_en": "Burgundy, small golden pattern",
-          "images": [
-            "images/pashmina-sharf-6v.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
         }
       ],
       "flash_to": "2026-12-09T00:00:00+05:00",
@@ -561,9 +577,9 @@
         "description": "Pashmina — haqiqiy angoradan, Hindistonning Kashmir hududida qo‘lda to‘qilgan qalin kolleksiya. 180 sm, 320 g. Narxi 200 000 so‘m.",
         "description_ru": "Пашмина — плотная коллекция из натуральной ангоры, сотканная вручную в Кашмире (Индия). 180 см, 320 г. Цена 200 000 сум.",
         "description_en": "Pashmina — a thick collection of genuine angora, hand-woven in Kashmir, India. 180 cm, 320 g. Price 200,000 UZS.",
-        "details": "Pashmina — qalin kolleksiya. Haqiqiy angoradan ishlangan, Hindistonning Kashmir hududida qo‘lda yig‘ib to‘qilgan.\n\nUzunligi 180 sm, og‘irligi 320 g. Narxi 200 000 so‘m.\n\n21 xil rang va naqsh. Har birini tanlab, rasmini ko‘ring. Barcha ranglar bir xil narxda.",
-        "details_ru": "Пашмина — плотная коллекция. Из натуральной ангоры, собрана и соткана вручную в регионе Кашмир (Индия).\n\nДлина 180 см, вес 320 г. Цена 200 000 сум.\n\n21 расцветка и узоров. Выберите цвет, чтобы посмотреть фото. Все цвета по одной цене.",
-        "details_en": "Pashmina — a thick collection. Made of genuine angora, hand-gathered and hand-woven in the Kashmir region of India.\n\nLength 180 cm, weight 320 g. Price 200,000 UZS.\n\n21 colours and patterns. Pick one to see its photo. All colours, one price."
+        "details": "Pashmina — qalin kolleksiya. Haqiqiy angoradan ishlangan, Hindistonning Kashmir hududida qo‘lda yig‘ib to‘qilgan.\n\nUzunligi 180 sm, og‘irligi 320 g. Narxi 200 000 so‘m.\n\n26 xil rang va naqsh. Har birini tanlab, rasmini ko‘ring. Barcha ranglar bir xil narxda.",
+        "details_ru": "Пашмина — плотная коллекция. Из натуральной ангоры, собрана и соткана вручную в регионе Кашмир (Индия).\n\nДлина 180 см, вес 320 г. Цена 200 000 сум.\n\n26 расцветок и узоров. Выберите цвет, чтобы посмотреть фото. Все цвета по одной цене.",
+        "details_en": "Pashmina — a thick collection. Made of genuine angora, hand-gathered and hand-woven in the Kashmir region of India.\n\nLength 180 cm, weight 320 g. Price 200,000 UZS.\n\n26 colours and patterns. Pick one to see its photo. All colours, one price."
       }
     },
     {
