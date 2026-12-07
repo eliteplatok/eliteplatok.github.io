@@ -78,22 +78,22 @@
           "name_ru": "Красный, крупный золотистый пейсли",
           "name_en": "Red, large golden paisley",
           "images": [
-            "images/pashmina-sharf-1v.jpg"
+            "images/pashmina-qizil-katta.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
-          "stock": 10
+          "stock": 3
         },
         {
           "name": "Qizil, mayda naqshli",
           "name_ru": "Красный, мелкий узор",
           "name_en": "Red, small pattern",
           "images": [
-            "images/pashmina-sharf-3v.jpg"
+            "images/pashmina-qizil-mayda.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
-          "stock": 9
+          "stock": 7
         },
         {
           "name": "Jigarrang, mayda bodom naqshli",
