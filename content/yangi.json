@@ -483,9 +483,7 @@
           "name_ru": "Красный, крупный золотистый пейсли",
           "name_en": "Red, large golden paisley",
           "images": [
-            "images/pashmina-sharf-1v.jpg",
-            "images/pashmina-sharf-1a.jpg",
-            "images/pashmina-sharf-1b.jpg"
+            "images/pashmina-sharf-1v.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -496,9 +494,7 @@
           "name_ru": "Оливково-коричневый, мелкий золотистый узор",
           "name_en": "Olive-brown, small golden pattern",
           "images": [
-            "images/pashmina-sharf-2v.jpg",
-            "images/pashmina-sharf-2a.jpg",
-            "images/pashmina-sharf-2b.jpg"
+            "images/pashmina-sharf-2v.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -509,9 +505,7 @@
           "name_ru": "Красный, мелкий узор",
           "name_en": "Red, small pattern",
           "images": [
-            "images/pashmina-sharf-3v.jpg",
-            "images/pashmina-sharf-3a.jpg",
-            "images/pashmina-sharf-3b.jpg"
+            "images/pashmina-sharf-3v.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -522,9 +516,7 @@
           "name_ru": "Чёрный, ржаво-рыжий пейсли",
           "name_en": "Black, rust paisley",
           "images": [
-            "images/pashmina-sharf-4v.jpg",
-            "images/pashmina-sharf-4a.jpg",
-            "images/pashmina-sharf-4b.jpg"
+            "images/pashmina-sharf-4v.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -535,8 +527,7 @@
           "name_ru": "Терракотовый, чёрный пейсли",
           "name_en": "Terracotta, black paisley",
           "images": [
-            "images/pashmina-sharf-5a.jpg",
-            "images/pashmina-sharf-5b.jpg"
+            "images/pashmina-sharf-5a.jpg"
           ],
           "sold_out": true,
           "card_hide": true
@@ -546,13 +537,10 @@
           "name_ru": "Бордовый, мелкий золотистый узор",
           "name_en": "Burgundy, small golden pattern",
           "images": [
-            "images/pashmina-sharf-6v.jpg",
-            "images/pashmina-sharf-6a.jpg",
-            "images/pashmina-sharf-6b.jpg"
+            "images/pashmina-sharf-6v.jpg"
           ],
           "sold_out": false,
-          "card_hide": false,
-          "stock": 10
+          "card_hide": false
         }
       ],
       "flash_to": "2026-12-09T00:00:00+05:00",
