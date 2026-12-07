@@ -176,26 +176,6 @@
           "sold_out": false,
           "card_hide": false,
           "stock": 2
-        },
-        {
-          "name": "Qizil, oltinrang mayda bodom naqshli",
-          "name_ru": "Красный с золотистым мелким пейсли",
-          "name_en": "Red with small golden paisley",
-          "images": [
-            "images/pashmina-p1737.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
-        },
-        {
-          "name": "Qizil, katta bodom naqshli",
-          "name_ru": "Красный, крупный пейсли",
-          "name_en": "Red, large paisley",
-          "images": [
-            "images/pashmina-ranglar.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
         }
       ],
       "flash_to": "2026-12-09T00:00:00+05:00",
@@ -678,6 +658,26 @@
           "sold_out": true,
           "card_hide": true,
           "hex": "#c58a3a"
+        },
+        {
+          "name": "Qizil, oltinrang mayda bodom naqshli",
+          "name_ru": "Красный с золотистым мелким пейсли",
+          "name_en": "Red with small golden paisley",
+          "images": [
+            "images/pashmina-p1737.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "Qizil, katta bodom naqshli",
+          "name_ru": "Красный, крупный пейсли",
+          "name_en": "Red, large paisley",
+          "images": [
+            "images/pashmina-ranglar.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
         }
       ],
       "flash_to": "2026-12-09T00:00:00+05:00",
