@@ -13,193 +13,26 @@
   "link_label_en": "View all",
   "products": [
     {
-      "name": "Pashmina kashemir",
-      "name_ru": "Пашмина кашемир",
-      "name_en": "Pashmina Cashmere",
+      "name": "Pashmina ro‘mollar",
+      "name_ru": "Палантины пашмина",
+      "name_en": "Pashmina Shawls",
       "images": [],
       "cover": "images/pashmina-qizil-katta.jpg",
-      "size": "",
-      "size_ru": "",
-      "size_en": "",
-      "material": "Angora kashemir",
-      "material_ru": "Ангора-кашемир",
-      "material_en": "Angora cashmere",
-      "color": "10 xil rang: qizil, bordo, qora-jigarrang (zang rang hoshiyali), qora-kulrang, terrakota, zaytun-jigarrang, zaytun-yashil, firuza, pushti-lila",
-      "color_ru": "10 цветов: красный, бордовый, чёрно-коричневый (ржавая кайма), чёрно-серый, терракотовый, оливково-коричневый, оливково-зелёный, бирюзовый, розово-лиловый",
-      "color_en": "10 colours: red, burgundy, black-brown (rust border), black-grey, terracotta, olive-brown, olive green, teal, pink-lilac",
-      "description": "−50% chegirma! Pashmina kashemir 300 000 emas, 150 000 so‘m. Yumshoq, issiq va mayin, chetlari popukli.",
-      "description_ru": "Скидка −50%! Пашмина кашемир за 150 000 вместо 300 000 сум. Мягкая, тёплая и нежная, с кистями по краям.",
-      "description_en": "50% off! Pashmina Cashmere for 150,000 instead of 300,000 UZS. Soft, warm and gentle, with fringed edges.",
-      "details": "❄️ Qishki maxsus taklif: pashminaga −50% chegirma!\n\nPashmina kashemir — yumshoq, issiq va mayin. Katushkalanmaydi, elektrlanmaydi, ranglari yuvilib ketmaydi — yillar davomida o‘z holatini o‘zgartirmay beminnat xizmat qiladi.\n\nQishki maxsus taklifda narxi 300 000 emas, 150 000 so‘m.\n\n10 xil rang va naqsh. Har birini tanlab, rasmini ko‘ring. Barcha ranglar, qizili ham, bir xil narxda — 150 000 so‘m.",
-      "details_ru": "❄️ Специальное зимнее предложение: скидка 50% на пашмину!\n\nПашмина кашемир — мягкая, тёплая и нежная. Не скатывается, не электризуется, цвета не линяют — годами служит, не теряя вида.\n\nПо специальному зимнему предложению — 150 000 вместо 300 000 сум.\n\n10 расцветок и узоров. Выберите цвет, чтобы посмотреть фото. Все цвета, включая красный, по одной цене — 150 000 сум.",
-      "details_en": "❄️ Special winter offer: 50% off pashmina!\n\nPashmina Cashmere — soft, warm and gentle. No pilling, no static, colours don’t fade — it keeps its look for years.\n\nSpecial winter offer price: 150,000 instead of 300,000 UZS.\n\n10 colours and patterns. Pick one to see its photo. All colours, red included, are the same price — 150,000 UZS.",
-      "care": "",
-      "care_ru": "",
-      "care_en": "",
-      "price": "150 000 so‘m",
-      "price_ru": "150 000 сум",
-      "price_en": "150,000 UZS",
-      "price_note": "−50% chegirma",
-      "price_note_ru": "Скидка −50%",
-      "price_note_en": "−50% off",
-      "old_price": "300 000 so‘m",
-      "old_price_ru": "300 000 сум",
-      "old_price_en": "300,000 UZS",
-      "price_number": 150000,
-      "price_usd": 0,
-      "promo3": false,
-      "promo_qty": 0,
-      "promo_total": 0,
-      "promo_usd": 0,
-      "promo_group": "pashmina-k",
-      "badge": "−50%",
-      "badge_ru": "−50%",
-      "badge_en": "−50%",
-      "is_new": true,
-      "sold_out": false,
-      "sold_photos": "",
-      "tags": "printli",
-      "ig_video": "https://www.instagram.com/reel/DgnBmIPMter/",
-      "sold_week": 0,
-      "variants": [
-        {
-          "name": "Qizil, oltinrang katta bodom naqshli",
-          "name_ru": "Красный, крупный золотистый пейсли",
-          "name_en": "Red, large golden paisley",
-          "images": [
-            "images/pashmina-qizil-katta.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "stock": 1
-        },
-        {
-          "name": "Qizil, mayda naqshli",
-          "name_ru": "Красный, мелкий узор",
-          "name_en": "Red, small pattern",
-          "images": [
-            "images/pashmina-qizil-mayda.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "stock": 8
-        },
-        {
-          "name": "Firuza-ko‘k, oltinrang bodom naqshli",
-          "name_ru": "Бирюзово-синий, золотистый пейсли",
-          "name_en": "Teal, golden paisley",
-          "images": [
-            "images/pashmina-firuza.jpg",
-            "images/pashmina-firuza-flat.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "stock": 10
-        },
-        {
-          "name": "Qora-jigarrang, zang rang bodom hoshiyali",
-          "name_ru": "Чёрно-коричневый, ржавая кайма пейсли",
-          "name_en": "Black-brown, rust paisley border",
-          "images": [
-            "images/pashmina-qora-zang-b.jpg",
-            "images/pashmina-qora-zang-b-flat.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "stock": 10
-        },
-        {
-          "name": "Qora, kulrang-oq bodom naqshli",
-          "name_ru": "Чёрный, серо-белый пейсли",
-          "name_en": "Black, grey-white paisley",
-          "images": [
-            "images/pashmina-qora-kulrang-b.jpg",
-            "images/pashmina-qora-kulrang-b-flat.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "stock": 10
-        },
-        {
-          "name": "Pushti-lila, mayda bodom naqshli",
-          "name_ru": "Розово-лиловый, мелкий пейсли",
-          "name_en": "Dusty pink-lilac, small paisley",
-          "images": [
-            "images/pashmina-pushti-lila.jpg",
-            "images/pashmina-pushti-lila-flat.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "stock": 10
-        },
-        {
-          "name": "Zaytun-yashil, qizil bodom naqshli",
-          "name_ru": "Оливково-зелёный, красный пейсли",
-          "name_en": "Olive green, red paisley",
-          "images": [
-            "images/pashmina-zaytun-yashil.jpg",
-            "images/pashmina-zaytun-yashil-flat.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "stock": 10
-        },
-        {
-          "name": "Bordo, mayda oltinrang naqshli",
-          "name_ru": "Бордовый, мелкий золотистый узор",
-          "name_en": "Burgundy, small golden pattern",
-          "images": [
-            "images/pashmina-bordo-oltin.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "stock": 11
-        },
-        {
-          "name": "Terrakota, qora bodom naqshli",
-          "name_ru": "Терракотовый, чёрный пейсли",
-          "name_en": "Terracotta, black paisley",
-          "images": [
-            "images/pashmina-terrakota.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "stock": 4
-        },
-        {
-          "name": "Zaytun-jigarrang, mayda oltinrang naqshli",
-          "name_ru": "Оливково-коричневый, мелкий золотистый узор",
-          "name_en": "Olive-brown, small golden pattern",
-          "images": [
-            "images/pashmina-zaytun.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "stock": 2
-        }
-      ]
-    },
-    {
-      "name": "Pashmina angorka",
-      "name_ru": "Пашмина ангорка",
-      "name_en": "Pashmina Angora",
-      "images": [],
-      "cover": "images/pashmina-p1722.jpg",
-      "size": "Uzunligi 180 sm, og‘irligi 320 g",
-      "size_ru": "Длина 180 см, вес 320 г",
-      "size_en": "Length 180 cm, weight 320 g",
-      "material": "Haqiqiy angora (Hindiston, Kashmir)",
-      "material_ru": "Натуральная ангора (Индия, Кашмир)",
-      "material_en": "Genuine angora (Kashmir, India)",
-      "color": "18 xil rang: pushti, jigarrang, kulrang-jigarrang, to‘q bordo, qora, kulrang, och kulrang, xantal, xantal-jigarrang, bej-shaftoli, kumushrang, to‘q yashil, ko‘k, havorang, oq",
-      "color_ru": "18 цветов: розовый, коричневый, серо-коричневый, тёмно-бордовый, чёрный, серый, светло-серый, горчичный, горчично-коричневый, бежево-персиковый, серебристый, тёмно-зелёный, синий, голубой, белый",
-      "color_en": "18 colours: pink, brown, grey-brown, dark burgundy, black, grey, light grey, mustard, mustard-brown, beige-peach, silver, dark green, blue, sky blue, white",
-      "description": "−50% chegirma! Pashmina angorka 300 000 emas, 150 000 so‘m. Haqiqiy angoradan, Hindistonning Kashmir hududida qo‘lda to‘qilgan qalin kolleksiya. 180 sm, 320 g.",
-      "description_ru": "Скидка −50%! Пашмина ангорка за 150 000 вместо 300 000 сум. Плотная коллекция из натуральной ангоры, сотканная вручную в Кашмире (Индия). 180 см, 320 г.",
-      "description_en": "50% off! Pashmina Angora for 150,000 instead of 300,000 UZS. A thick collection of genuine angora, hand-woven in Kashmir, India. 180 cm, 320 g.",
-      "details": "❄️ Qishki maxsus taklif: pashminaga −50% chegirma!\n\nPashmina — qalin kolleksiya. Haqiqiy angoradan ishlangan, Hindistonning Kashmir hududida qo‘lda yig‘ib to‘qilgan.\n\nUzunligi 180 sm, og‘irligi 320 g. Qishki maxsus taklifda narxi 300 000 emas, 150 000 so‘m.\n\n18 xil rang va naqsh. Har birini tanlab, rasmini ko‘ring. Barcha ranglar, qizili ham, bir xil narxda — 150 000 so‘m.",
-      "details_ru": "❄️ Специальное зимнее предложение: скидка 50% на пашмину!\n\nПашмина — плотная коллекция. Из натуральной ангоры, собрана и соткана вручную в регионе Кашмир (Индия).\n\nДлина 180 см, вес 320 г. По специальному зимнему предложению — 150 000 вместо 300 000 сум.\n\n18 расцветок и узоров. Выберите цвет, чтобы посмотреть фото. Все цвета, включая красный, по одной цене — 150 000 сум.",
-      "details_en": "❄️ Special winter offer: 50% off pashmina!\n\nPashmina — a thick collection. Made of genuine angora, hand-gathered and hand-woven in the Kashmir region of India.\n\nLength 180 cm, weight 320 g. Special winter offer price: 150,000 instead of 300,000 UZS.\n\n18 colours and patterns. Pick one to see its photo. All colours, red included, are the same price — 150,000 UZS.",
+      "size": "Uzunligi 180 sm; angora — 320 g, kashemir — 300 g",
+      "size_ru": "Длина 180 см; ангора — 320 г, кашемир — 300 г",
+      "size_en": "Length 180 cm; angora — 320 g, cashmere — 300 g",
+      "material": "Angora va kashemir (Hindiston, Kashmir)",
+      "material_ru": "Ангора и кашемир (Индия, Кашмир)",
+      "material_en": "Angora and cashmere (Kashmir, India)",
+      "color": "28 xil rang (10 tasi kashemir): qizil, bordo, pushti, pushti-lila, jigarrang, kulrang-jigarrang, to‘q bordo, qora, qora-jigarrang, qora-kulrang, kulrang, och kulrang, xantal, xantal-jigarrang, bej-shaftoli, kumushrang, to‘q yashil, zaytun-yashil, zaytun-jigarrang, terrakota, firuza, ko‘k, havorang, oq",
+      "color_ru": "28 цветов (10 — кашемир): красный, бордовый, розовый, розово-лиловый, коричневый, серо-коричневый, тёмно-бордовый, чёрный, чёрно-коричневый, чёрно-серый, серый, светло-серый, горчичный, горчично-коричневый, бежево-персиковый, серебристый, тёмно-зелёный, оливково-зелёный, оливково-коричневый, терракотовый, бирюзовый, синий, голубой, белый",
+      "color_en": "28 colours (10 cashmere): red, burgundy, pink, pink-lilac, brown, grey-brown, dark burgundy, black, black-brown, black-grey, grey, light grey, mustard, mustard-brown, beige-peach, silver, dark green, olive green, olive-brown, terracotta, teal, blue, sky blue, white",
+      "description": "−50% chegirma! Pashmina 300 000 emas, 150 000 so‘m. Ikki xil: haqiqiy angora — qalin, 320 g; kashemir — yengilroq, 300 g. Ikkalasi ham 180 sm.",
+      "description_ru": "Скидка −50%! Пашмина за 150 000 вместо 300 000 сум. Два вида: натуральная ангора — плотная, 320 г; кашемир — легче, 300 г. Обе 180 см.",
+      "description_en": "50% off! Pashmina for 150,000 instead of 300,000 UZS. Two kinds: genuine angora — thick, 320 g; cashmere — lighter, 300 g. Both 180 cm.",
+      "details": "❄️ Qishki maxsus taklif: pashminaga −50% chegirma!\n\nPashmina — Hindistonning Kashmir hududida to‘qilgan. Ikki xil bor:\n• Angora — qalinroq, 320 g.\n• Kashemir — yengilroq, 300 g (rang nomida «kashemir» deb belgilangan).\nIkkalasining ham uzunligi 180 sm. Yumshoq, issiq va mayin: katushkalanmaydi, elektrlanmaydi, ranglari yuvilib ketmaydi — yillar davomida o‘z holatini o‘zgartirmaydi.\n\nNarxi 300 000 emas, 150 000 so‘m.\n\n28 xil rang va naqsh. Har birini tanlab, rasmini ko‘ring. Barcha ranglar, qizili ham, bir xil narxda — 150 000 so‘m.",
+      "details_ru": "❄️ Специальное зимнее предложение: скидка 50% на пашмину!\n\nПашмина соткана в Кашмире (Индия). Два вида:\n• Ангора — плотнее, 320 г.\n• Кашемир — легче, 300 г (в названии цвета отмечено «кашемир»).\nДлина обоих — 180 см. Мягкая, тёплая и нежная: не скатывается, не электризуется, цвета не линяют — годами сохраняет вид.\n\nЦена 150 000 вместо 300 000 сум.\n\n28 расцветок и узоров. Выберите цвет, чтобы посмотреть фото. Все цвета, включая красный, по одной цене — 150 000 сум.",
+      "details_en": "❄️ Special winter offer: 50% off pashmina!\n\nPashmina woven in Kashmir, India. Two kinds:\n• Angora — thicker, 320 g.\n• Cashmere — lighter, 300 g (marked “cashmere” in the colour name).\nBoth are 180 cm long. Soft, warm and gentle: no pilling, no static, colours don’t fade — keeps its look for years.\n\nPrice 150,000 instead of 300,000 UZS.\n\n28 colours and patterns. Pick one to see its photo. All colours, red included, are the same price — 150,000 UZS.",
       "care": "",
       "care_ru": "",
       "care_en": "",
@@ -229,6 +62,121 @@
       "ig_video": "https://www.instagram.com/reel/Dgj7TIaxtZ8/",
       "sold_week": 50,
       "variants": [
+        {
+          "name": "Qizil, oltinrang katta bodom naqshli — kashemir",
+          "name_ru": "Красный, крупный золотистый пейсли — кашемир",
+          "name_en": "Red, large golden paisley — cashmere",
+          "images": [
+            "images/pashmina-qizil-katta.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "stock": 1
+        },
+        {
+          "name": "Qizil, mayda naqshli — kashemir",
+          "name_ru": "Красный, мелкий узор — кашемир",
+          "name_en": "Red, small pattern — cashmere",
+          "images": [
+            "images/pashmina-qizil-mayda.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "stock": 8
+        },
+        {
+          "name": "Firuza-ko‘k, oltinrang bodom naqshli — kashemir",
+          "name_ru": "Бирюзово-синий, золотистый пейсли — кашемир",
+          "name_en": "Teal, golden paisley — cashmere",
+          "images": [
+            "images/pashmina-firuza.jpg",
+            "images/pashmina-firuza-flat.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "stock": 10
+        },
+        {
+          "name": "Qora-jigarrang, zang rang bodom hoshiyali — kashemir",
+          "name_ru": "Чёрно-коричневый, ржавая кайма пейсли — кашемир",
+          "name_en": "Black-brown, rust paisley border — cashmere",
+          "images": [
+            "images/pashmina-qora-zang-b.jpg",
+            "images/pashmina-qora-zang-b-flat.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "stock": 10
+        },
+        {
+          "name": "Qora, kulrang-oq bodom naqshli — kashemir",
+          "name_ru": "Чёрный, серо-белый пейсли — кашемир",
+          "name_en": "Black, grey-white paisley — cashmere",
+          "images": [
+            "images/pashmina-qora-kulrang-b.jpg",
+            "images/pashmina-qora-kulrang-b-flat.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "stock": 10
+        },
+        {
+          "name": "Pushti-lila, mayda bodom naqshli — kashemir",
+          "name_ru": "Розово-лиловый, мелкий пейсли — кашемир",
+          "name_en": "Dusty pink-lilac, small paisley — cashmere",
+          "images": [
+            "images/pashmina-pushti-lila.jpg",
+            "images/pashmina-pushti-lila-flat.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "stock": 10
+        },
+        {
+          "name": "Zaytun-yashil, qizil bodom naqshli — kashemir",
+          "name_ru": "Оливково-зелёный, красный пейсли — кашемир",
+          "name_en": "Olive green, red paisley — cashmere",
+          "images": [
+            "images/pashmina-zaytun-yashil.jpg",
+            "images/pashmina-zaytun-yashil-flat.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "stock": 10
+        },
+        {
+          "name": "Bordo, mayda oltinrang naqshli — kashemir",
+          "name_ru": "Бордовый, мелкий золотистый узор — кашемир",
+          "name_en": "Burgundy, small golden pattern — cashmere",
+          "images": [
+            "images/pashmina-bordo-oltin.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "stock": 11
+        },
+        {
+          "name": "Terrakota, qora bodom naqshli — kashemir",
+          "name_ru": "Терракотовый, чёрный пейсли — кашемир",
+          "name_en": "Terracotta, black paisley — cashmere",
+          "images": [
+            "images/pashmina-terrakota.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "stock": 4
+        },
+        {
+          "name": "Zaytun-jigarrang, mayda oltinrang naqshli — kashemir",
+          "name_ru": "Оливково-коричневый, мелкий золотистый узор — кашемир",
+          "name_en": "Olive-brown, small golden pattern — cashmere",
+          "images": [
+            "images/pashmina-zaytun.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "stock": 2
+        },
         {
           "name": "Jigarrang, mayda bodom naqshli",
           "name_ru": "Коричневый, мелкий пейсли",
