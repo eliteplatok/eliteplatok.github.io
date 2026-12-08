@@ -24,9 +24,9 @@
       "material": "Angora va kashemir (Hindiston, Kashmir)",
       "material_ru": "Ангора и кашемир (Индия, Кашмир)",
       "material_en": "Angora and cashmere (Kashmir, India)",
-      "color": "28 xil rang (10 tasi kashemir): qizil, bordo, pushti, pushti-lila, jigarrang, kulrang-jigarrang, to‘q bordo, qora, qora-jigarrang, qora-kulrang, kulrang, och kulrang, xantal, xantal-jigarrang, bej-shaftoli, kumushrang, to‘q yashil, zaytun-yashil, zaytun-jigarrang, terrakota, firuza, ko‘k, havorang, oq",
-      "color_ru": "28 цветов (10 — кашемир): красный, бордовый, розовый, розово-лиловый, коричневый, серо-коричневый, тёмно-бордовый, чёрный, чёрно-коричневый, чёрно-серый, серый, светло-серый, горчичный, горчично-коричневый, бежево-персиковый, серебристый, тёмно-зелёный, оливково-зелёный, оливково-коричневый, терракотовый, бирюзовый, синий, голубой, белый",
-      "color_en": "28 colours (10 cashmere): red, burgundy, pink, pink-lilac, brown, grey-brown, dark burgundy, black, black-brown, black-grey, grey, light grey, mustard, mustard-brown, beige-peach, silver, dark green, olive green, olive-brown, terracotta, teal, blue, sky blue, white",
+      "color": "30 xil rang (12 tasi kashemir): qizil, bordo, pushti, pushti-lila, jigarrang, kulrang-jigarrang, to‘q bordo, qora, qora-jigarrang, qora-kulrang, kulrang, och kulrang, xantal, xantal-jigarrang, bej-shaftoli, kumushrang, to‘q yashil, zaytun-yashil, zaytun-jigarrang, terrakota, firuza, ko‘k, havorang, oq",
+      "color_ru": "30 цветов (12 — кашемир): красный, бордовый, розовый, розово-лиловый, коричневый, серо-коричневый, тёмно-бордовый, чёрный, чёрно-коричневый, чёрно-серый, серый, светло-серый, горчичный, горчично-коричневый, бежево-персиковый, серебристый, тёмно-зелёный, оливково-зелёный, оливково-коричневый, терракотовый, бирюзовый, синий, голубой, белый",
+      "color_en": "30 colours (12 cashmere): red, burgundy, pink, pink-lilac, brown, grey-brown, dark burgundy, black, black-brown, black-grey, grey, light grey, mustard, mustard-brown, beige-peach, silver, dark green, olive green, olive-brown, terracotta, teal, blue, sky blue, white",
       "description": "−50% chegirma! Pashmina 300 000 emas, 150 000 so‘m. Ikki xil: haqiqiy angora — qalin, 320 g; kashemir — yengilroq, 300 g. Ikkalasi ham 180 sm.",
       "description_ru": "Скидка −50%! Пашмина за 150 000 вместо 300 000 сум. Два вида: натуральная ангора — плотная, 320 г; кашемир — легче, 300 г. Обе 180 см.",
       "description_en": "50% off! Pashmina for 150,000 instead of 300,000 UZS. Two kinds: genuine angora — thick, 320 g; cashmere — lighter, 300 g. Both 180 cm.",
@@ -78,7 +78,8 @@
           "name_ru": "Красный, мелкий узор — кашемир",
           "name_en": "Red, small pattern — cashmere",
           "images": [
-            "images/pashmina-qizil-mayda.jpg"
+            "images/pashmina-qizil-mayda.jpg",
+            "images/pashmina-qizil-mayda-s.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -90,6 +91,7 @@
           "name_en": "Teal, golden paisley — cashmere",
           "images": [
             "images/pashmina-firuza.jpg",
+            "images/pashmina-firuza-s.jpg",
             "images/pashmina-firuza-flat.jpg"
           ],
           "sold_out": false,
@@ -102,6 +104,7 @@
           "name_en": "Black-brown, rust paisley border — cashmere",
           "images": [
             "images/pashmina-qora-zang-b.jpg",
+            "images/pashmina-qora-zang-b-s.jpg",
             "images/pashmina-qora-zang-b-flat.jpg"
           ],
           "sold_out": false,
@@ -126,6 +129,7 @@
           "name_en": "Dusty pink-lilac, small paisley — cashmere",
           "images": [
             "images/pashmina-pushti-lila.jpg",
+            "images/pashmina-pushti-lila-s.jpg",
             "images/pashmina-pushti-lila-flat.jpg"
           ],
           "sold_out": false,
@@ -138,6 +142,7 @@
           "name_en": "Olive green, red paisley — cashmere",
           "images": [
             "images/pashmina-zaytun-yashil.jpg",
+            "images/pashmina-zaytun-yashil-s.jpg",
             "images/pashmina-zaytun-yashil-flat.jpg"
           ],
           "sold_out": false,
@@ -149,7 +154,8 @@
           "name_ru": "Бордовый, мелкий золотистый узор — кашемир",
           "name_en": "Burgundy, small golden pattern — cashmere",
           "images": [
-            "images/pashmina-bordo-oltin.jpg"
+            "images/pashmina-bordo-oltin.jpg",
+            "images/pashmina-bordo-oltin-s.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -171,11 +177,32 @@
           "name_ru": "Оливково-коричневый, мелкий золотистый узор — кашемир",
           "name_en": "Olive-brown, small golden pattern — cashmere",
           "images": [
-            "images/pashmina-zaytun.jpg"
+            "images/pashmina-zaytun.jpg",
+            "images/pashmina-zaytun-s.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
           "stock": 2
+        },
+        {
+          "name": "Xantal-oltinrang, katta bodom naqshli — kashemir",
+          "name_ru": "Горчично-золотистый, крупный пейсли — кашемир",
+          "name_en": "Mustard-gold, large paisley — cashmere",
+          "images": [
+            "images/pashmina-xantal-oltin.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qora-kulrang, oq bodom naqshli, oq hoshiyali — kashemir",
+          "name_ru": "Чёрно-серый, белый пейсли, белая кайма — кашемир",
+          "name_en": "Black-grey, white paisley, white border — cashmere",
+          "images": [
+            "images/pashmina-qora-oq-hoshiya.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
         },
         {
           "name": "Jigarrang, mayda bodom naqshli",
@@ -625,9 +652,9 @@
       "description": "Buket Pashmina — 11 ta yuqori sifatli Gollandiya atirgulidan buket, pashmina ro‘molga o‘ralgan. Narxiga pashmina ham kiradi: 500 000 so‘m.",
       "description_ru": "Букет с пашминой — 11 голландских роз премиум-качества, обёрнутых палантином пашмина. Пашмина входит в цену: 500 000 сум.",
       "description_en": "Pashmina Bouquet — 11 premium Dutch roses wrapped in a pashmina shawl. The pashmina is included: 500,000 UZS.",
-      "details": "Buket Pashmina — sovg‘a uchun tayyor to‘plam.\n\n11 dona yuqori sifatli Gollandiya atirgulidan to‘liq buket yasaladi, qog‘ozga o‘raladi va ustidan pashmina ro‘mol bilan o‘rab beriladi. Pashmina narxga kiradi.\n\nBuket 60 sm li katta qutiga va brendlangan karton paketga solinadi, 2 ta to‘nog‘ich klips va lenta bilan qadoqlanadi.\n\nAtirgul rangini, qog‘oz rangini va pashminani o‘zingiz tanlaysiz — 3 xil variant rasmlarini ko‘ring.\n\nNarxi 500 000 so‘m.\n\nBuyurtma uchun Telegram’da Shahnozaga yozing: https://t.me/shahnoza_nodirovna — pashminani birga tanlab beramiz.\n\n2 ta buket olsangiz — donasi 400 000 so‘m, jami 800 000 so‘m.",
-      "details_ru": "Букет с пашминой — готовый подарочный набор.\n\nПолноценный букет из 11 голландских роз премиум-качества в бумажной упаковке, сверху обёрнут палантином пашмина. Пашмина входит в цену.\n\nБукет кладётся в большую коробку 60 см и фирменный картонный пакет, упаковывается с 2 клипсами-заколками и лентой.\n\nЦвет роз, бумаги и пашмину выбираете сами — посмотрите фото 3 вариантов.\n\nЦена 500 000 сум.\n\nДля заказа напишите Шахнозе в Telegram: https://t.me/shahnoza_nodirovna — поможем выбрать пашмину.\n\nПри покупке 2 букетов — по 400 000 сум, всего 800 000 сум.",
-      "details_en": "Pashmina Bouquet — a ready-made gift set.\n\nA full bouquet of 11 premium Dutch roses in paper wrapping, wrapped on top with a pashmina shawl. The pashmina is included in the price.\n\nThe bouquet comes in a large 60 cm box and a branded paper bag, packed with 2 clip pins and a ribbon.\n\nYou choose the rose colour, the paper colour and the pashmina — see the photos of 3 options.\n\nPrice 500,000 UZS.\n\nTo order, message Shahnoza on Telegram: https://t.me/shahnoza_nodirovna — we will help you choose the pashmina.\n\nBuy 2 bouquets — 400,000 UZS each, 800,000 UZS in total.",
+      "details": "Buket Pashmina — sovg‘a uchun tayyor to‘plam.\n\n11 dona yuqori sifatli Gollandiya atirgulidan to‘liq buket yasaladi, qog‘ozga o‘raladi va ustidan pashmina ro‘mol bilan o‘rab beriladi. Pashmina narxga kiradi.\n\nBuket 60 sm li katta qutiga va brendlangan karton paketga solinadi, 2 ta to‘nog‘ich klips va lenta bilan qadoqlanadi.\n\nAtirgul rangini, qog‘oz rangini va pashminani o‘zingiz tanlaysiz — 4 xil variant rasmlarini ko‘ring.\n\nNarxi 500 000 so‘m.\n\nBuyurtma uchun Telegram’da Shahnozaga yozing: https://t.me/shahnoza_nodirovna — pashminani birga tanlab beramiz.\n\n2 ta buket olsangiz — donasi 400 000 so‘m, jami 800 000 so‘m.",
+      "details_ru": "Букет с пашминой — готовый подарочный набор.\n\nПолноценный букет из 11 голландских роз премиум-качества в бумажной упаковке, сверху обёрнут палантином пашмина. Пашмина входит в цену.\n\nБукет кладётся в большую коробку 60 см и фирменный картонный пакет, упаковывается с 2 клипсами-заколками и лентой.\n\nЦвет роз, бумаги и пашмину выбираете сами — посмотрите фото 4 вариантов.\n\nЦена 500 000 сум.\n\nДля заказа напишите Шахнозе в Telegram: https://t.me/shahnoza_nodirovna — поможем выбрать пашмину.\n\nПри покупке 2 букетов — по 400 000 сум, всего 800 000 сум.",
+      "details_en": "Pashmina Bouquet — a ready-made gift set.\n\nA full bouquet of 11 premium Dutch roses in paper wrapping, wrapped on top with a pashmina shawl. The pashmina is included in the price.\n\nThe bouquet comes in a large 60 cm box and a branded paper bag, packed with 2 clip pins and a ribbon.\n\nYou choose the rose colour, the paper colour and the pashmina — see the photos of 4 options.\n\nPrice 500,000 UZS.\n\nTo order, message Shahnoza on Telegram: https://t.me/shahnoza_nodirovna — we will help you choose the pashmina.\n\nBuy 2 bouquets — 400,000 UZS each, 800,000 UZS in total.",
       "care": "",
       "care_ru": "",
       "care_en": "",
@@ -692,6 +719,18 @@
             "images/buket-pashmina-c1.jpg",
             "images/buket-pashmina-c2.jpg",
             "images/buket-pashmina-c3.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "4-variant: oq-pushti atirgullar, pushti-rangli bodom naqshli pashmina",
+          "name_ru": "Вариант 4: бело-розовые розы, розовая пашмина с цветным пейсли",
+          "name_en": "Option 4: white-pink roses, pink multicolour paisley pashmina",
+          "images": [
+            "images/buket-pashmina-d1.jpg",
+            "images/buket-pashmina-d2.jpg",
+            "images/buket-pashmina-d3.jpg"
           ],
           "sold_out": false,
           "card_hide": false
