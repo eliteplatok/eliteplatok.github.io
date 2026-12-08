@@ -948,15 +948,15 @@
       "material": "Kashemir-angora, sifatli to‘qima",
       "material_ru": "Кашемир-ангора, качественное плетение",
       "material_en": "Cashmere-angora, quality weave",
-      "color": "Havorang, pushti, oq, qora, bej — katakli",
-      "color_ru": "Голубой, розовый, белый, чёрный, бежевый — в клетку",
-      "color_en": "Sky blue, pink, white, black, beige — check",
+      "color": "Havorang, pushti, oq, qora, bej, qizil, kulrang-oq — katakli (8 xil)",
+      "color_ru": "Голубой, розовый, белый, чёрный, бежевый, красный, серо-белый — в клетку (8 видов)",
+      "color_en": "Sky blue, pink, white, black, beige, red, grey-white — check (8 kinds)",
       "description": "Angora sharf — kashemir-angora, sifatli to‘qima. Qalin matoli, yumshoq va issiq sharf — erkaklar uchun ham, ayollar uchun ham. Qishki maxsus taklif: 300 000 emas, 150 000 so‘m.",
       "description_ru": "Шарф из ангоры — кашемир-ангора, качественное плетение. Плотный, мягкий и тёплый — для мужчин и женщин. Зимнее предложение: 150 000 вместо 300 000 сум.",
       "description_en": "Angora scarf — cashmere-angora, quality weave. Thick, soft and warm — for men and women. Winter offer: 150,000 instead of 300,000 UZS.",
-      "details": "❄️ Qishki maxsus taklif: −50%!\n\nAngora sharf — kashemir-angoradan, sifatli to‘qimada. Matosi qalin, juda yumshoq va issiqqina — sovuq kunlar uchun.\n\nErkaklar uchun ham, ayollar uchun ham mo‘ljallangan. Angora kashemir — yumshoq, issiq va mayin: katushkalanmaydi, elektrlanmaydi, ranglari yuvilib ketmaydi, yillar davomida o‘z holatini o‘zgartirmay beminnat xizmat qiladi.\n\nNarxi 300 000 emas, 150 000 so‘m.\n\n5 xil rang: havorang, pushti, oq, qora va bej, hammasi katakli. Rangni tanlab, rasmini ko‘ring.",
-      "details_ru": "❄️ Зимнее спецпредложение: −50%!\n\nШарф из кашемир-ангоры, качественное плетение. Плотный, очень мягкий и тёплый — для холодных дней.\n\nПодходит и мужчинам, и женщинам. Ангора-кашемир — мягкий, тёплый и нежный: не скатывается, не электризуется, цвета не линяют, годами служит, не теряя вида.\n\nЦена 150 000 вместо 300 000 сум.\n\n5 цветов: голубой, розовый, белый, чёрный и бежевый, все в клетку. Выберите цвет, чтобы увидеть фото.",
-      "details_en": "❄️ Special winter offer: −50%!\n\nAngora scarf made of cashmere-angora in a quality weave. Thick, very soft and warm — for cold days.\n\nMade for both men and women. Angora cashmere is soft, warm and gentle: no pilling, no static, colours don’t fade — it keeps its look for years.\n\nPrice 150,000 instead of 300,000 UZS.\n\n5 colours: sky blue, pink, white, black and beige, all in check. Pick a colour to see its photo.",
+      "details": "❄️ Qishki maxsus taklif: −50%!\n\nAngora sharf — kashemir-angoradan, sifatli to‘qimada. Matosi qalin, juda yumshoq va issiqqina — sovuq kunlar uchun.\n\nErkaklar uchun ham, ayollar uchun ham mo‘ljallangan. Angora kashemir — yumshoq, issiq va mayin: katushkalanmaydi, elektrlanmaydi, ranglari yuvilib ketmaydi, yillar davomida o‘z holatini o‘zgartirmay beminnat xizmat qiladi.\n\nNarxi 300 000 emas, 150 000 so‘m.\n\nKatakli angora sharf to‘plami — 8 xil: havorang, pushti, oq, ikki xil qora, bej, qizil va kulrang-oq, hammasi katakli. Rangni tanlab, rasmini ko‘ring.",
+      "details_ru": "❄️ Зимнее спецпредложение: −50%!\n\nШарф из кашемир-ангоры, качественное плетение. Плотный, очень мягкий и тёплый — для холодных дней.\n\nПодходит и мужчинам, и женщинам. Ангора-кашемир — мягкий, тёплый и нежный: не скатывается, не электризуется, цвета не линяют, годами служит, не теряя вида.\n\nЦена 150 000 вместо 300 000 сум.\n\nКоллекция клетчатых шарфов из ангоры — 8 видов: голубой, розовый, белый, два чёрных, бежевый, красный и серо-белый, все в клетку. Выберите цвет, чтобы увидеть фото.",
+      "details_en": "❄️ Special winter offer: −50%!\n\nAngora scarf made of cashmere-angora in a quality weave. Thick, very soft and warm — for cold days.\n\nMade for both men and women. Angora cashmere is soft, warm and gentle: no pilling, no static, colours don’t fade — it keeps its look for years.\n\nPrice 150,000 instead of 300,000 UZS.\n\nChecked angora scarf collection — 8 kinds: sky blue, pink, white, two blacks, beige, red and grey-white, all in check.",
       "care": "",
       "care_ru": "",
       "care_en": "",
@@ -983,7 +983,7 @@
       "sold_out": false,
       "sold_photos": "",
       "tags": "sharf",
-      "ig_video": "https://www.instagram.com/reel/Dgm2kdaxQjs/",
+      "ig_video": "https://www.instagram.com/reel/Dgh7A1zsClq/",
       "sold_week": 0,
       "variants": [
         {
@@ -1012,7 +1012,8 @@
           "name_en": "White, black-red check",
           "images": [
             "images/angora-sharf-3.jpg",
-            "images/angora-sharf-umumiy.jpg"
+            "images/angora-sharf-oq-yaqin.jpg",
+            "images/angora-sharf-katak-1.jpg"
           ],
           "sold_out": false,
           "card_hide": false
@@ -1022,6 +1023,7 @@
           "name_ru": "Чёрный, красно-белая клетка (на общем фото: посередине)",
           "name_en": "Black, red-white check (in the group photo: middle)",
           "images": [
+            "images/angora-sharf-katak-1.jpg",
             "images/angora-sharf-umumiy.jpg"
           ],
           "sold_out": false,
@@ -1032,7 +1034,38 @@
           "name_ru": "Бежевый, чёрно-красная клетка (на общем фото: сверху)",
           "name_en": "Beige, black-red check (in the group photo: top)",
           "images": [
+            "images/angora-sharf-katak-1.jpg",
             "images/angora-sharf-umumiy.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qizil, to‘q ko‘k katakli (umumiy rasmda: yuqorida)",
+          "name_ru": "Красный, в тёмно-синюю клетку (на общем фото: сверху)",
+          "name_en": "Red, navy check (group photo: top)",
+          "images": [
+            "images/angora-sharf-katak-2.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qora, oq mayda katakli (umumiy rasmda: o‘rtada)",
+          "name_ru": "Чёрный, в мелкую белую клетку (на общем фото: посередине)",
+          "name_en": "Black, small white check (group photo: middle)",
+          "images": [
+            "images/angora-sharf-katak-2.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Kulrang-oq, katta katakli (umumiy rasmda: pastda)",
+          "name_ru": "Серо-белый, крупная клетка (на общем фото: снизу)",
+          "name_en": "Grey-white, large check (group photo: bottom)",
+          "images": [
+            "images/angora-sharf-katak-2.jpg"
           ],
           "sold_out": false,
           "card_hide": false
