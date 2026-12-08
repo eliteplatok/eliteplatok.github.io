@@ -59,7 +59,7 @@
       "sold_out": false,
       "sold_photos": "",
       "tags": "printli",
-      "ig_video": "https://www.instagram.com/reel/Dgj7TIaxtZ8/",
+      "ig_video": "https://www.instagram.com/reel/DgsgIK3RO0j/",
       "sold_week": 50,
       "variants": [
         {
@@ -818,7 +818,7 @@
       "sold_out": false,
       "sold_photos": "",
       "tags": "sharf",
-      "ig_video": "",
+      "ig_video": "https://www.instagram.com/reel/DgsDH2rxP4D/",
       "sold_week": 0,
       "variants": [
         {
@@ -882,6 +882,59 @@
           "card_hide": false
         }
       ]
+    },
+    {
+      "name": "Yurak set",
+      "name_ru": "Набор «Сердце»",
+      "name_en": "Heart Set",
+      "images": [
+        "images/yurak-set.jpg"
+      ],
+      "cover": "",
+      "size": "",
+      "size_ru": "",
+      "size_en": "",
+      "material": "",
+      "material_ru": "",
+      "material_en": "",
+      "color": "",
+      "color_ru": "",
+      "color_en": "",
+      "description": "Yurak set — sevgan insoningizni xursand qilish uchun 6 ta premium ro‘moldan jamlangan to‘plam. Narxi 230 000 so‘m.",
+      "description_ru": "Набор «Сердце» — 6 платков премиум-класса, чтобы порадовать любимого человека. Цена 230 000 сум.",
+      "description_en": "Heart Set — 6 premium headscarves to delight someone you love. Price 230,000 UZS.",
+      "details": "Sevgan insoningizni xursand qilmoqchimisiz? Yurak set — 6 ta premium ro‘moldan jamlangan tayyor sovg‘a to‘plami.\n\nTo‘plam ko‘rinishini Instagramdagi videoda ko‘ring — «Videoni ko‘rish» tugmasini bosing.\n\nNarxi 230 000 so‘m.\n\nRo‘mollarni alohida tanlab olmoqchi bo‘lsangiz, Telegram’da menejerimizga yozing: https://t.me/shahnoza_nodirovna",
+      "details_ru": "Хотите порадовать любимого человека? Набор «Сердце» — готовый подарочный набор из 6 платков премиум-класса.\n\nКак выглядит набор — смотрите в видео в Instagram: нажмите «Смотреть видео».\n\nЦена 230 000 сум.\n\nЕсли хотите выбрать платки по отдельности, напишите нашему менеджеру в Telegram: https://t.me/shahnoza_nodirovna",
+      "details_en": "Want to make someone you love happy? The Heart Set is a ready gift set of 6 premium headscarves.\n\nSee the set in our Instagram video — tap “Watch video”.\n\nPrice 230,000 UZS.\n\nTo pick the scarves individually, message our manager on Telegram: https://t.me/shahnoza_nodirovna",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "230 000 so‘m",
+      "price_ru": "230 000 сум",
+      "price_en": "230,000 UZS",
+      "price_note": "Sovg‘a to‘plami",
+      "price_note_ru": "Подарочный набор",
+      "price_note_en": "Gift set",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 230000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "Sovg‘a uchun",
+      "badge_ru": "В подарок",
+      "badge_en": "Gift idea",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "",
+      "ig_video": "https://www.instagram.com/reel/DgsOluWswcA/",
+      "sold_week": 0,
+      "variants": []
     },
     {
       "name": "Angora sharf",
