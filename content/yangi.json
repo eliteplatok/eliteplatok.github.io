@@ -738,6 +738,118 @@
       ]
     },
     {
+      "name": "Secret Santa angora sharf",
+      "name_ru": "Шарф из ангоры Secret Santa",
+      "name_en": "Secret Santa Angora Scarf",
+      "images": [],
+      "cover": "images/secret-santa-1.jpg",
+      "size": "",
+      "size_ru": "",
+      "size_en": "",
+      "material": "Angora, qalin to‘qima",
+      "material_ru": "Ангора, плотное плетение",
+      "material_en": "Angora, thick weave",
+      "color": "6 xil rang, yo‘l-yo‘l — qishki tuya, bug‘u va qor parchasi naqshli, pomponli",
+      "color_ru": "6 цветов, в полоску — зимний узор с верблюдами, оленями и снежинками, с помпонами",
+      "color_en": "6 colours, striped — winter pattern with camels, reindeer and snowflakes, with pompoms",
+      "description": "Secret Santa angora sharf — qish uchun yangi tovar. Qalin angora: yumshoq, issiq va mayin. Yo‘l-yo‘l qishki naqsh, pomponli. −50%: 300 000 emas, 150 000 so‘m.",
+      "description_ru": "Шарф из ангоры Secret Santa — новинка на зиму. Плотная ангора: мягкая, тёплая и нежная. Зимний узор в полоску, с помпонами. −50%: 150 000 вместо 300 000 сум.",
+      "description_en": "Secret Santa angora scarf — new for winter. Thick angora: soft, warm and gentle. Striped winter pattern with pompoms. −50%: 150,000 instead of 300,000 UZS.",
+      "details": "❄️ Qish uchun yangi tovar — −50% chegirma!\n\nSecret Santa angora sharf — qalin angoradan to‘qilgan: yumshoq, issiq va mayin. Sovuq kunlarda sizni isitadi.\n\nYo‘l-yo‘l qishki naqsh — tuya, bug‘u va qor parchalari, burchaklarida yumshoq pomponlar.\n\nNarxi 300 000 emas, 150 000 so‘m.\n\n6 xil rang bor. Rangni tanlab, rasmini ko‘ring.",
+      "details_ru": "❄️ Новинка на зиму — скидка 50%!\n\nШарф Secret Santa соткан из плотной ангоры: мягкий, тёплый и нежный. Согреет в холодные дни.\n\nЗимний узор в полоску — верблюды, олени и снежинки, по углам мягкие помпоны.\n\nЦена 150 000 вместо 300 000 сум.\n\n6 цветов. Выберите цвет, чтобы увидеть фото.",
+      "details_en": "❄️ New for winter — 50% off!\n\nThe Secret Santa scarf is woven from thick angora: soft, warm and gentle. Keeps you warm on cold days.\n\nStriped winter pattern — camels, reindeer and snowflakes, with soft pompoms at the corners.\n\nPrice 150,000 instead of 300,000 UZS.\n\n6 colours. Pick a colour to see its photo.",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "150 000 so‘m",
+      "price_ru": "150 000 сум",
+      "price_en": "150,000 UZS",
+      "price_note": "Qish uchun yangi",
+      "price_note_ru": "Новинка на зиму",
+      "price_note_en": "New for winter",
+      "old_price": "300 000 so‘m",
+      "old_price_ru": "300 000 сум",
+      "old_price_en": "300,000 UZS",
+      "price_number": 150000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "−50%",
+      "badge_ru": "−50%",
+      "badge_en": "−50%",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sharf",
+      "ig_video": "",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Terrakota-kulrang, tuya va qor naqshli",
+          "name_ru": "Терракотово-серый, верблюды и снежинки",
+          "name_en": "Terracotta-grey, camels and snowflakes",
+          "images": [
+            "images/secret-santa-1.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Ko‘k-xantal-jigarrang, tuya va qor naqshli",
+          "name_ru": "Сине-горчично-коричневый, верблюды и снежинки",
+          "name_en": "Blue-mustard-brown, camels and snowflakes",
+          "images": [
+            "images/secret-santa-2.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Kulrang-sariq-qora, tuya va qor naqshli",
+          "name_ru": "Серо-жёлто-чёрный, верблюды и снежинки",
+          "name_en": "Grey-yellow-black, camels and snowflakes",
+          "images": [
+            "images/secret-santa-3.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Pushti-yashil-kulrang, tuya va qor naqshli",
+          "name_ru": "Розово-зелёно-серый, верблюды и снежинки",
+          "name_en": "Pink-green-grey, camels and snowflakes",
+          "images": [
+            "images/secret-santa-4.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Havorang-pushti-bej, bug‘u va qor naqshli",
+          "name_ru": "Голубо-розово-бежевый, олени и снежинки",
+          "name_en": "Sky blue-pink-beige, reindeer and snowflakes",
+          "images": [
+            "images/secret-santa-5.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qizil-bej-qora, tuya va qor naqshli",
+          "name_ru": "Красно-бежево-чёрный, верблюды и снежинки",
+          "name_en": "Red-beige-black, camels and snowflakes",
+          "images": [
+            "images/secret-santa-6.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
+    },
+    {
       "name": "Angora sharf",
       "name_ru": "Шарф из ангоры",
       "name_en": "Angora Scarf",
