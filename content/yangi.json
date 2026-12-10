@@ -24,9 +24,9 @@
       "material": "Angora va kashemir (Hindiston, Kashmir)",
       "material_ru": "Ангора и кашемир (Индия, Кашмир)",
       "material_en": "Angora and cashmere (Kashmir, India)",
-      "color": "46 xil rang (17 tasi kashemir): qizil, bordo, pushti, pushti-lila, jigarrang, kulrang-jigarrang, to‘q bordo, qora, qora-jigarrang, qora-kulrang, kulrang, och kulrang, xantal, xantal-jigarrang, bej-shaftoli, kumushrang, to‘q yashil, zaytun-yashil, zaytun-jigarrang, terrakota, firuza, ko‘k, havorang, oq",
-      "color_ru": "46 цветов (17 — кашемир): красный, бордовый, розовый, розово-лиловый, коричневый, серо-коричневый, тёмно-бордовый, чёрный, чёрно-коричневый, чёрно-серый, серый, светло-серый, горчичный, горчично-коричневый, бежево-персиковый, серебристый, тёмно-зелёный, оливково-зелёный, оливково-коричневый, терракотовый, бирюзовый, синий, голубой, белый",
-      "color_en": "46 colours (17 cashmere): red, burgundy, pink, pink-lilac, brown, grey-brown, dark burgundy, black, black-brown, black-grey, grey, light grey, mustard, mustard-brown, beige-peach, silver, dark green, olive green, olive-brown, terracotta, teal, blue, sky blue, white",
+      "color": "49 xil rang (20 tasi kashemir): qizil, bordo, pushti, pushti-lila, jigarrang, kulrang-jigarrang, to‘q bordo, qora, qora-jigarrang, qora-kulrang, kulrang, och kulrang, xantal, xantal-jigarrang, bej-shaftoli, kumushrang, to‘q yashil, zaytun-yashil, zaytun-jigarrang, terrakota, firuza, ko‘k, havorang, oq",
+      "color_ru": "49 цветов (20 — кашемир): красный, бордовый, розовый, розово-лиловый, коричневый, серо-коричневый, тёмно-бордовый, чёрный, чёрно-коричневый, чёрно-серый, серый, светло-серый, горчичный, горчично-коричневый, бежево-персиковый, серебристый, тёмно-зелёный, оливково-зелёный, оливково-коричневый, терракотовый, бирюзовый, синий, голубой, белый",
+      "color_en": "49 colours (20 cashmere): red, burgundy, pink, pink-lilac, brown, grey-brown, dark burgundy, black, black-brown, black-grey, grey, light grey, mustard, mustard-brown, beige-peach, silver, dark green, olive green, olive-brown, terracotta, teal, blue, sky blue, white",
       "description": "−50% chegirma! Pashmina 300 000 emas, 150 000 so‘m. Ikki xil: haqiqiy angora — qalin, 320 g; kashemir — yengilroq, 300 g. Ikkalasi ham 180 sm.",
       "description_ru": "Скидка −50%! Пашмина за 150 000 вместо 300 000 сум. Два вида: натуральная ангора — плотная, 320 г; кашемир — легче, 300 г. Обе 180 см.",
       "description_en": "50% off! Pashmina for 150,000 instead of 300,000 UZS. Two kinds: genuine angora — thick, 320 g; cashmere — lighter, 300 g. Both 180 cm.",
@@ -67,7 +67,8 @@
           "name_ru": "Красный, крупный золотистый пейсли — кашемир",
           "name_en": "Red, large golden paisley — cashmere",
           "images": [
-            "images/pashmina-qizil-katta.jpg"
+            "images/pashmina-qizil-katta.jpg",
+            "images/pashmina-f8492.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -92,7 +93,8 @@
           "images": [
             "images/pashmina-firuza.jpg",
             "images/pashmina-firuza-s.jpg",
-            "images/pashmina-firuza-flat.jpg"
+            "images/pashmina-firuza-flat.jpg",
+            "images/pashmina-f8493.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -189,7 +191,8 @@
           "name_ru": "Горчично-золотистый, крупный пейсли — кашемир",
           "name_en": "Mustard-gold, large paisley — cashmere",
           "images": [
-            "images/pashmina-xantal-oltin.jpg"
+            "images/pashmina-xantal-oltin.jpg",
+            "images/pashmina-f8489.jpg"
           ],
           "sold_out": false,
           "card_hide": false
@@ -250,6 +253,36 @@
           "name_en": "Navy, paisley with cream border — cashmere",
           "images": [
             "images/pashmina-f8477.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Kulrang, jigarrang-oltinrang bodom naqshli — kashemir",
+          "name_ru": "Серый, коричнево-золотой пейсли — кашемир",
+          "name_en": "Grey, brown-gold paisley — cashmere",
+          "images": [
+            "images/pashmina-f8490.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Jigarrang, oq-kulrang bodom naqshli — kashemir",
+          "name_ru": "Коричневый, бело-серый пейсли — кашемир",
+          "name_en": "Brown, white-grey paisley — cashmere",
+          "images": [
+            "images/pashmina-f8491.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "To‘q ko‘k, oltinrang bodom naqshli — kashemir",
+          "name_ru": "Тёмно-синий, золотистый пейсли — кашемир",
+          "name_en": "Navy, golden paisley — cashmere",
+          "images": [
+            "images/pashmina-f8494.jpg"
           ],
           "sold_out": false,
           "card_hide": false
