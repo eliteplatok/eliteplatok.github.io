@@ -1123,7 +1123,7 @@
       "sold_week": 0,
       "variants": [
         {
-          "name": "Karamel",
+          "name": "Karamel — bir tonli sharf",
           "name_ru": "Карамель",
           "name_en": "Caramel",
           "hex": "#b07a52",
@@ -1134,7 +1134,7 @@
           "card_hide": false
         },
         {
-          "name": "To‘q kulrang",
+          "name": "To‘q kulrang — bir tonli sharf",
           "name_ru": "Тёмно-серый",
           "name_en": "Charcoal grey",
           "hex": "#55565a",
@@ -1145,7 +1145,7 @@
           "card_hide": false
         },
         {
-          "name": "Qora",
+          "name": "Qora — bir tonli sharf",
           "name_ru": "Чёрный",
           "name_en": "Black",
           "hex": "#16181d",
@@ -1156,7 +1156,7 @@
           "card_hide": false
         },
         {
-          "name": "Kulrang-jigarrang (mokko)",
+          "name": "Kulrang-jigarrang (mokko) — bir tonli sharf",
           "name_ru": "Серо-коричневый (мокко)",
           "name_en": "Taupe (mocha)",
           "hex": "#8a7b70",
@@ -1167,7 +1167,7 @@
           "card_hide": false
         },
         {
-          "name": "Olxo‘ri rang",
+          "name": "Olxo‘ri rang — bir tonli sharf",
           "name_ru": "Сливовый",
           "name_en": "Plum",
           "hex": "#4a1a2e",
@@ -1178,7 +1178,7 @@
           "card_hide": false
         },
         {
-          "name": "Lila",
+          "name": "Lila — bir tonli sharf",
           "name_ru": "Лиловый",
           "name_en": "Lilac",
           "hex": "#a17aa6",
@@ -1189,7 +1189,7 @@
           "card_hide": false
         },
         {
-          "name": "Kulrang-havorang",
+          "name": "Kulrang-havorang — bir tonli sharf",
           "name_ru": "Серо-голубой",
           "name_en": "Grey-blue",
           "hex": "#8c9aa3",
@@ -1200,7 +1200,7 @@
           "card_hide": false
         },
         {
-          "name": "To‘q zaytun",
+          "name": "To‘q zaytun — bir tonli sharf",
           "name_ru": "Тёмная олива",
           "name_en": "Dark olive",
           "hex": "#3b3a2c",
