@@ -24,9 +24,9 @@
       "material": "Angora va kashemir (Hindiston, Kashmir)",
       "material_ru": "Ангора и кашемир (Индия, Кашмир)",
       "material_en": "Angora and cashmere (Kashmir, India)",
-      "color": "33 xil rang (12 tasi kashemir): qizil, bordo, pushti, pushti-lila, jigarrang, kulrang-jigarrang, to‘q bordo, qora, qora-jigarrang, qora-kulrang, kulrang, och kulrang, xantal, xantal-jigarrang, bej-shaftoli, kumushrang, to‘q yashil, zaytun-yashil, zaytun-jigarrang, terrakota, firuza, ko‘k, havorang, oq",
-      "color_ru": "33 цвета (12 — кашемир): красный, бордовый, розовый, розово-лиловый, коричневый, серо-коричневый, тёмно-бордовый, чёрный, чёрно-коричневый, чёрно-серый, серый, светло-серый, горчичный, горчично-коричневый, бежево-персиковый, серебристый, тёмно-зелёный, оливково-зелёный, оливково-коричневый, терракотовый, бирюзовый, синий, голубой, белый",
-      "color_en": "33 colours (12 cashmere): red, burgundy, pink, pink-lilac, brown, grey-brown, dark burgundy, black, black-brown, black-grey, grey, light grey, mustard, mustard-brown, beige-peach, silver, dark green, olive green, olive-brown, terracotta, teal, blue, sky blue, white",
+      "color": "46 xil rang (17 tasi kashemir): qizil, bordo, pushti, pushti-lila, jigarrang, kulrang-jigarrang, to‘q bordo, qora, qora-jigarrang, qora-kulrang, kulrang, och kulrang, xantal, xantal-jigarrang, bej-shaftoli, kumushrang, to‘q yashil, zaytun-yashil, zaytun-jigarrang, terrakota, firuza, ko‘k, havorang, oq",
+      "color_ru": "46 цветов (17 — кашемир): красный, бордовый, розовый, розово-лиловый, коричневый, серо-коричневый, тёмно-бордовый, чёрный, чёрно-коричневый, чёрно-серый, серый, светло-серый, горчичный, горчично-коричневый, бежево-персиковый, серебристый, тёмно-зелёный, оливково-зелёный, оливково-коричневый, терракотовый, бирюзовый, синий, голубой, белый",
+      "color_en": "46 colours (17 cashmere): red, burgundy, pink, pink-lilac, brown, grey-brown, dark burgundy, black, black-brown, black-grey, grey, light grey, mustard, mustard-brown, beige-peach, silver, dark green, olive green, olive-brown, terracotta, teal, blue, sky blue, white",
       "description": "−50% chegirma! Pashmina 300 000 emas, 150 000 so‘m. Ikki xil: haqiqiy angora — qalin, 320 g; kashemir — yengilroq, 300 g. Ikkalasi ham 180 sm.",
       "description_ru": "Скидка −50%! Пашмина за 150 000 вместо 300 000 сум. Два вида: натуральная ангора — плотная, 320 г; кашемир — легче, 300 г. Обе 180 см.",
       "description_en": "50% off! Pashmina for 150,000 instead of 300,000 UZS. Two kinds: genuine angora — thick, 320 g; cashmere — lighter, 300 g. Both 180 cm.",
@@ -205,6 +205,56 @@
           "card_hide": false
         },
         {
+          "name": "Jigarrang, krem hoshiyali bodom naqshli — kashemir",
+          "name_ru": "Коричневый, пейсли с кремовой каймой — кашемир",
+          "name_en": "Brown, paisley with cream border — cashmere",
+          "images": [
+            "images/pashmina-f8473.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "To‘q yashil, krem hoshiyali bodom naqshli — kashemir",
+          "name_ru": "Тёмно-зелёный, пейсли с кремовой каймой — кашемир",
+          "name_en": "Dark green, paisley with cream border — cashmere",
+          "images": [
+            "images/pashmina-f8474.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Kulrang, krem hoshiyali bodom naqshli — kashemir",
+          "name_ru": "Серый, пейсли с кремовой каймой — кашемир",
+          "name_en": "Grey, paisley with cream border — cashmere",
+          "images": [
+            "images/pashmina-f8475.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Och havorang-kulrang, krem hoshiyali bodom naqshli — kashemir",
+          "name_ru": "Светлый серо-голубой, пейсли с кремовой каймой — кашемир",
+          "name_en": "Light grey-blue, paisley with cream border — cashmere",
+          "images": [
+            "images/pashmina-f8476.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "To‘q ko‘k, krem hoshiyali bodom naqshli — kashemir",
+          "name_ru": "Тёмно-синий, пейсли с кремовой каймой — кашемир",
+          "name_en": "Navy, paisley with cream border — cashmere",
+          "images": [
+            "images/pashmina-f8477.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
           "name": "Jigarrang, mayda bodom naqshli",
           "name_ru": "Коричневый, мелкий пейсли",
           "name_en": "Brown, small paisley",
@@ -254,7 +304,8 @@
           "name_ru": "Чёрный, бордово-розовый пейсли по краям",
           "name_en": "Black, burgundy-pink paisley border",
           "images": [
-            "images/pashmina-p1739.jpg"
+            "images/pashmina-p1739.jpg",
+            "images/pashmina-f8458.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -276,7 +327,8 @@
           "name_ru": "Горчично-коричневый, крупный пейсли по краям",
           "name_en": "Mustard-brown, large paisley border",
           "images": [
-            "images/pashmina-p1747.jpg"
+            "images/pashmina-p1747.jpg",
+            "images/pashmina-f8439.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -287,7 +339,8 @@
           "name_ru": "Бежево-персиковый, крупный пейсли по краям",
           "name_en": "Beige-peach, large paisley border",
           "images": [
-            "images/pashmina-p1752.jpg"
+            "images/pashmina-p1752.jpg",
+            "images/pashmina-f8456.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -298,7 +351,8 @@
           "name_ru": "Серебристый, крупный пейсли по краям",
           "name_en": "Silver, large paisley border",
           "images": [
-            "images/pashmina-p1760.jpg"
+            "images/pashmina-p1760.jpg",
+            "images/pashmina-f8455.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -309,7 +363,8 @@
           "name_ru": "Тёмно-зелёный, крупный пейсли по краям",
           "name_en": "Dark green, large paisley border",
           "images": [
-            "images/pashmina-p1764.jpg"
+            "images/pashmina-p1764.jpg",
+            "images/pashmina-f8449.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -320,7 +375,8 @@
           "name_ru": "Синий, крупный пейсли по краям",
           "name_en": "Blue, large paisley border",
           "images": [
-            "images/pashmina-p1795.jpg"
+            "images/pashmina-p1795.jpg",
+            "images/pashmina-f8447.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -332,7 +388,8 @@
           "name_en": "Mustard, paisley",
           "images": [
             "images/pashmina-p1772.jpg",
-            "images/pashmina-p1772-b.jpg"
+            "images/pashmina-p1772-b.jpg",
+            "images/pashmina-f8441.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -365,7 +422,8 @@
           "name_ru": "Тёмно-зелёный, пейсли",
           "name_en": "Dark green, paisley",
           "images": [
-            "images/pashmina-p1793.jpg"
+            "images/pashmina-p1793.jpg",
+            "images/pashmina-f8448.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -376,7 +434,8 @@
           "name_ru": "Белый, мелкий оранжево-серый цветочный узор, пейсли по краям",
           "name_en": "White, small orange-grey floral, paisley border",
           "images": [
-            "images/pashmina-oq-gulli.jpg"
+            "images/pashmina-oq-gulli.jpg",
+            "images/pashmina-f8457.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -399,7 +458,8 @@
           "name_en": "Black, grey paisley",
           "images": [
             "images/pashmina-p1777.jpg",
-            "images/pashmina-p1777-b.jpg"
+            "images/pashmina-p1777-b.jpg",
+            "images/pashmina-f8445.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -421,7 +481,8 @@
           "name_ru": "Синий, крупный пейсли и цветы",
           "name_en": "Blue, large paisley and flowers",
           "images": [
-            "images/pashmina-kok-gulli.jpg"
+            "images/pashmina-kok-gulli.jpg",
+            "images/pashmina-f8446.jpg"
           ],
           "sold_out": false,
           "card_hide": false
@@ -431,7 +492,88 @@
           "name_ru": "Тёмно-сине-фиолетовый, мелкий цветной пейсли",
           "name_en": "Dark blue-violet, small multicolour paisley",
           "images": [
-            "images/pashmina-kok-binafsha.jpg"
+            "images/pashmina-kok-binafsha.jpg",
+            "images/pashmina-f8451.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Xantal, to‘q ko‘k medalyon naqshli",
+          "name_ru": "Горчичный, тёмно-синий медальон",
+          "name_en": "Mustard, navy medallion",
+          "images": [
+            "images/pashmina-f8438.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Xantal-kulrang, mayda gulli, yo‘l-yo‘l hoshiyali",
+          "name_ru": "Горчично-серый, мелкие цветы, полосатая кайма",
+          "name_en": "Mustard-grey, small flowers, striped border",
+          "images": [
+            "images/pashmina-f8440.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qora, kulrang zich bodom naqshli",
+          "name_ru": "Чёрный, плотный серый пейсли",
+          "name_en": "Black, dense grey paisley",
+          "images": [
+            "images/pashmina-f8443.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qora-kulrang, naqshinkor bodom va gulli",
+          "name_ru": "Чёрно-серый, узорный пейсли с цветами",
+          "name_en": "Black-grey, ornate paisley and flowers",
+          "images": [
+            "images/pashmina-f8444.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Kulrang-qora, oq popukli bodom naqshli",
+          "name_ru": "Серо-чёрный пейсли, белая бахрома",
+          "name_en": "Grey-black paisley, white fringe",
+          "images": [
+            "images/pashmina-f8459.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "To‘q yashil-qora, katta bodom naqshli",
+          "name_ru": "Тёмно-зелёный с чёрным, крупный пейсли",
+          "name_en": "Dark green-black, large paisley",
+          "images": [
+            "images/pashmina-f8450.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Kulrang-havorang, xantal katta bodom naqshli",
+          "name_ru": "Серо-голубой, крупный горчичный пейсли",
+          "name_en": "Grey-blue, large mustard paisley",
+          "images": [
+            "images/pashmina-f8452.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Och kulrang, xantal bodom naqshli",
+          "name_ru": "Светло-серый, горчичный пейсли",
+          "name_en": "Light grey, mustard paisley",
+          "images": [
+            "images/pashmina-f8453.jpg"
           ],
           "sold_out": false,
           "card_hide": false
