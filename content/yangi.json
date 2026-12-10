@@ -17,7 +17,7 @@
       "name_ru": "Палантины пашмина",
       "name_en": "Pashmina Shawls",
       "images": [],
-      "cover": "images/pashmina-f8410.jpg",
+      "cover": "images/pashmina-f8492.jpg",
       "size": "Uzunligi 180 sm; angora — 320 g, kashemir — 300 g",
       "size_ru": "Длина 180 см; ангора — 320 г, кашемир — 300 г",
       "size_en": "Length 180 cm; angora — 320 g, cashmere — 300 g",
@@ -62,6 +62,16 @@
       "ig_video": "https://www.instagram.com/reel/DgsgIK3RO0j/",
       "sold_week": 50,
       "variants": [
+        {
+          "name": "Bordo-qizil, bodom va gulli — kashemir",
+          "name_ru": "Бордово-красный, пейсли с цветами — кашемир",
+          "name_en": "Burgundy-red, paisley and flowers — cashmere",
+          "images": [
+            "images/pashmina-f8492.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
         {
           "name": "Qizil, mayda naqshli — kashemir",
           "name_ru": "Красный, мелкий узор — кашемир",
@@ -267,16 +277,6 @@
           "name_en": "Grey-gold, paisley and flowers — cashmere",
           "images": [
             "images/pashmina-f8489.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Bordo-qizil, bodom va gulli — kashemir",
-          "name_ru": "Бордово-красный, пейсли с цветами — кашемир",
-          "name_en": "Burgundy-red, paisley and flowers — cashmere",
-          "images": [
-            "images/pashmina-f8492.jpg"
           ],
           "sold_out": false,
           "card_hide": false
