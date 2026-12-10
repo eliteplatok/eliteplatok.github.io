@@ -990,6 +990,30 @@
           ],
           "sold_out": false,
           "card_hide": false
+        },
+        {
+          "name": "5-variant: to‘q qizil atirgullar, pushti-rangli bodom naqshli pashmina",
+          "name_ru": "Вариант 5: тёмно-красные розы, пашмина с розово-цветным пейсли",
+          "name_en": "Option 5: deep red roses, pink multicolour paisley pashmina",
+          "images": [
+            "images/buket-pashmina-e1.jpg",
+            "images/buket-pashmina-e2.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "6-variant: pushti atirgullar, kulrang-shaftoli bodom naqshli pashmina",
+          "name_ru": "Вариант 6: розовые розы, серо-персиковая пашмина с пейсли",
+          "name_en": "Option 6: pink roses, grey-peach paisley pashmina",
+          "images": [
+            "images/buket-pashmina-f1.jpg",
+            "images/buket-pashmina-f2.jpg",
+            "images/buket-pashmina-f3.jpg",
+            "images/buket-pashmina-f4.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
         }
       ]
     },

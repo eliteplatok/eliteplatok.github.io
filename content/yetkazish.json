@@ -47,19 +47,19 @@
       "title": "Yetkazamiz",
       "title_ru": "Доставляем",
       "title_en": "We deliver",
-      "text": "Toshkent bo‘ylab — Yandex taksi orqali, viloyatlarga — BTS yoki EMU pochta orqali (EMU — 1 kunda) yetkazamiz.",
-      "text_ru": "По Ташкенту — через Яндекс Такси, в регионы — через BTS или почтой EMU (EMU — за 1 день).",
-      "text_en": "Within Tashkent via Yandex Taxi, to the regions via BTS or EMU post (EMU — 1 day)."
+      "text": "Toshkent bo‘ylab — Yandex taksi orqali, viloyatlarga — BTS pochta orqali (2 kunda) yetkazamiz.",
+      "text_ru": "По Ташкенту — через Яндекс Такси, в регионы — почтой BTS (за 2 дня).",
+      "text_en": "Within Tashkent via Yandex Taxi, to the regions via BTS post (2 days)."
     }
   ],
   "info": [
     {
-      "title": "Yandex taksi · BTS · EMU",
-      "title_ru": "Яндекс Такси · BTS · EMU",
-      "title_en": "Yandex Taxi · BTS · EMU",
-      "text": "Toshkent bo‘ylab Yandex taksi orqali yetkazamiz. Viloyatlarga — BTS yoki EMU pochta orqali (EMU — 1 kunda).",
-      "text_ru": "По Ташкенту доставляем через Яндекс Такси. В регионы — через BTS или почтой EMU (EMU — за 1 день).",
-      "text_en": "Within Tashkent we deliver via Yandex Taxi. To the regions — via BTS or EMU post (EMU — 1 day)."
+      "title": "Yandex taksi · BTS",
+      "title_ru": "Яндекс Такси · BTS",
+      "title_en": "Yandex Taxi · BTS",
+      "text": "Toshkent bo‘ylab Yandex taksi orqali yetkazamiz. Viloyatlarga — BTS pochta orqali, 2 kunda yetib boradi.",
+      "text_ru": "По Ташкенту доставляем через Яндекс Такси. В регионы — почтой BTS (за 2 дня).",
+      "text_en": "Within Tashkent we deliver via Yandex Taxi. To the regions — via BTS post (2 days)."
     },
     {
       "title": "Qulay to‘lov",
