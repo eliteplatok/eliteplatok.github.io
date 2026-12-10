@@ -1241,6 +1241,124 @@
       "variants": []
     },
     {
+      "name": "Sovg‘a qadoqlari",
+      "name_ru": "Подарочная упаковка",
+      "name_en": "Gift Packaging",
+      "images": [],
+      "cover": "images/qadoq-kraft-10000.jpg",
+      "size": "",
+      "size_ru": "",
+      "size_en": "",
+      "material": "",
+      "material_ru": "",
+      "material_en": "",
+      "color": "Kraft, pushti quti, quti-paket, sumka-quti, bepul paket",
+      "color_ru": "Крафт, розовая коробка, коробка-пакет, сумка-коробка, бесплатный пакет",
+      "color_en": "Kraft, pink box, box and bag, gift bag box, free bag",
+      "description": "Sovg‘a qadoqlari — ro‘molingizni chiroyli qadoqlab beramiz: kraft qadoq 10 000, pushti quti 30 000, quti-paket va sumka-quti 50 000 so‘m, Elite Platok paketi bepul.",
+      "description_ru": "Подарочная упаковка: крафт 10 000, розовая коробка 30 000, коробка-пакет и сумка-коробка 50 000 сум, пакет Elite Platok — бесплатно.",
+      "description_en": "Gift packaging: kraft 10,000, pink box 30,000, box-and-bag and gift bag box 50,000 UZS, Elite Platok bag free.",
+      "details": "🎁 Ro‘molingizni sovg‘aga tayyorlab beramiz.\n\n• Kraft qadoq, lenta bilan — 10 000 so‘m\n• Pushti quti — 30 000 so‘m\n• Quti-paket — 50 000 so‘m\n• Sumka-quti — 50 000 so‘m\n• Elite Platok paketi — bepul\n\nQadoqni tanlab, ro‘mol bilan birga buyurtma qiling.",
+      "details_ru": "🎁 Оформим ваш платок как подарок.\n\n• Крафт-упаковка с лентой — 10 000 сум\n• Розовая коробка — 30 000 сум\n• Коробка-пакет — 50 000 сум\n• Сумка-коробка — 50 000 сум\n• Пакет Elite Platok — бесплатно\n\nВыберите упаковку и закажите вместе с платком.",
+      "details_en": "🎁 We will wrap your scarf as a gift.\n\n• Kraft wrap with ribbon — 10,000 UZS\n• Pink box — 30,000 UZS\n• Box and bag — 50,000 UZS\n• Gift bag box — 50,000 UZS\n• Elite Platok bag — free\n\nPick a packaging and order it with your scarf.",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "10 000 so‘mdan",
+      "price_ru": "от 10 000 сум",
+      "price_en": "from 10,000 UZS",
+      "price_note": "",
+      "price_note_ru": "",
+      "price_note_en": "",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 0,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "",
+      "badge_ru": "",
+      "badge_en": "",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sovg‘a",
+      "ig_video": "",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Kraft qadoq, lenta bilan — 10 000",
+          "name_ru": "Крафт-упаковка с лентой — 10 000",
+          "name_en": "Kraft wrap with ribbon — 10,000",
+          "images": [
+            "images/qadoq-kraft-10000.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "price": "10 000 so‘m",
+          "price_ru": "10 000 сум",
+          "price_en": "10,000 UZS",
+          "price_number": 10000
+        },
+        {
+          "name": "Pushti quti — 30 000",
+          "name_ru": "Розовая коробка — 30 000",
+          "name_en": "Pink box — 30,000",
+          "images": [
+            "images/qadoq-pushti-quti-30000.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "price": "30 000 so‘m",
+          "price_ru": "30 000 сум",
+          "price_en": "30,000 UZS",
+          "price_number": 30000
+        },
+        {
+          "name": "Quti-paket — 50 000",
+          "name_ru": "Коробка-пакет — 50 000",
+          "name_en": "Box and bag — 50,000",
+          "images": [
+            "images/qadoq-quti-paket-50000.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "price": "50 000 so‘m",
+          "price_ru": "50 000 сум",
+          "price_en": "50,000 UZS",
+          "price_number": 50000
+        },
+        {
+          "name": "Sumka-quti — 50 000",
+          "name_ru": "Сумка-коробка — 50 000",
+          "name_en": "Gift bag box — 50,000",
+          "images": [
+            "images/qadoq-sumka-quti-50000.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "price": "50 000 so‘m",
+          "price_ru": "50 000 сум",
+          "price_en": "50,000 UZS",
+          "price_number": 50000
+        },
+        {
+          "name": "Elite Platok paketi — bepul",
+          "name_ru": "Пакет Elite Platok — бесплатно",
+          "name_en": "Elite Platok bag — free",
+          "images": [
+            "images/qadoq-bepul-paket.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
+    },
+    {
       "name": "Angora sharf",
       "name_ru": "Шарф из ангоры",
       "name_en": "Angora Scarf",
