@@ -78,9 +78,9 @@
           "name_ru": "Красный, мелкий узор — кашемир",
           "name_en": "Red, small pattern — cashmere",
           "images": [
+            "images/pashmina-f8410.jpg",
             "images/pashmina-qizil-mayda.jpg",
-            "images/pashmina-qizil-mayda-s.jpg",
-            "images/pashmina-f8410.jpg"
+            "images/pashmina-qizil-mayda-s.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -91,10 +91,10 @@
           "name_ru": "Бирюзово-синий, золотистый пейсли — кашемир",
           "name_en": "Teal, golden paisley — cashmere",
           "images": [
+            "images/pashmina-f8415.jpg",
             "images/pashmina-firuza.jpg",
             "images/pashmina-firuza-s.jpg",
-            "images/pashmina-firuza-flat.jpg",
-            "images/pashmina-f8415.jpg"
+            "images/pashmina-firuza-flat.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -105,10 +105,10 @@
           "name_ru": "Чёрно-коричневый, ржавая кайма пейсли — кашемир",
           "name_en": "Black-brown, rust paisley border — cashmere",
           "images": [
+            "images/pashmina-f8402.jpg",
             "images/pashmina-qora-zang-b.jpg",
             "images/pashmina-qora-zang-b-s.jpg",
-            "images/pashmina-qora-zang-b-flat.jpg",
-            "images/pashmina-f8402.jpg"
+            "images/pashmina-qora-zang-b-flat.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -119,9 +119,9 @@
           "name_ru": "Чёрный, серо-белый пейсли — кашемир",
           "name_en": "Black, grey-white paisley — cashmere",
           "images": [
+            "images/pashmina-f8406.jpg",
             "images/pashmina-qora-kulrang-b.jpg",
-            "images/pashmina-qora-kulrang-b-flat.jpg",
-            "images/pashmina-f8406.jpg"
+            "images/pashmina-qora-kulrang-b-flat.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -132,10 +132,10 @@
           "name_ru": "Розово-лиловый, мелкий пейсли — кашемир",
           "name_en": "Dusty pink-lilac, small paisley — cashmere",
           "images": [
+            "images/pashmina-f8408.jpg",
             "images/pashmina-pushti-lila.jpg",
             "images/pashmina-pushti-lila-s.jpg",
-            "images/pashmina-pushti-lila-flat.jpg",
-            "images/pashmina-f8408.jpg"
+            "images/pashmina-pushti-lila-flat.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -146,10 +146,10 @@
           "name_ru": "Оливково-зелёный, красный пейсли — кашемир",
           "name_en": "Olive green, red paisley — cashmere",
           "images": [
+            "images/pashmina-f8416.jpg",
             "images/pashmina-zaytun-yashil.jpg",
             "images/pashmina-zaytun-yashil-s.jpg",
-            "images/pashmina-zaytun-yashil-flat.jpg",
-            "images/pashmina-f8416.jpg"
+            "images/pashmina-zaytun-yashil-flat.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -160,9 +160,9 @@
           "name_ru": "Бордовый, мелкий золотистый узор — кашемир",
           "name_en": "Burgundy, small golden pattern — cashmere",
           "images": [
+            "images/pashmina-f8412.jpg",
             "images/pashmina-bordo-oltin.jpg",
-            "images/pashmina-bordo-oltin-s.jpg",
-            "images/pashmina-f8412.jpg"
+            "images/pashmina-bordo-oltin-s.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -184,9 +184,9 @@
           "name_ru": "Оливково-коричневый, мелкий золотистый узор — кашемир",
           "name_en": "Olive-brown, small golden pattern — cashmere",
           "images": [
+            "images/pashmina-f8414.jpg",
             "images/pashmina-zaytun.jpg",
-            "images/pashmina-zaytun-s.jpg",
-            "images/pashmina-f8414.jpg"
+            "images/pashmina-zaytun-s.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -197,8 +197,8 @@
           "name_ru": "Горчично-золотистый, крупный пейсли — кашемир",
           "name_en": "Mustard-gold, large paisley — cashmere",
           "images": [
-            "images/pashmina-xantal-oltin.jpg",
-            "images/pashmina-f8411.jpg"
+            "images/pashmina-f8411.jpg",
+            "images/pashmina-xantal-oltin.jpg"
           ],
           "sold_out": false,
           "card_hide": false
@@ -383,8 +383,8 @@
           "name_ru": "Чёрный, бордово-розовый пейсли по краям",
           "name_en": "Black, burgundy-pink paisley border",
           "images": [
-            "images/pashmina-p1739.jpg",
-            "images/pashmina-f8458.jpg"
+            "images/pashmina-f8458.jpg",
+            "images/pashmina-p1739.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -406,8 +406,8 @@
           "name_ru": "Горчично-коричневый, крупный пейсли по краям",
           "name_en": "Mustard-brown, large paisley border",
           "images": [
-            "images/pashmina-p1747.jpg",
-            "images/pashmina-f8439.jpg"
+            "images/pashmina-f8439.jpg",
+            "images/pashmina-p1747.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -418,8 +418,8 @@
           "name_ru": "Бежево-персиковый, крупный пейсли по краям",
           "name_en": "Beige-peach, large paisley border",
           "images": [
-            "images/pashmina-p1752.jpg",
-            "images/pashmina-f8456.jpg"
+            "images/pashmina-f8456.jpg",
+            "images/pashmina-p1752.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -430,8 +430,8 @@
           "name_ru": "Серебристый, крупный пейсли по краям",
           "name_en": "Silver, large paisley border",
           "images": [
-            "images/pashmina-p1760.jpg",
-            "images/pashmina-f8455.jpg"
+            "images/pashmina-f8455.jpg",
+            "images/pashmina-p1760.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -442,8 +442,8 @@
           "name_ru": "Тёмно-зелёный, крупный пейсли по краям",
           "name_en": "Dark green, large paisley border",
           "images": [
-            "images/pashmina-p1764.jpg",
-            "images/pashmina-f8449.jpg"
+            "images/pashmina-f8449.jpg",
+            "images/pashmina-p1764.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -454,8 +454,8 @@
           "name_ru": "Синий, крупный пейсли по краям",
           "name_en": "Blue, large paisley border",
           "images": [
-            "images/pashmina-p1795.jpg",
-            "images/pashmina-f8447.jpg"
+            "images/pashmina-f8447.jpg",
+            "images/pashmina-p1795.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -466,9 +466,9 @@
           "name_ru": "Горчичный, пейсли",
           "name_en": "Mustard, paisley",
           "images": [
+            "images/pashmina-f8441.jpg",
             "images/pashmina-p1772.jpg",
             "images/pashmina-p1772-b.jpg",
-            "images/pashmina-f8441.jpg",
             "images/pashmina-f8442.jpg"
           ],
           "sold_out": false,
@@ -502,8 +502,8 @@
           "name_ru": "Тёмно-зелёный, пейсли",
           "name_en": "Dark green, paisley",
           "images": [
-            "images/pashmina-p1793.jpg",
-            "images/pashmina-f8448.jpg"
+            "images/pashmina-f8448.jpg",
+            "images/pashmina-p1793.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -514,8 +514,8 @@
           "name_ru": "Белый, мелкий оранжево-серый цветочный узор, пейсли по краям",
           "name_en": "White, small orange-grey floral, paisley border",
           "images": [
-            "images/pashmina-oq-gulli.jpg",
-            "images/pashmina-f8457.jpg"
+            "images/pashmina-f8457.jpg",
+            "images/pashmina-oq-gulli.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -537,9 +537,9 @@
           "name_ru": "Чёрный, серый пейсли",
           "name_en": "Black, grey paisley",
           "images": [
+            "images/pashmina-f8445.jpg",
             "images/pashmina-p1777.jpg",
-            "images/pashmina-p1777-b.jpg",
-            "images/pashmina-f8445.jpg"
+            "images/pashmina-p1777-b.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -561,8 +561,8 @@
           "name_ru": "Синий, крупный пейсли и цветы",
           "name_en": "Blue, large paisley and flowers",
           "images": [
-            "images/pashmina-kok-gulli.jpg",
-            "images/pashmina-f8446.jpg"
+            "images/pashmina-f8446.jpg",
+            "images/pashmina-kok-gulli.jpg"
           ],
           "sold_out": false,
           "card_hide": false
@@ -572,8 +572,8 @@
           "name_ru": "Тёмно-сине-фиолетовый, мелкий цветной пейсли",
           "name_en": "Dark blue-violet, small multicolour paisley",
           "images": [
-            "images/pashmina-kok-binafsha.jpg",
-            "images/pashmina-f8451.jpg"
+            "images/pashmina-f8451.jpg",
+            "images/pashmina-kok-binafsha.jpg"
           ],
           "sold_out": false,
           "card_hide": false
