@@ -24,9 +24,9 @@
       "material": "Angora va kashemir (Hindiston, Kashmir)",
       "material_ru": "Ангора и кашемир (Индия, Кашмир)",
       "material_en": "Angora and cashmere (Kashmir, India)",
-      "color": "49 xil rang (20 tasi kashemir): qizil, bordo, pushti, pushti-lila, jigarrang, kulrang-jigarrang, to‘q bordo, qora, qora-jigarrang, qora-kulrang, kulrang, och kulrang, xantal, xantal-jigarrang, bej-shaftoli, kumushrang, to‘q yashil, zaytun-yashil, zaytun-jigarrang, terrakota, firuza, ko‘k, havorang, oq",
-      "color_ru": "49 цветов (20 — кашемир): красный, бордовый, розовый, розово-лиловый, коричневый, серо-коричневый, тёмно-бордовый, чёрный, чёрно-коричневый, чёрно-серый, серый, светло-серый, горчичный, горчично-коричневый, бежево-персиковый, серебристый, тёмно-зелёный, оливково-зелёный, оливково-коричневый, терракотовый, бирюзовый, синий, голубой, белый",
-      "color_en": "49 colours (20 cashmere): red, burgundy, pink, pink-lilac, brown, grey-brown, dark burgundy, black, black-brown, black-grey, grey, light grey, mustard, mustard-brown, beige-peach, silver, dark green, olive green, olive-brown, terracotta, teal, blue, sky blue, white",
+      "color": "53 xil rang (24 tasi kashemir): qizil, bordo, pushti, pushti-lila, jigarrang, kulrang-jigarrang, to‘q bordo, qora, qora-jigarrang, qora-kulrang, kulrang, och kulrang, xantal, xantal-jigarrang, bej-shaftoli, kumushrang, to‘q yashil, zaytun-yashil, zaytun-jigarrang, terrakota, firuza, ko‘k, havorang, oq",
+      "color_ru": "53 цветов (24 — кашемир): красный, бордовый, розовый, розово-лиловый, коричневый, серо-коричневый, тёмно-бордовый, чёрный, чёрно-коричневый, чёрно-серый, серый, светло-серый, горчичный, горчично-коричневый, бежево-персиковый, серебристый, тёмно-зелёный, оливково-зелёный, оливково-коричневый, терракотовый, бирюзовый, синий, голубой, белый",
+      "color_en": "53 colours (24 cashmere): red, burgundy, pink, pink-lilac, brown, grey-brown, dark burgundy, black, black-brown, black-grey, grey, light grey, mustard, mustard-brown, beige-peach, silver, dark green, olive green, olive-brown, terracotta, teal, blue, sky blue, white",
       "description": "−50% chegirma! Pashmina 300 000 emas, 150 000 so‘m. Ikki xil: haqiqiy angora — qalin, 320 g; kashemir — yengilroq, 300 g. Ikkalasi ham 180 sm.",
       "description_ru": "Скидка −50%! Пашмина за 150 000 вместо 300 000 сум. Два вида: натуральная ангора — плотная, 320 г; кашемир — легче, 300 г. Обе 180 см.",
       "description_en": "50% off! Pashmina for 150,000 instead of 300,000 UZS. Two kinds: genuine angora — thick, 320 g; cashmere — lighter, 300 g. Both 180 cm.",
@@ -67,8 +67,7 @@
           "name_ru": "Красный, крупный золотистый пейсли — кашемир",
           "name_en": "Red, large golden paisley — cashmere",
           "images": [
-            "images/pashmina-qizil-katta.jpg",
-            "images/pashmina-f8492.jpg"
+            "images/pashmina-qizil-katta.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -80,7 +79,8 @@
           "name_en": "Red, small pattern — cashmere",
           "images": [
             "images/pashmina-qizil-mayda.jpg",
-            "images/pashmina-qizil-mayda-s.jpg"
+            "images/pashmina-qizil-mayda-s.jpg",
+            "images/pashmina-f8410.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -94,7 +94,7 @@
             "images/pashmina-firuza.jpg",
             "images/pashmina-firuza-s.jpg",
             "images/pashmina-firuza-flat.jpg",
-            "images/pashmina-f8493.jpg"
+            "images/pashmina-f8415.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -107,7 +107,8 @@
           "images": [
             "images/pashmina-qora-zang-b.jpg",
             "images/pashmina-qora-zang-b-s.jpg",
-            "images/pashmina-qora-zang-b-flat.jpg"
+            "images/pashmina-qora-zang-b-flat.jpg",
+            "images/pashmina-f8402.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -119,7 +120,8 @@
           "name_en": "Black, grey-white paisley — cashmere",
           "images": [
             "images/pashmina-qora-kulrang-b.jpg",
-            "images/pashmina-qora-kulrang-b-flat.jpg"
+            "images/pashmina-qora-kulrang-b-flat.jpg",
+            "images/pashmina-f8406.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -132,7 +134,8 @@
           "images": [
             "images/pashmina-pushti-lila.jpg",
             "images/pashmina-pushti-lila-s.jpg",
-            "images/pashmina-pushti-lila-flat.jpg"
+            "images/pashmina-pushti-lila-flat.jpg",
+            "images/pashmina-f8408.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -145,7 +148,8 @@
           "images": [
             "images/pashmina-zaytun-yashil.jpg",
             "images/pashmina-zaytun-yashil-s.jpg",
-            "images/pashmina-zaytun-yashil-flat.jpg"
+            "images/pashmina-zaytun-yashil-flat.jpg",
+            "images/pashmina-f8416.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -157,7 +161,8 @@
           "name_en": "Burgundy, small golden pattern — cashmere",
           "images": [
             "images/pashmina-bordo-oltin.jpg",
-            "images/pashmina-bordo-oltin-s.jpg"
+            "images/pashmina-bordo-oltin-s.jpg",
+            "images/pashmina-f8412.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -180,7 +185,8 @@
           "name_en": "Olive-brown, small golden pattern — cashmere",
           "images": [
             "images/pashmina-zaytun.jpg",
-            "images/pashmina-zaytun-s.jpg"
+            "images/pashmina-zaytun-s.jpg",
+            "images/pashmina-f8414.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -192,7 +198,7 @@
           "name_en": "Mustard-gold, large paisley — cashmere",
           "images": [
             "images/pashmina-xantal-oltin.jpg",
-            "images/pashmina-f8489.jpg"
+            "images/pashmina-f8411.jpg"
           ],
           "sold_out": false,
           "card_hide": false
@@ -283,6 +289,46 @@
           "name_en": "Navy, golden paisley — cashmere",
           "images": [
             "images/pashmina-f8494.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Kulrang-oltinrang, bodom va gulli — kashemir",
+          "name_ru": "Серо-золотистый, пейсли с цветами — кашемир",
+          "name_en": "Grey-gold, paisley and flowers — cashmere",
+          "images": [
+            "images/pashmina-f8489.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Bordo-qizil, bodom va gulli — kashemir",
+          "name_ru": "Бордово-красный, пейсли с цветами — кашемир",
+          "name_en": "Burgundy-red, paisley and flowers — cashmere",
+          "images": [
+            "images/pashmina-f8492.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Moviy-firuza, bodom va gulli — kashemir",
+          "name_ru": "Бирюзово-голубой, пейсли с цветами — кашемир",
+          "name_en": "Turquoise blue, paisley and flowers — cashmere",
+          "images": [
+            "images/pashmina-f8493.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "To‘q qizil, bodom hoshiyali, yo‘l-yo‘l — kashemir",
+          "name_ru": "Тёмно-красный, кайма пейсли, полоски — кашемир",
+          "name_en": "Dark red, paisley border, stripes — cashmere",
+          "images": [
+            "images/pashmina-f8437.jpg"
           ],
           "sold_out": false,
           "card_hide": false
@@ -422,7 +468,8 @@
           "images": [
             "images/pashmina-p1772.jpg",
             "images/pashmina-p1772-b.jpg",
-            "images/pashmina-f8441.jpg"
+            "images/pashmina-f8441.jpg",
+            "images/pashmina-f8442.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
