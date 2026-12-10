@@ -891,6 +891,138 @@
       ]
     },
     {
+      "name": "Adras angora",
+      "name_ru": "Адрас ангора",
+      "name_en": "Adras Angora",
+      "images": [],
+      "cover": "images/adras-angora-8481.jpg",
+      "size": "Uzunligi 180 sm, 320 g",
+      "size_ru": "Длина 180 см, 320 г",
+      "size_en": "Length 180 cm, 320 g",
+      "material": "Angora (Hindiston, Kashmir)",
+      "material_ru": "Ангора (Индия, Кашмир)",
+      "material_en": "Angora (India, Kashmir)",
+      "color": "8 xil rang, milliy adras naqshi: oq-kulrang, oq-xantal, rang-barang, to‘q jigarrang, kulrang, jigarrang-xantal, pushti-kulrang, to‘q kulrang",
+      "color_ru": "8 цветов, национальный узор адрас: бело-серый, бело-горчичный, разноцветный, тёмно-коричневый, серый, коричнево-горчичный, розово-серый, тёмно-серый",
+      "color_en": "8 colours, national adras pattern: white-grey, white-mustard, multicolour, dark brown, grey, brown-mustard, pink-grey, dark grey",
+      "description": "Adras angora — milliy adras naqshli angora sharf. −50% chegirma: 300 000 emas, 150 000 so‘m. 180 sm, 320 g.",
+      "description_ru": "Адрас ангора — шарф из ангоры с национальным узором адрас. −50%: 150 000 вместо 300 000 сум. 180 см, 320 г.",
+      "description_en": "Adras Angora — angora scarf with the national adras pattern. −50%: 150,000 instead of 300,000 UZS. 180 cm, 320 g.",
+      "details": "❄️ Qishki maxsus taklif: −50% chegirma!\n\nAdras angora — o‘zbek milliy adras naqshidagi angora sharf. Hindistonning Kashmir hududida to‘qilgan, pashminalarimiz bilan bir xil sifatda.\n\nUzunligi 180 sm, 320 g. Qalin, yumshoq va issiq.\n\nNarxi 300 000 emas, 150 000 so‘m.\n\n8 xil rang — rangni tanlab, rasmini ko‘ring.",
+      "details_ru": "❄️ Зимнее спецпредложение: −50%!\n\nАдрас ангора — шарф из ангоры с узбекским национальным узором адрас. Соткан в индийском Кашмире, того же качества, что и наши пашмины.\n\nДлина 180 см, 320 г. Плотный, мягкий и тёплый.\n\nЦена 150 000 вместо 300 000 сум.\n\n8 цветов — выберите цвет, чтобы увидеть фото.",
+      "details_en": "❄️ Special winter offer: −50%!\n\nAdras Angora — an angora scarf with the Uzbek national adras pattern. Woven in Kashmir, India, the same quality as our pashminas.\n\nLength 180 cm, 320 g. Thick, soft and warm.\n\nPrice 150,000 instead of 300,000 UZS.\n\n8 colours — pick a colour to see its photo.",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "150 000 so‘m",
+      "price_ru": "150 000 сум",
+      "price_en": "150,000 UZS",
+      "price_note": "−50% chegirma",
+      "price_note_ru": "Скидка −50%",
+      "price_note_en": "−50% off",
+      "old_price": "300 000 so‘m",
+      "old_price_ru": "300 000 сум",
+      "old_price_en": "300,000 UZS",
+      "price_number": 150000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "pashmina",
+      "badge": "−50%",
+      "badge_ru": "−50%",
+      "badge_en": "−50%",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "printli, milliy",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Oq-kulrang, havorang — adras",
+          "name_ru": "Бело-серый, голубой — адрас",
+          "name_en": "White-grey, sky blue — adras",
+          "images": [
+            "images/adras-angora-8479.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Oq, xantal-to‘q sariq — adras",
+          "name_ru": "Белый, горчично-оранжевый — адрас",
+          "name_en": "White, mustard-orange — adras",
+          "images": [
+            "images/adras-angora-8480.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Oq, rang-barang — adras",
+          "name_ru": "Белый, разноцветный — адрас",
+          "name_en": "White, multicolour — adras",
+          "images": [
+            "images/adras-angora-8481.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "To‘q jigarrang, qizil-havorang — adras",
+          "name_ru": "Тёмно-коричневый, красно-голубой — адрас",
+          "name_en": "Dark brown, red-blue — adras",
+          "images": [
+            "images/adras-angora-8482.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Kulrang, och bej — adras",
+          "name_ru": "Серый, светло-бежевый — адрас",
+          "name_en": "Grey, light beige — adras",
+          "images": [
+            "images/adras-angora-8483.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Jigarrang-xantal — adras",
+          "name_ru": "Коричнево-горчичный — адрас",
+          "name_en": "Brown-mustard — adras",
+          "images": [
+            "images/adras-angora-8484.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Pushti-kulrang — adras",
+          "name_ru": "Розово-серый — адрас",
+          "name_en": "Pink-grey — adras",
+          "images": [
+            "images/adras-angora-8485.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "To‘q kulrang, oltinrang — adras",
+          "name_ru": "Тёмно-серый, золотистый — адрас",
+          "name_en": "Dark grey, golden — adras",
+          "images": [
+            "images/adras-angora-8486.jpg",
+            "images/adras-angora-8487.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
+    },
+    {
       "name": "Buket Pashmina",
       "name_ru": "Букет с пашминой",
       "name_en": "Pashmina Bouquet",
