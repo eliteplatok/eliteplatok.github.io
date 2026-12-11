@@ -74,6 +74,29 @@
           "card_hide": false
         },
         {
+          "name": "Qora, kulrang bodom naqshli",
+          "name_ru": "Чёрный, серый пейсли",
+          "name_en": "Black, grey paisley",
+          "images": [
+            "images/pashmina-f8445.jpg",
+            "images/pashmina-p1777.jpg",
+            "images/pashmina-p1777-b.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "stock": 1
+        },
+        {
+          "name": "Och kulrang, xantal bodom naqshli",
+          "name_ru": "Светло-серый, горчичный пейсли",
+          "name_en": "Light grey, mustard paisley",
+          "images": [
+            "images/pashmina-f8453.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
           "name": "Jigarrang, krem hoshiyali bodom naqshli — kashemir",
           "name_ru": "Коричневый, пейсли с кремовой каймой — кашемир",
           "name_en": "Brown, paisley with cream border — cashmere",
@@ -214,19 +237,6 @@
           "stock": 5
         },
         {
-          "name": "Qora, kulrang bodom naqshli",
-          "name_ru": "Чёрный, серый пейсли",
-          "name_en": "Black, grey paisley",
-          "images": [
-            "images/pashmina-f8445.jpg",
-            "images/pashmina-p1777.jpg",
-            "images/pashmina-p1777-b.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "stock": 1
-        },
-        {
           "name": "Ko‘k, katta bodom va gul naqshli",
           "name_ru": "Синий, крупный пейсли и цветы",
           "name_en": "Blue, large paisley and flowers",
@@ -314,16 +324,6 @@
           "name_en": "Grey-blue, large mustard paisley",
           "images": [
             "images/pashmina-f8452.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Och kulrang, xantal bodom naqshli",
-          "name_ru": "Светло-серый, горчичный пейсли",
-          "name_en": "Light grey, mustard paisley",
-          "images": [
-            "images/pashmina-f8453.jpg"
           ],
           "sold_out": false,
           "card_hide": false
