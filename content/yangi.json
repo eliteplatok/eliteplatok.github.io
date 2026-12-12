@@ -1674,116 +1674,6 @@
       ]
     },
     {
-      "name": "Katta tvil ro‘mollar",
-      "name_ru": "Большие платки твил",
-      "name_en": "Large Twill Headscarves",
-      "images": [],
-      "cover": "images/katta-romol-2940.jpg",
-      "size": "",
-      "size_ru": "",
-      "size_en": "",
-      "material": "",
-      "material_ru": "",
-      "material_en": "",
-      "color": "6 xil: kulrang, firuza, qora, katakli, ko‘k gulli, to‘q ko‘k atirgulli",
-      "color_ru": "6 видов: серый, бирюзовый, чёрный, клетка, синий цветочный, тёмно-синий с розами",
-      "color_en": "6 kinds: grey, turquoise, black, check, blue floral, navy roses",
-      "description": "Katta, keng yoyiladigan tvil ro‘mollar — 6 xil naqsh. Narxini Telegramda bilib oling.",
-      "description_ru": "Большие платки из твила — 6 узоров. Цену уточните в Telegram.",
-      "description_en": "Large twill headscarves — 6 prints. Ask the price on Telegram.",
-      "details": "Katta, keng yoyiladigan tvil ro‘mollar — 6 xil naqsh. Narxini Telegramda bilib oling.",
-      "details_ru": "Большие платки из твила — 6 узоров. Цену уточните в Telegram.",
-      "details_en": "Large twill headscarves — 6 prints. Ask the price on Telegram.",
-      "care": "",
-      "care_ru": "",
-      "care_en": "",
-      "price": "Narxi — Telegramda",
-      "price_ru": "Цена — в Telegram",
-      "price_en": "Price on Telegram",
-      "price_note": "Shahnoza Nodirovna: https://t.me/shahnoza_nodirovna",
-      "price_note_ru": "Шахноза Нодировна: https://t.me/shahnoza_nodirovna",
-      "price_note_en": "Shahnoza Nodirovna: https://t.me/shahnoza_nodirovna",
-      "old_price": "",
-      "old_price_ru": "",
-      "old_price_en": "",
-      "price_number": 0,
-      "price_usd": 0,
-      "promo3": false,
-      "promo_qty": 0,
-      "promo_total": 0,
-      "promo_usd": 0,
-      "promo_group": "",
-      "badge": "Yangi",
-      "badge_ru": "Новинка",
-      "badge_en": "New",
-      "is_new": true,
-      "sold_out": false,
-      "sold_photos": "",
-      "tags": "",
-      "variants": [
-        {
-          "name": "Firuza, oq yulduzchali — katta ro‘mol",
-          "name_ru": "Бирюзовый, белые звёздочки",
-          "name_en": "Turquoise, white stars",
-          "images": [
-            "images/katta-romol-2940.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Qora, oq yulduzchali — katta ro‘mol",
-          "name_ru": "Чёрный, белые звёздочки",
-          "name_en": "Black, white stars",
-          "images": [
-            "images/katta-romol-2941.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Qora-kulrang, sariq katakli — katta ro‘mol",
-          "name_ru": "Чёрно-серый в жёлтую клетку",
-          "name_en": "Black-grey, yellow check",
-          "images": [
-            "images/katta-romol-2942.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Ko‘k, mayda oq gulli — katta ro‘mol",
-          "name_ru": "Синий, мелкие белые цветы",
-          "name_en": "Blue, small white flowers",
-          "images": [
-            "images/katta-romol-2943.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "To‘q ko‘k, oq atirgulli — katta ro‘mol",
-          "name_ru": "Тёмно-синий, белые розы",
-          "name_en": "Navy, white roses",
-          "images": [
-            "images/katta-romol-2944.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Kulrang, harfli naqsh, qizil hoshiya — katta ro‘mol",
-          "name_ru": "Серый с буквенным узором, красная кайма",
-          "name_en": "Grey letter print, red border",
-          "images": [
-            "images/katta-romol-2939.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        }
-      ]
-    },
-    {
       "name": "Buket Pashmina",
       "name_ru": "Букет с пашминой",
       "name_en": "Pashmina Bouquet",
@@ -4941,15 +4831,15 @@
       "material": "Tvil sholk · chetlari mashinada bukilgan",
       "material_ru": "Твил-шёлк · края подшиты машинным швом",
       "material_en": "Twill silk · machine-stitched hems",
-      "color": "Hozir sotuvda 47 xil print: gulli, atirgulli, monogrammali, manzarali, geometrik, nuqtali va shahar xaritasi naqshlari — qora-oq, to‘q ko‘k, havorang, kulrang, bej, jigarrang, pushti, yashil va bordo tuslarda",
-      "color_ru": "Сейчас в наличии 47 принтов: цветы, розы, монограммы, пейзажи, геометрия, горошек и карта города — чёрно-белые, тёмно-синие, голубые, серые, бежевые, коричневые, розовые, зелёные и бордовые",
-      "color_en": "47 prints in stock now: florals, roses, monograms, scenic, geometric, dots and city maps in black & white, navy, light blue, grey, beige, brown, pink, green and burgundy",
+      "color": "Hozir sotuvda 53 xil print: gulli, atirgulli, monogrammali, manzarali, geometrik, nuqtali va shahar xaritasi naqshlari — qora-oq, to‘q ko‘k, havorang, kulrang, bej, jigarrang, pushti, yashil va bordo tuslarda",
+      "color_ru": "Сейчас в наличии 53 принтов: цветы, розы, монограммы, пейзажи, геометрия, горошек и карта города — чёрно-белые, тёмно-синие, голубые, серые, бежевые, коричневые, розовые, зелёные и бордовые",
+      "color_en": "53 prints in stock now: florals, roses, monograms, scenic, geometric, dots and city maps in black & white, navy, light blue, grey, beige, brown, pink, green and burgundy",
       "description": "Tvil sholk, 90 × 90 sm — 75 000 so‘m, 3 tasi 100 000 so‘m.",
       "description_ru": "Твил-шёлк, 90 × 90 см — 75 000 сум, 3 шт. 100 000 сум.",
       "description_en": "Twill silk, 90 × 90 cm — 75,000 UZS, 3 for 100,000 UZS.",
-      "details": "Xitoy tvil sholk ro‘mollari — silliq, yengil jiloli mato, boshda chiroyli turadi va shaklini yaxshi ushlaydi. Chetlari mashinada toza bukib tikilgan. O‘lchami 90 × 90 sm.\n\nHozir sotuvda 47 xil print bor: gulli, atirgulli, monogrammali, manzarali, geometrik, nuqtali va shahar xaritasi naqshlari. Qolgan printlar tugagan — ular «tugadi» belgisi bilan ko‘rinadi. Har bir printni tanlab, rasmini ko‘ring.\n\nDonasi 75 000 so‘m, istalgan 3 tasi — 100 000 so‘m (maxsus narx savatda o‘zi hisoblanadi).",
-      "details_ru": "Китайские платки из твил-шёлка — гладкая ткань с лёгким блеском, красиво ложится и хорошо держит форму. Края аккуратно подшиты машинным швом. Размер 90 × 90 см.\n\nСейчас в наличии 47 принтов: цветы, розы, монограммы, пейзажи, геометрия, горошек и карта города. Остальные принты закончились — они отмечены «продано». Выберите принт, чтобы посмотреть фото.\n\nЦена 75 000 сум, любые 3 — 100 000 сум (специальная цена считается в корзине автоматически).",
-      "details_en": "Chinese twill silk scarves — smooth fabric with a light sheen that drapes well and holds its shape. Neat machine-stitched hems. Size 90 × 90 cm.\n\n47 prints are in stock now: florals, roses, monograms, scenic, geometric, dots and city maps. The other prints are sold out and marked as such. Pick a print to see its photo.\n\n75,000 UZS each, any 3 for 100,000 UZS (the special price is applied in the cart automatically).",
+      "details": "Xitoy tvil sholk ro‘mollari — silliq, yengil jiloli mato, boshda chiroyli turadi va shaklini yaxshi ushlaydi. Chetlari mashinada toza bukib tikilgan. O‘lchami 90 × 90 sm.\n\nHozir sotuvda 53 xil print bor: gulli, atirgulli, monogrammali, manzarali, geometrik, nuqtali va shahar xaritasi naqshlari. Qolgan printlar tugagan — ular «tugadi» belgisi bilan ko‘rinadi. Har bir printni tanlab, rasmini ko‘ring.\n\nDonasi 75 000 so‘m, istalgan 3 tasi — 100 000 so‘m (maxsus narx savatda o‘zi hisoblanadi).",
+      "details_ru": "Китайские платки из твил-шёлка — гладкая ткань с лёгким блеском, красиво ложится и хорошо держит форму. Края аккуратно подшиты машинным швом. Размер 90 × 90 см.\n\nСейчас в наличии 53 принтов: цветы, розы, монограммы, пейзажи, геометрия, горошек и карта города. Остальные принты закончились — они отмечены «продано». Выберите принт, чтобы посмотреть фото.\n\nЦена 75 000 сум, любые 3 — 100 000 сум (специальная цена считается в корзине автоматически).",
+      "details_en": "Chinese twill silk scarves — smooth fabric with a light sheen that drapes well and holds its shape. Neat machine-stitched hems. Size 90 × 90 cm.\n\n53 prints are in stock now: florals, roses, monograms, scenic, geometric, dots and city maps. The other prints are sold out and marked as such. Pick a print to see its photo.\n\n75,000 UZS each, any 3 for 100,000 UZS (the special price is applied in the cart automatically).",
       "care": "30°C da qo‘lda yuving. Siqmang, soyada quriting. Past haroratda teskari tomonidan dazmollang.",
       "care_ru": "Ручная стирка при 30°C. Не отжимать, сушить в тени. Гладить с изнанки при низкой температуре.",
       "care_en": "Hand wash at 30°C. Do not wring, dry in the shade. Iron inside out at low temperature.",
@@ -4977,6 +4867,72 @@
       "sold_photos": "",
       "tags": "printli",
       "variants": [
+        {
+          "name": "№95 Firuza, oq yulduzchali",
+          "name_ru": "№95 Бирюзовый, белые звёздочки",
+          "name_en": "No. 95 Turquoise, white stars",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/katta-romol-2940.jpg"
+          ]
+        },
+        {
+          "name": "№96 Qora, oq yulduzchali",
+          "name_ru": "№96 Чёрный, белые звёздочки",
+          "name_en": "No. 96 Black, white stars",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/katta-romol-2941.jpg"
+          ]
+        },
+        {
+          "name": "№97 Qora-kulrang, sariq katakli",
+          "name_ru": "№97 Чёрно-серый в жёлтую клетку",
+          "name_en": "No. 97 Black-grey, yellow check",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/katta-romol-2942.jpg"
+          ]
+        },
+        {
+          "name": "№98 Ko‘k, mayda oq gulli",
+          "name_ru": "№98 Синий, мелкие белые цветы",
+          "name_en": "No. 98 Blue, small white flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/katta-romol-2943.jpg"
+          ]
+        },
+        {
+          "name": "№99 To‘q ko‘k, oq atirgulli",
+          "name_ru": "№99 Тёмно-синий, белые розы",
+          "name_en": "No. 99 Navy, white roses",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/katta-romol-2944.jpg"
+          ]
+        },
+        {
+          "name": "№100 Kulrang, harfli naqsh, qizil hoshiya",
+          "name_ru": "№100 Серый с буквенным узором, красная кайма",
+          "name_en": "No. 100 Grey letter print, red border",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/katta-romol-2939.jpg"
+          ]
+        },
         {
           "name": "№53 To‘q pushti, shahar xaritasi",
           "name_ru": "№53 Сливовый, карта города",
