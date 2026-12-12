@@ -1021,6 +1021,241 @@
       ]
     },
     {
+      "name": "Ikki tomonlama katakli sharf",
+      "name_ru": "Двусторонний шарф в клетку",
+      "name_en": "Double-sided Check Scarf",
+      "images": [],
+      "cover": "images/ikki-tomonlama-sharf-1.jpg",
+      "size": "Qalin, 420 g",
+      "size_ru": "Плотный, 420 г",
+      "size_en": "Thick, 420 g",
+      "material": "Kashemir va angora to‘qimasi, qo‘l ishi",
+      "material_ru": "Кашемир и ангора, ручная работа",
+      "material_en": "Cashmere and angora weave, handmade",
+      "color": "9 xil print: bir tomoni katakli, ikkinchi tomoni naqshli",
+      "color_ru": "9 принтов: одна сторона в клетку, другая с узором",
+      "color_en": "9 prints: one side check, the other patterned",
+      "description": "Ikki tomonlama katakli sharf — bir tomoni klassik katak, ikkinchi tomoni naqshli. Qalin, 420 g, kashemir va angora to‘qimasi, qo‘l ishi. Narxi 250 000 so‘m.",
+      "description_ru": "Двусторонний шарф: одна сторона в классическую клетку, другая с узором. Плотный, 420 г, кашемир и ангора, ручная работа. Цена 250 000 сум.",
+      "description_en": "Double-sided scarf: classic check on one side, pattern on the other. Thick, 420 g, cashmere and angora weave, handmade. Price 250,000 UZS.",
+      "details": "🧣 Ikki tomonlama katakli sharf — ikki xil ko‘rinishda taqish mumkin: bir tomoni klassik katak, ikkinchi tomoni naqshli.\n\nQalin va issiq: 420 g, kashemir va angora to‘qimasi, qo‘l ishi.\n\nNarxi 250 000 so‘m.\n\nPrintni tanlab, rasmini ko‘ring.",
+      "details_ru": "🧣 Двусторонний шарф — можно носить двумя способами: одна сторона в классическую клетку, другая с узором.\n\nПлотный и тёплый: 420 г, кашемир и ангора, ручная работа.\n\nЦена 250 000 сум.\n\nВыберите принт, чтобы увидеть фото.",
+      "details_en": "🧣 Double-sided scarf — wear it two ways: classic check on one side, pattern on the other.\n\nThick and warm: 420 g, cashmere and angora weave, handmade.\n\nPrice 250,000 UZS.\n\nPick a print to see its photo.",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "250 000 so‘m",
+      "price_ru": "250 000 сум",
+      "price_en": "250,000 UZS",
+      "price_note": "",
+      "price_note_ru": "",
+      "price_note_en": "",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 250000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "",
+      "badge_ru": "",
+      "badge_en": "",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sharf, printli",
+      "ig_video": "",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Kulrang-qora — ikki tomonlama",
+          "name_ru": "Серо-чёрный — двусторонний",
+          "name_en": "Grey-black — double-sided",
+          "images": [
+            "images/ikki-tomonlama-sharf-1.jpg",
+            "images/ikki-tomonlama-sharf-4.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Tuya rang-qora — ikki tomonlama",
+          "name_ru": "Кэмел-чёрный — двусторонний",
+          "name_en": "Camel-black — double-sided",
+          "images": [
+            "images/ikki-tomonlama-sharf-2.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "To‘q kulrang — ikki tomonlama",
+          "name_ru": "Тёмно-серый — двусторонний",
+          "name_en": "Dark grey — double-sided",
+          "images": [
+            "images/ikki-tomonlama-sharf-3.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Bej-jigarrang — ikki tomonlama",
+          "name_ru": "Бежево-коричневый — двусторонний",
+          "name_en": "Beige-brown — double-sided",
+          "images": [
+            "images/ikki-tomonlama-sharf-5.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Kulrang-to‘q ko‘k, chiziqli — ikki tomonlama",
+          "name_ru": "Серо-тёмно-синий, с полосой — двусторонний",
+          "name_en": "Grey-navy, striped — double-sided",
+          "images": [
+            "images/ikki-tomonlama-sharf-6.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Och bej — ikki tomonlama",
+          "name_ru": "Светло-бежевый — двусторонний",
+          "name_en": "Light beige — double-sided",
+          "images": [
+            "images/ikki-tomonlama-sharf-7.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Tuya rang-qora, chiziqli — ikki tomonlama",
+          "name_ru": "Кэмел-чёрный, с полосой — двусторонний",
+          "name_en": "Camel-black, striped — double-sided",
+          "images": [
+            "images/ikki-tomonlama-sharf-8.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Och tuya rang — ikki tomonlama",
+          "name_ru": "Светлый кэмел — двусторонний",
+          "name_en": "Light camel — double-sided",
+          "images": [
+            "images/ikki-tomonlama-sharf-9.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qora-tuya rang, jigarrang katakli — ikki tomonlama",
+          "name_ru": "Чёрно-кэмел, коричневая клетка — двусторонний",
+          "name_en": "Black-camel, brown check — double-sided",
+          "images": [
+            "images/ikki-tomonlama-sharf-10.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
+    },
+    {
+      "name": "Premialka",
+      "name_ru": "Премиалка",
+      "name_en": "Premialka",
+      "images": [],
+      "cover": "images/premialka-1.jpg",
+      "size": "90×90 sm",
+      "size_ru": "90×90 см",
+      "size_en": "90×90 cm",
+      "material": "Qo‘l ishi",
+      "material_ru": "Ручная работа",
+      "material_en": "Handmade",
+      "color": "4 xil katak",
+      "color_ru": "4 вида клетки",
+      "color_en": "4 check designs",
+      "description": "Premialka — katakli ro‘mol, 90×90 sm, qo‘l ishi. Narxi 155 000 so‘m.",
+      "description_ru": "Премиалка — платок в клетку, 90×90 см, ручная работа. Цена 155 000 сум.",
+      "description_en": "Premialka — check scarf, 90×90 cm, handmade. Price 155,000 UZS.",
+      "details": "Premialka — klassik katakli ro‘mol.\n\nO‘lchami 90×90 sm, qo‘l ishi.\n\nNarxi 155 000 so‘m.\n\nRangni tanlab, rasmini ko‘ring.",
+      "details_ru": "Премиалка — классический платок в клетку.\n\nРазмер 90×90 см, ручная работа.\n\nЦена 155 000 сум.\n\nВыберите цвет, чтобы увидеть фото.",
+      "details_en": "Premialka — a classic check scarf.\n\nSize 90×90 cm, handmade.\n\nPrice 155,000 UZS.\n\nPick a colour to see its photo.",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "155 000 so‘m",
+      "price_ru": "155 000 сум",
+      "price_en": "155,000 UZS",
+      "price_note": "",
+      "price_note_ru": "",
+      "price_note_en": "",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 155000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "",
+      "badge_ru": "",
+      "badge_en": "",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "printli",
+      "ig_video": "",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Och pushti-bej katak, qora hoshiyali — premialka",
+          "name_ru": "Светло-розово-бежевая клетка, чёрный кант — премиалка",
+          "name_en": "Light pink-beige check, black border — premialka",
+          "images": [
+            "images/premialka-1.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Jigarrang katak, qora hoshiyali — premialka",
+          "name_ru": "Коричневая клетка, чёрный кант — премиалка",
+          "name_en": "Brown check, black border — premialka",
+          "images": [
+            "images/premialka-2.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Och pushti-bej katak — premialka",
+          "name_ru": "Светло-розово-бежевая клетка — премиалка",
+          "name_en": "Light pink-beige check — premialka",
+          "images": [
+            "images/premialka-3.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Jigarrang-bej katak — premialka",
+          "name_ru": "Коричнево-бежевая клетка — премиалка",
+          "name_en": "Brown-beige check — premialka",
+          "images": [
+            "images/premialka-4.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
+    },
+    {
       "name": "Buket Pashmina",
       "name_ru": "Букет с пашминой",
       "name_en": "Pashmina Bouquet",
