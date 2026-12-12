@@ -97,6 +97,17 @@
           "card_hide": false
         },
         {
+          "name": "Bordo-qizil, bodom va gulli — kashemir (2 kunda olib kelamiz)",
+          "name_ru": "Бордово-красный, пейсли с цветами — кашемир (привезём за 2 дня)",
+          "name_en": "Burgundy-red, paisley and flowers — cashmere (delivered in 2 days)",
+          "images": [
+            "images/pashmina-f8492.jpg",
+            "images/pashmina-f8463.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
           "name": "Qizil, mayda naqshli — kashemir (2 kunda olib kelamiz)",
           "name_ru": "Красный, мелкий узор — кашемир (привезём за 2 дня)",
           "name_en": "Red, small pattern — cashmere (we bring it in 2 days)",
@@ -418,17 +429,6 @@
           ],
           "sold_out": false,
           "card_hide": false
-        },
-        {
-          "name": "Bordo-qizil, bodom va gulli — kashemir",
-          "name_ru": "Бордово-красный, пейсли с цветами — кашемир",
-          "name_en": "Burgundy-red, paisley and flowers — cashmere",
-          "images": [
-            "images/pashmina-f8492.jpg",
-            "images/pashmina-f8463.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
         },
         {
           "name": "Firuza-ko‘k, oltinrang bodom naqshli — kashemir",
