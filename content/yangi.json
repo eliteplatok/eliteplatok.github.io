@@ -1785,10 +1785,11 @@
       "name_ru": "Бокс «Сердце»",
       "name_en": "Heart Box",
       "images": [
+        "images/yurak-boks-3.jpg",
         "images/yurak-boks-1.jpg",
         "images/yurak-boks-2.jpg"
       ],
-      "cover": "images/yurak-boks-1.jpg",
+      "cover": "images/yurak-boks-3.jpg",
       "size": "",
       "size_ru": "",
       "size_en": "",
