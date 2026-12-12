@@ -97,64 +97,6 @@
           "card_hide": false
         },
         {
-          "name": "Bordo-qizil, bodom va gulli — kashemir (2 kunda olib kelamiz)",
-          "name_ru": "Бордово-красный, пейсли с цветами — кашемир (привезём за 2 дня)",
-          "name_en": "Burgundy-red, paisley and flowers — cashmere (delivered in 2 days)",
-          "images": [
-            "images/pashmina-f8492.jpg",
-            "images/pashmina-f8463.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Qizil, mayda naqshli — kashemir (2 kunda olib kelamiz)",
-          "name_ru": "Красный, мелкий узор — кашемир (привезём за 2 дня)",
-          "name_en": "Red, small pattern — cashmere (we bring it in 2 days)",
-          "images": [
-            "images/pashmina-f8410.jpg",
-            "images/pashmina-qizil-mayda.jpg",
-            "images/pashmina-qizil-mayda-s.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "To‘q qizil, bodom hoshiyali, yo‘l-yo‘l — kashemir (2 kunda olib kelamiz)",
-          "name_ru": "Тёмно-красный, кайма пейсли, полоски — кашемир (привезём за 2 дня)",
-          "name_en": "Dark red, paisley border, stripes — cashmere (we bring it in 2 days)",
-          "images": [
-            "images/pashmina-f8437.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Bordo, mayda oltinrang naqshli — kashemir (2 kunda olib kelamiz)",
-          "name_ru": "Бордовый, мелкий золотистый узор — кашемир (привезём за 2 дня)",
-          "name_en": "Burgundy, small golden pattern — cashmere (we bring it in 2 days)",
-          "images": [
-            "images/pashmina-f8412.jpg",
-            "images/pashmina-bordo-oltin.jpg",
-            "images/pashmina-bordo-oltin-s.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Qora-jigarrang, zang rang bodom hoshiyali — kashemir (2 kunda olib kelamiz)",
-          "name_ru": "Чёрно-коричневый, ржавая кайма пейсли — кашемир (привезём за 2 дня)",
-          "name_en": "Black-brown, rust paisley border — cashmere (we bring it in 2 days)",
-          "images": [
-            "images/pashmina-f8402.jpg",
-            "images/pashmina-qora-zang-b.jpg",
-            "images/pashmina-qora-zang-b-s.jpg",
-            "images/pashmina-qora-zang-b-flat.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
           "name": "Firuza, bodom naqshli",
           "name_ru": "Бирюзовый, пейсли",
           "name_en": "Turquoise, paisley",
@@ -429,6 +371,69 @@
           ],
           "sold_out": false,
           "card_hide": false
+        },
+        {
+          "name": "Bordo-qizil, bodom va gulli — kashemir · ZAKAZ: oldindan to‘lov, 4–7 kunda",
+          "name_ru": "Бордово-красный, пейсли с цветами — кашемир · ПОД ЗАКАЗ: предоплата, 4–7 дней",
+          "name_en": "Burgundy-red, paisley and flowers — cashmere · TO ORDER: prepaid, 4–7 days",
+          "images": [
+            "images/pashmina-f8492.jpg",
+            "images/pashmina-f8463.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": true,
+          "on_order": true
+        },
+        {
+          "name": "Qizil, mayda naqshli — kashemir · ZAKAZ: oldindan to‘lov, 4–7 kunda",
+          "name_ru": "Красный, мелкий узор — кашемир · ПОД ЗАКАЗ: предоплата, 4–7 дней",
+          "name_en": "Red, small pattern — cashmere · TO ORDER: prepaid, 4–7 days",
+          "images": [
+            "images/pashmina-f8410.jpg",
+            "images/pashmina-qizil-mayda.jpg",
+            "images/pashmina-qizil-mayda-s.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": true,
+          "on_order": true
+        },
+        {
+          "name": "To‘q qizil, bodom hoshiyali, yo‘l-yo‘l — kashemir · ZAKAZ: oldindan to‘lov, 4–7 kunda",
+          "name_ru": "Тёмно-красный, кайма пейсли, полоски — кашемир · ПОД ЗАКАЗ: предоплата, 4–7 дней",
+          "name_en": "Dark red, paisley border, stripes — cashmere · TO ORDER: prepaid, 4–7 days",
+          "images": [
+            "images/pashmina-f8437.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": true,
+          "on_order": true
+        },
+        {
+          "name": "Bordo, mayda oltinrang naqshli — kashemir · ZAKAZ: oldindan to‘lov, 4–7 kunda",
+          "name_ru": "Бордовый, мелкий золотистый узор — кашемир · ПОД ЗАКАЗ: предоплата, 4–7 дней",
+          "name_en": "Burgundy, small golden pattern — cashmere · TO ORDER: prepaid, 4–7 days",
+          "images": [
+            "images/pashmina-f8412.jpg",
+            "images/pashmina-bordo-oltin.jpg",
+            "images/pashmina-bordo-oltin-s.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": true,
+          "on_order": true
+        },
+        {
+          "name": "Qora-jigarrang, zang rang bodom hoshiyali — kashemir · ZAKAZ: oldindan to‘lov, 4–7 kunda",
+          "name_ru": "Чёрно-коричневый, ржавая кайма пейсли — кашемир · ПОД ЗАКАЗ: предоплата, 4–7 дней",
+          "name_en": "Black-brown, rust paisley border — cashmere · TO ORDER: prepaid, 4–7 days",
+          "images": [
+            "images/pashmina-f8402.jpg",
+            "images/pashmina-qora-zang-b.jpg",
+            "images/pashmina-qora-zang-b-s.jpg",
+            "images/pashmina-qora-zang-b-flat.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": true,
+          "on_order": true
         },
         {
           "name": "Firuza-ko‘k, oltinrang bodom naqshli — kashemir",
