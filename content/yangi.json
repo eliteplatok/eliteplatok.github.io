@@ -2104,11 +2104,11 @@
           "price_number": 50000
         },
         {
-          "name": "Sariq quti va sumka — 100 000",
+          "name": "Sariq quti-sumka — 100 000",
           "name_ru": "Жёлтая коробка и пакет — 100 000",
           "name_en": "Yellow box and bag — 100,000",
           "images": [
-            "images/qadoq-quti-sariq-100000.jpg"
+            "images/qadoq-quti-sariq-100000-v2.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -2118,11 +2118,11 @@
           "price_number": 100000
         },
         {
-          "name": "Pushti gulli quti va sumka — 100 000",
+          "name": "Pushti gulli quti-sumka — 100 000",
           "name_ru": "Розовая коробка с цветами и пакет — 100 000",
           "name_en": "Pink floral box and bag — 100,000",
           "images": [
-            "images/qadoq-quti-pushti-gulli-100000.jpg"
+            "images/qadoq-quti-pushti-gulli-100000-v2.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -2132,11 +2132,11 @@
           "price_number": 100000
         },
         {
-          "name": "Oq quti va sumka — 100 000",
+          "name": "Oq quti-sumka — 100 000",
           "name_ru": "Белая коробка и пакет — 100 000",
           "name_en": "White box and bag — 100,000",
           "images": [
-            "images/qadoq-quti-oq-100000.jpg"
+            "images/qadoq-quti-oq-100000-v2.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -2146,11 +2146,25 @@
           "price_number": 100000
         },
         {
-          "name": "Qora quti va sumka — 100 000",
+          "name": "Qora quti-sumka — 100 000",
           "name_ru": "Чёрная коробка и пакет — 100 000",
           "name_en": "Black box and bag — 100,000",
           "images": [
-            "images/qadoq-quti-qora-100000.jpg"
+            "images/qadoq-quti-qora-100000-v2.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "price": "100 000 so‘m",
+          "price_ru": "100 000 сум",
+          "price_en": "100,000 UZS",
+          "price_number": 100000
+        },
+        {
+          "name": "Oq-qizil gulli quti va sumka — 100 000",
+          "name_ru": "Бело-красная коробка с цветами и пакет — 100 000",
+          "name_en": "White-red floral box and bag — 100 000",
+          "images": [
+            "images/qadoq-quti-oq-qizil-gulli-100000.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
@@ -2164,7 +2178,7 @@
           "name_ru": "Оранжевая коробка — 100 000",
           "name_en": "Orange box — 100,000",
           "images": [
-            "images/qadoq-quti-tosariq-100000.jpg"
+            "images/qadoq-quti-tosariq-100000-v2.jpg"
           ],
           "sold_out": false,
           "card_hide": false,
