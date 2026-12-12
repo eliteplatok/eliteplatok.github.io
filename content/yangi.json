@@ -1676,7 +1676,7 @@
       "name_ru": "Большие платки твил",
       "name_en": "Large Twill Headscarves",
       "images": [],
-      "cover": "images/katta-romol-2939.jpg",
+      "cover": "images/katta-romol-2940.jpg",
       "size": "",
       "size_ru": "",
       "size_en": "",
@@ -1719,16 +1719,6 @@
       "sold_photos": "",
       "tags": "",
       "variants": [
-        {
-          "name": "Kulrang, harfli naqsh, qizil hoshiya — katta ro‘mol",
-          "name_ru": "Серый с буквенным узором, красная кайма",
-          "name_en": "Grey letter print, red border",
-          "images": [
-            "images/katta-romol-2939.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
         {
           "name": "Firuza, oq yulduzchali — katta ro‘mol",
           "name_ru": "Бирюзовый, белые звёздочки",
@@ -1775,6 +1765,16 @@
           "name_en": "Navy, white roses",
           "images": [
             "images/katta-romol-2944.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Kulrang, harfli naqsh, qizil hoshiya — katta ro‘mol",
+          "name_ru": "Серый с буквенным узором, красная кайма",
+          "name_en": "Grey letter print, red border",
+          "images": [
+            "images/katta-romol-2939.jpg"
           ],
           "sold_out": false,
           "card_hide": false
