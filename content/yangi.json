@@ -24,9 +24,9 @@
       "material": "Angora va kashemir (Hindiston, Kashmir)",
       "material_ru": "Ангора и кашемир (Индия, Кашмир)",
       "material_en": "Angora and cashmere (Kashmir, India)",
-      "color": "24 xil rang (9 tasi kashemir): qizil, bordo, pushti, pushti-lila, jigarrang, kulrang-jigarrang, to‘q bordo, qora, qora-jigarrang, qora-kulrang, kulrang, och kulrang, xantal, xantal-jigarrang, bej-shaftoli, kumushrang, to‘q yashil, zaytun-yashil, zaytun-jigarrang, terrakota, firuza, ko‘k, havorang, oq",
-      "color_ru": "24 цветов (9 — кашемир): красный, бордовый, розовый, розово-лиловый, коричневый, серо-коричневый, тёмно-бордовый, чёрный, чёрно-коричневый, чёрно-серый, серый, светло-серый, горчичный, горчично-коричневый, бежево-персиковый, серебристый, тёмно-зелёный, оливково-зелёный, оливково-коричневый, терракотовый, бирюзовый, синий, голубой, белый",
-      "color_en": "24 colours (9 cashmere): red, burgundy, pink, pink-lilac, brown, grey-brown, dark burgundy, black, black-brown, black-grey, grey, light grey, mustard, mustard-brown, beige-peach, silver, dark green, olive green, olive-brown, terracotta, teal, blue, sky blue, white",
+      "color": "33 xil rang (13 tasi kashemir): qizil, bordo, pushti, pushti-lila, jigarrang, kulrang-jigarrang, to‘q bordo, qora, qora-jigarrang, qora-kulrang, kulrang, och kulrang, xantal, xantal-jigarrang, bej-shaftoli, kumushrang, to‘q yashil, zaytun-yashil, zaytun-jigarrang, terrakota, firuza, ko‘k, havorang, oq",
+      "color_ru": "33 цветов (13 — кашемир): красный, бордовый, розовый, розово-лиловый, коричневый, серо-коричневый, тёмно-бордовый, чёрный, чёрно-коричневый, чёрно-серый, серый, светло-серый, горчичный, горчично-коричневый, бежево-персиковый, серебристый, тёмно-зелёный, оливково-зелёный, оливково-коричневый, терракотовый, бирюзовый, синий, голубой, белый",
+      "color_en": "33 colours (13 cashmere): red, burgundy, pink, pink-lilac, brown, grey-brown, dark burgundy, black, black-brown, black-grey, grey, light grey, mustard, mustard-brown, beige-peach, silver, dark green, olive green, olive-brown, terracotta, teal, blue, sky blue, white",
       "description": "−50% chegirma! Pashmina 300 000 emas, 150 000 so‘m. Ikki xil: haqiqiy angora — qalin, 320 g; kashemir — yengilroq, 300 g. Ikkalasi ham 180 sm.",
       "description_ru": "Скидка −50%! Пашмина за 150 000 вместо 300 000 сум. Два вида: натуральная ангора — плотная, 320 г; кашемир — легче, 300 г. Обе 180 см.",
       "description_en": "50% off! Pashmina for 150,000 instead of 300,000 UZS. Two kinds: genuine angora — thick, 320 g; cashmere — lighter, 300 g. Both 180 cm.",
@@ -139,6 +139,60 @@
             "images/pashmina-qora-zang-b.jpg",
             "images/pashmina-qora-zang-b-s.jpg",
             "images/pashmina-qora-zang-b-flat.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Firuza, bodom naqshli",
+          "name_ru": "Бирюзовый, пейсли",
+          "name_en": "Turquoise, paisley",
+          "images": [
+            "images/pashmina-t3119.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Lila-ko‘k, to‘q sariq gulli",
+          "name_ru": "Лилово-синий, оранжевые цветы",
+          "name_en": "Lilac-blue, orange flowers",
+          "images": [
+            "images/pashmina-t3120.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Rang-barang, qizil-to‘q sariq gulli",
+          "name_ru": "Разноцветный, красно-оранжевые цветы",
+          "name_en": "Multicolour, red-orange flowers",
+          "images": [
+            "images/pashmina-t3121.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Oq, sariq-kulrang mayda gulli, bodom hoshiyali",
+          "name_ru": "Белый, мелкий оранжево-серый цветочный узор, пейсли по краям",
+          "name_en": "White, small orange-grey floral, paisley border",
+          "images": [
+            "images/pashmina-t3118.jpg",
+            "images/pashmina-f8457.jpg",
+            "images/pashmina-oq-gulli.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Ko‘k, katta bodom hoshiyali",
+          "name_ru": "Синий, крупный пейсли по краям",
+          "name_en": "Blue, large paisley border",
+          "images": [
+            "images/pashmina-t3134.jpg",
+            "images/pashmina-f8447.jpg",
+            "images/pashmina-p1795.jpg"
           ],
           "sold_out": false,
           "card_hide": false
@@ -359,6 +413,7 @@
           "name_ru": "Серо-голубой, крупный горчичный пейсли",
           "name_en": "Grey-blue, large mustard paisley",
           "images": [
+            "images/pashmina-t3122.jpg",
             "images/pashmina-f8452.jpg"
           ],
           "sold_out": false,
@@ -499,30 +554,6 @@
           "sold_out": true,
           "card_hide": true,
           "stock": 2
-        },
-        {
-          "name": "Ko‘k, katta bodom hoshiyali",
-          "name_ru": "Синий, крупный пейсли по краям",
-          "name_en": "Blue, large paisley border",
-          "images": [
-            "images/pashmina-f8447.jpg",
-            "images/pashmina-p1795.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true,
-          "stock": 2
-        },
-        {
-          "name": "Oq, sariq-kulrang mayda gulli, bodom hoshiyali",
-          "name_ru": "Белый, мелкий оранжево-серый цветочный узор, пейсли по краям",
-          "name_en": "White, small orange-grey floral, paisley border",
-          "images": [
-            "images/pashmina-f8457.jpg",
-            "images/pashmina-oq-gulli.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true,
-          "stock": 1
         },
         {
           "name": "Qizil, oltinrang katta bodom naqshli — kashemir",
@@ -1256,6 +1287,261 @@
       ]
     },
     {
+      "name": "Balaklava angora",
+      "name_ru": "Балаклава из ангоры",
+      "name_en": "Angora Balaclava",
+      "images": [],
+      "cover": "images/balaklava-3124.jpg",
+      "size": "300 g, qalin",
+      "size_ru": "300 г, плотная",
+      "size_en": "300 g, thick",
+      "material": "Kashemirli angora",
+      "material_ru": "Ангора с кашемиром",
+      "material_en": "Cashmere angora",
+      "color": "10 xil rang",
+      "color_ru": "10 цветов",
+      "color_en": "10 colours",
+      "description": "Balaklava angora — bo‘yinli shapka, 300 g, qalin kashemirli angora. Hijob o‘raganlarga ham, o‘ramaganlarga ham mos, qish uchun ayni muddao. Narxi 150 000 so‘m.",
+      "description_ru": "Балаклава из ангоры — шапка с горлом, 300 г, плотная ангора с кашемиром. Подходит и с хиджабом, и без. Идеальна для зимы. Цена 150 000 сум.",
+      "description_en": "Angora balaclava — a hat with a neck, 300 g, thick cashmere angora. Fits with or without a hijab, perfect for winter. Price 150,000 UZS.",
+      "details": "❄️ Balaklava angora — boshni ham, bo‘yinni ham issiq tutadi.\n\n300 g, qalin kashemirli angora, yumshoq va issiq.\n\nHijob o‘raganlarga ham, o‘ramaganlarga ham mos — qish uchun ayni muddao.\n\nNarxi 150 000 so‘m.\n\nRangni tanlab, rasmini ko‘ring.",
+      "details_ru": "❄️ Балаклава из ангоры — согревает и голову, и шею.\n\n300 г, плотная ангора с кашемиром, мягкая и тёплая.\n\nПодходит и с хиджабом, и без — идеальна для зимы.\n\nЦена 150 000 сум.\n\nВыберите цвет, чтобы увидеть фото.",
+      "details_en": "❄️ Angora balaclava — keeps both head and neck warm.\n\n300 g, thick cashmere angora, soft and warm.\n\nFits with or without a hijab — perfect for winter.\n\nPrice 150,000 UZS.\n\nPick a colour to see its photo.",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "150 000 so‘m",
+      "price_ru": "150 000 сум",
+      "price_en": "150,000 UZS",
+      "price_note": "",
+      "price_note_ru": "",
+      "price_note_en": "",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 150000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "",
+      "badge_ru": "",
+      "badge_en": "",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "shapka",
+      "ig_video": "",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Krem — balaklava",
+          "name_ru": "Кремовый — балаклава",
+          "name_en": "Cream — balaclava",
+          "images": [
+            "images/balaklava-3123.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qora — balaklava",
+          "name_ru": "Чёрный — балаклава",
+          "name_en": "Black — balaclava",
+          "images": [
+            "images/balaklava-3124.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Och kulrang-bej — balaklava",
+          "name_ru": "Светло-серо-бежевый — балаклава",
+          "name_en": "Light grey-beige — balaclava",
+          "images": [
+            "images/balaklava-3125.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "To‘q jigarrang — balaklava",
+          "name_ru": "Тёмно-коричневый — балаклава",
+          "name_en": "Dark brown — balaclava",
+          "images": [
+            "images/balaklava-3126.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Jigarrang — balaklava",
+          "name_ru": "Коричневый — балаклава",
+          "name_en": "Brown — balaclava",
+          "images": [
+            "images/balaklava-3127.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Bej — balaklava",
+          "name_ru": "Бежевый — балаклава",
+          "name_en": "Beige — balaclava",
+          "images": [
+            "images/balaklava-3128.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Och bej — balaklava",
+          "name_ru": "Светло-бежевый — балаклава",
+          "name_en": "Light beige — balaclava",
+          "images": [
+            "images/balaklava-3129.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Bordo — balaklava",
+          "name_ru": "Бордовый — балаклава",
+          "name_en": "Burgundy — balaclava",
+          "images": [
+            "images/balaklava-3130.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Kulrang — balaklava",
+          "name_ru": "Серый — балаклава",
+          "name_en": "Grey — balaclava",
+          "images": [
+            "images/balaklava-3131.jpg",
+            "images/balaklava-3132.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Kulrang-jigarrang — balaklava",
+          "name_ru": "Серо-коричневый — балаклава",
+          "name_en": "Taupe — balaclava",
+          "images": [
+            "images/balaklava-3133.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
+    },
+    {
+      "name": "Monogramma naqshli sharf",
+      "name_ru": "Шарф с монограммой",
+      "name_en": "Monogram Scarf",
+      "images": [],
+      "cover": "images/monogramma-sharf-3108.jpg",
+      "size": "Qalin, 420 g",
+      "size_ru": "Плотный, 420 г",
+      "size_en": "Thick, 420 g",
+      "material": "Kashemir va angora to‘qimasi, qo‘l ishi",
+      "material_ru": "Кашемир и ангора, ручная работа",
+      "material_en": "Cashmere and angora weave, handmade",
+      "color": "5 xil rang",
+      "color_ru": "5 цветов",
+      "color_en": "5 colours",
+      "description": "Monogramma naqshli sharf — qalin, 420 g, kashemir va angora to‘qimasi, qo‘l ishi. Narxi 250 000 so‘m.",
+      "description_ru": "Шарф с монограммой — плотный, 420 г, кашемир и ангора, ручная работа. Цена 250 000 сум.",
+      "description_en": "Monogram scarf — thick, 420 g, cashmere and angora weave, handmade. Price 250,000 UZS.",
+      "details": "🧣 Monogramma naqshli sharf.\n\nQalin va issiq: 420 g, kashemir va angora to‘qimasi, qo‘l ishi.\n\nNarxi 250 000 so‘m.\n\nRangni tanlab, rasmini ko‘ring.",
+      "details_ru": "🧣 Шарф с монограммой.\n\nПлотный и тёплый: 420 г, кашемир и ангора, ручная работа.\n\nЦена 250 000 сум.\n\nВыберите цвет, чтобы увидеть фото.",
+      "details_en": "🧣 Monogram scarf.\n\nThick and warm: 420 g, cashmere and angora weave, handmade.\n\nPrice 250,000 UZS.\n\nPick a colour to see its photo.",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "250 000 so‘m",
+      "price_ru": "250 000 сум",
+      "price_en": "250,000 UZS",
+      "price_note": "",
+      "price_note_ru": "",
+      "price_note_en": "",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 250000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "",
+      "badge_ru": "",
+      "badge_en": "",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sharf, printli",
+      "ig_video": "",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Bordo — monogramma",
+          "name_ru": "Бордовый — монограмма",
+          "name_en": "Burgundy — monogram",
+          "images": [
+            "images/monogramma-sharf-3107.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Kulrang — monogramma",
+          "name_ru": "Серый — монограмма",
+          "name_en": "Grey — monogram",
+          "images": [
+            "images/monogramma-sharf-3108.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Pushti — monogramma",
+          "name_ru": "Розовый — монограмма",
+          "name_en": "Pink — monogram",
+          "images": [
+            "images/monogramma-sharf-3109.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Tuya rang — monogramma",
+          "name_ru": "Кэмел — монограмма",
+          "name_en": "Camel — monogram",
+          "images": [
+            "images/monogramma-sharf-3110.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Kulrang-havorang — monogramma",
+          "name_ru": "Серо-голубой — монограмма",
+          "name_en": "Grey-blue — monogram",
+          "images": [
+            "images/monogramma-sharf-3111.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
+    },
+    {
       "name": "Buket Pashmina",
       "name_ru": "Букет с пашминой",
       "name_en": "Pashmina Bouquet",
@@ -1952,6 +2238,16 @@
       "sold_week": 0,
       "variants": [
         {
+          "name": "Bej, logotip naqshli",
+          "name_ru": "Бежевый, с логотипом",
+          "name_en": "Beige, logo pattern",
+          "images": [
+            "images/angora-sharf-bej-logo.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
           "name": "Havorang, katakli",
           "name_ru": "Голубой, в клетку",
           "name_en": "Sky blue, check",
@@ -2115,7 +2411,8 @@
           "name_en": "Black",
           "hex": "#16181d",
           "images": [
-            "images/bir-tonli-sharf-3.jpg"
+            "images/bir-tonli-sharf-3.jpg",
+            "images/bir-tonli-sharf-qora-2.jpg"
           ],
           "sold_out": false,
           "card_hide": false
@@ -8747,7 +9044,7 @@
       "name_ru": "Шарфы кашка",
       "name_en": "Kashka scarves",
       "images": [],
-      "cover": "",
+      "cover": "images/kashka-7.jpg",
       "size": "70 × 170 sm",
       "size_ru": "70 × 170 см",
       "size_en": "70 × 170 cm",
@@ -8788,72 +9085,6 @@
       "promo_group": "kashka",
       "variants": [
         {
-          "name": "Jigarrang",
-          "name_ru": "Коричневый",
-          "name_en": "Brown",
-          "hex": "#6b3427",
-          "images": [
-            "images/kashka-1.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Terrakota",
-          "name_ru": "Терракотовый",
-          "name_en": "Terracotta",
-          "hex": "#8a4326",
-          "images": [
-            "images/kashka-2.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Leopard",
-          "name_ru": "Леопард",
-          "name_en": "Leopard",
-          "hex": "#a07a4a",
-          "images": [
-            "images/kashka-3.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Binafsha",
-          "name_ru": "Фиолетовый",
-          "name_en": "Purple",
-          "hex": "#772f71",
-          "images": [
-            "images/kashka-4.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Zaytun",
-          "name_ru": "Оливковый",
-          "name_en": "Olive",
-          "hex": "#80741a",
-          "images": [
-            "images/kashka-5.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "To‘q ko‘k",
-          "name_ru": "Тёмно-синий",
-          "name_en": "Navy",
-          "hex": "#141a33",
-          "images": [
-            "images/kashka-6.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
           "name": "Qora",
           "name_ru": "Чёрный",
           "name_en": "Black",
@@ -8865,6 +9096,72 @@
           "card_hide": false
         },
         {
+          "name": "Jigarrang",
+          "name_ru": "Коричневый",
+          "name_en": "Brown",
+          "hex": "#6b3427",
+          "images": [
+            "images/kashka-1.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "Terrakota",
+          "name_ru": "Терракотовый",
+          "name_en": "Terracotta",
+          "hex": "#8a4326",
+          "images": [
+            "images/kashka-2.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "Leopard",
+          "name_ru": "Леопард",
+          "name_en": "Leopard",
+          "hex": "#a07a4a",
+          "images": [
+            "images/kashka-3.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "Binafsha",
+          "name_ru": "Фиолетовый",
+          "name_en": "Purple",
+          "hex": "#772f71",
+          "images": [
+            "images/kashka-4.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "Zaytun",
+          "name_ru": "Оливковый",
+          "name_en": "Olive",
+          "hex": "#80741a",
+          "images": [
+            "images/kashka-5.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "To‘q ko‘k",
+          "name_ru": "Тёмно-синий",
+          "name_en": "Navy",
+          "hex": "#141a33",
+          "images": [
+            "images/kashka-6.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
           "name": "Kulrang",
           "name_ru": "Серый",
           "name_en": "Grey",
@@ -8872,8 +9169,8 @@
           "images": [
             "images/kashka-8.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Yalpiz",
@@ -8883,8 +9180,8 @@
           "images": [
             "images/kashka-9.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Xaki",
@@ -8894,8 +9191,8 @@
           "images": [
             "images/kashka-10.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Olcha",
@@ -8905,8 +9202,8 @@
           "images": [
             "images/kashka-11.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Bordo",
@@ -8916,8 +9213,8 @@
           "images": [
             "images/kashka-12.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Och yashil",
@@ -8927,8 +9224,8 @@
           "images": [
             "images/kashka-13.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Ko‘k",
@@ -8938,8 +9235,8 @@
           "images": [
             "images/kashka-14.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "To‘q yashil",
@@ -8949,8 +9246,8 @@
           "images": [
             "images/kashka-15.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         }
       ]
     },
