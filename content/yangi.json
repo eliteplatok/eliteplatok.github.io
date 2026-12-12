@@ -8346,7 +8346,8 @@
           "name_ru": "№1 Тёмно-серый с оливковым",
           "name_en": "№1 Dark grey-olive",
           "images": [
-            "images/jakkard-n1.jpg"
+            "images/jakkard-n1.jpg",
+            "images/jakkard-f3145.jpg"
           ],
           "sold_out": false,
           "card_hide": false
@@ -8356,7 +8357,8 @@
           "name_ru": "№2 Тёмно-синий с оливковым",
           "name_en": "№2 Navy-olive",
           "images": [
-            "images/jakkard-n2.jpg"
+            "images/jakkard-n2.jpg",
+            "images/jakkard-f3147.jpg"
           ],
           "sold_out": false,
           "card_hide": false
@@ -8366,7 +8368,8 @@
           "name_ru": "№3 Сине-оливковый пейсли",
           "name_en": "№3 Blue-olive paisley",
           "images": [
-            "images/jakkard-n3.jpg"
+            "images/jakkard-n3.jpg",
+            "images/jakkard-f3144.jpg"
           ],
           "sold_out": false,
           "card_hide": false
@@ -8386,7 +8389,8 @@
           "name_ru": "№5 Серебристо-лиловый",
           "name_en": "№5 Silver-lilac",
           "images": [
-            "images/jakkard-n5.jpg"
+            "images/jakkard-n5.jpg",
+            "images/jakkard-f3146.jpg"
           ],
           "sold_out": false,
           "card_hide": false
@@ -8436,7 +8440,8 @@
           "name_ru": "№10 Коричнево-золотистый пейсли",
           "name_en": "№10 Brown-gold paisley",
           "images": [
-            "images/jakkard-n10.jpg"
+            "images/jakkard-n10.jpg",
+            "images/jakkard-f3142.jpg"
           ],
           "sold_out": false,
           "card_hide": false
@@ -8466,7 +8471,8 @@
           "name_ru": "№13 Светлый розово-лиловый",
           "name_en": "№13 Light pink-lilac",
           "images": [
-            "images/jakkard-n13.jpg"
+            "images/jakkard-n13.jpg",
+            "images/jakkard-f3149.jpg"
           ],
           "sold_out": false,
           "card_hide": false
@@ -8486,7 +8492,8 @@
           "name_ru": "№15 Бордовый",
           "name_en": "№15 Burgundy",
           "images": [
-            "images/jakkard-n15.jpg"
+            "images/jakkard-n15.jpg",
+            "images/jakkard-f3148.jpg"
           ],
           "sold_out": false,
           "card_hide": false
@@ -8496,7 +8503,18 @@
           "name_ru": "№16 Тёмно-бордовый",
           "name_en": "№16 Dark burgundy",
           "images": [
-            "images/jakkard-n16.jpg"
+            "images/jakkard-n16.jpg",
+            "images/jakkard-f3141.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "№17 To‘q ko‘k hoshiyali, bej bodom naqshli",
+          "name_ru": "№17 Тёмно-синяя кайма, бежевый пейсли",
+          "name_en": "№17 Navy border, beige paisley",
+          "images": [
+            "images/jakkard-f3150.jpg"
           ],
           "sold_out": false,
           "card_hide": false
