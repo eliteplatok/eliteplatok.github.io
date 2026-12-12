@@ -1665,6 +1665,17 @@
           ],
           "sold_out": false,
           "card_hide": false
+        },
+        {
+          "name": "7-variant: pushti atirgullar, bordo bodom naqshli pashmina",
+          "name_ru": "Вариант 7: розовые розы, бордовая пашмина с пейсли",
+          "name_en": "Option 7: pink roses, burgundy paisley pashmina",
+          "images": [
+            "images/buket-pashmina-g1.jpg",
+            "images/buket-pashmina-g2.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
         }
       ]
     },
