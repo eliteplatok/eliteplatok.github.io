@@ -1542,6 +1542,246 @@
       ]
     },
     {
+      "name": "Manzarali naqshli sharf",
+      "name_ru": "Шарф с пейзажным узором",
+      "name_en": "Scenic Print Scarf",
+      "images": [],
+      "cover": "images/naqshli-sharf-3011.jpg",
+      "size": "",
+      "size_ru": "",
+      "size_en": "",
+      "material": "",
+      "material_ru": "",
+      "material_en": "",
+      "color": "8 xil: to‘q ko‘k, bej, jigarrang, oq, qora",
+      "color_ru": "8 видов: тёмно-синий, бежевый, коричневый, белый, чёрный",
+      "color_en": "8 kinds: navy, beige, brown, white, black",
+      "description": "Manzarali (o‘simlik va hayvon) naqshli, bahromali sharf — 8 xil rang. Narxini Telegramda bilib oling.",
+      "description_ru": "Шарф с бахромой и пейзажным узором (растения и животные) — 8 расцветок. Цену уточните в Telegram.",
+      "description_en": "Fringed scarf with a scenic plant-and-animal print — 8 colourways. Ask the price on Telegram.",
+      "details": "Manzarali (o‘simlik va hayvon) naqshli, bahromali sharf — 8 xil rang. Narxini Telegramda bilib oling.",
+      "details_ru": "Шарф с бахромой и пейзажным узором (растения и животные) — 8 расцветок. Цену уточните в Telegram.",
+      "details_en": "Fringed scarf with a scenic plant-and-animal print — 8 colourways. Ask the price on Telegram.",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "",
+      "price_ru": "",
+      "price_en": "",
+      "price_note": "Narxini Telegramda bilib oling: https://t.me/shahnoza_nodirovna",
+      "price_note_ru": "Цену уточните в Telegram: https://t.me/shahnoza_nodirovna",
+      "price_note_en": "Ask the price on Telegram: https://t.me/shahnoza_nodirovna",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 0,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "Yangi",
+      "badge_ru": "Новинка",
+      "badge_en": "New",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "",
+      "variants": [
+        {
+          "name": "To‘q ko‘k, oq fonda manzarali — naqshli sharf",
+          "name_ru": "Тёмно-синий на белом, пейзажный узор",
+          "name_en": "Navy on white, scenic print",
+          "images": [
+            "images/naqshli-sharf-3011.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Bej, oq gulli manzarali — naqshli sharf",
+          "name_ru": "Бежевый, белые цветы",
+          "name_en": "Beige, white floral scenic",
+          "images": [
+            "images/naqshli-sharf-3012.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Jigarrang-oq, gulli manzarali — naqshli sharf",
+          "name_ru": "Коричнево-белый, цветочный",
+          "name_en": "Brown-white, floral scenic",
+          "images": [
+            "images/naqshli-sharf-3013.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Oq-bej, manzarali — naqshli sharf",
+          "name_ru": "Бело-бежевый, пейзажный",
+          "name_en": "White-beige, scenic",
+          "images": [
+            "images/naqshli-sharf-3014.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Oq-qora, manzarali — naqshli sharf",
+          "name_ru": "Бело-чёрный, пейзажный",
+          "name_en": "White-black, scenic",
+          "images": [
+            "images/naqshli-sharf-3015.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qora-oq, manzarali — naqshli sharf",
+          "name_ru": "Чёрно-белый, пейзажный",
+          "name_en": "Black-white, scenic",
+          "images": [
+            "images/naqshli-sharf-3016.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Bej-qora, manzarali — naqshli sharf",
+          "name_ru": "Бежево-чёрный, пейзажный",
+          "name_en": "Beige-black, scenic",
+          "images": [
+            "images/naqshli-sharf-3017.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "To‘q ko‘k-bej, manzarali — naqshli sharf",
+          "name_ru": "Тёмно-синий с бежевым, пейзажный",
+          "name_en": "Navy-beige, scenic",
+          "images": [
+            "images/naqshli-sharf-3018.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
+    },
+    {
+      "name": "Katta tvil ro‘mollar",
+      "name_ru": "Большие платки твил",
+      "name_en": "Large Twill Headscarves",
+      "images": [],
+      "cover": "images/katta-romol-2939.jpg",
+      "size": "",
+      "size_ru": "",
+      "size_en": "",
+      "material": "",
+      "material_ru": "",
+      "material_en": "",
+      "color": "6 xil: kulrang, firuza, qora, katakli, ko‘k gulli, to‘q ko‘k atirgulli",
+      "color_ru": "6 видов: серый, бирюзовый, чёрный, клетка, синий цветочный, тёмно-синий с розами",
+      "color_en": "6 kinds: grey, turquoise, black, check, blue floral, navy roses",
+      "description": "Katta, keng yoyiladigan tvil ro‘mollar — 6 xil naqsh. Narxini Telegramda bilib oling.",
+      "description_ru": "Большие платки из твила — 6 узоров. Цену уточните в Telegram.",
+      "description_en": "Large twill headscarves — 6 prints. Ask the price on Telegram.",
+      "details": "Katta, keng yoyiladigan tvil ro‘mollar — 6 xil naqsh. Narxini Telegramda bilib oling.",
+      "details_ru": "Большие платки из твила — 6 узоров. Цену уточните в Telegram.",
+      "details_en": "Large twill headscarves — 6 prints. Ask the price on Telegram.",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "",
+      "price_ru": "",
+      "price_en": "",
+      "price_note": "Narxini Telegramda bilib oling: https://t.me/shahnoza_nodirovna",
+      "price_note_ru": "Цену уточните в Telegram: https://t.me/shahnoza_nodirovna",
+      "price_note_en": "Ask the price on Telegram: https://t.me/shahnoza_nodirovna",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 0,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "Yangi",
+      "badge_ru": "Новинка",
+      "badge_en": "New",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "",
+      "variants": [
+        {
+          "name": "Kulrang, harfli naqsh, qizil hoshiya — katta ro‘mol",
+          "name_ru": "Серый с буквенным узором, красная кайма",
+          "name_en": "Grey letter print, red border",
+          "images": [
+            "images/katta-romol-2939.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Firuza, oq yulduzchali — katta ro‘mol",
+          "name_ru": "Бирюзовый, белые звёздочки",
+          "name_en": "Turquoise, white stars",
+          "images": [
+            "images/katta-romol-2940.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qora, oq yulduzchali — katta ro‘mol",
+          "name_ru": "Чёрный, белые звёздочки",
+          "name_en": "Black, white stars",
+          "images": [
+            "images/katta-romol-2941.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qora-kulrang, sariq katakli — katta ro‘mol",
+          "name_ru": "Чёрно-серый в жёлтую клетку",
+          "name_en": "Black-grey, yellow check",
+          "images": [
+            "images/katta-romol-2942.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Ko‘k, mayda oq gulli — katta ro‘mol",
+          "name_ru": "Синий, мелкие белые цветы",
+          "name_en": "Blue, small white flowers",
+          "images": [
+            "images/katta-romol-2943.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "To‘q ko‘k, oq atirgulli — katta ro‘mol",
+          "name_ru": "Тёмно-синий, белые розы",
+          "name_en": "Navy, white roses",
+          "images": [
+            "images/katta-romol-2944.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
+    },
+    {
       "name": "Buket Pashmina",
       "name_ru": "Букет с пашминой",
       "name_en": "Pashmina Bouquet",
