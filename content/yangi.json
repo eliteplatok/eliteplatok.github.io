@@ -191,18 +191,6 @@
           "card_hide": false
         },
         {
-          "name": "Oq, sariq-kulrang mayda gulli, bodom hoshiyali",
-          "name_ru": "Белый, мелкий оранжево-серый цветочный узор, пейсли по краям",
-          "name_en": "White, small orange-grey floral, paisley border",
-          "images": [
-            "images/pashmina-t3118.jpg",
-            "images/pashmina-f8457.jpg",
-            "images/pashmina-oq-gulli.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
           "name": "Pushti-lila, mayda bodom naqshli — kashemir",
           "name_ru": "Розово-лиловый, мелкий пейсли — кашемир",
           "name_en": "Dusty pink-lilac, small paisley — cashmere",
@@ -458,6 +446,18 @@
           "sold_out": false,
           "card_hide": true,
           "on_order": true
+        },
+        {
+          "name": "Oq, sariq-kulrang mayda gulli, bodom hoshiyali",
+          "name_ru": "Белый, мелкий оранжево-серый цветочный узор, пейсли по краям",
+          "name_en": "White, small orange-grey floral, paisley border",
+          "images": [
+            "images/pashmina-t3118.jpg",
+            "images/pashmina-f8457.jpg",
+            "images/pashmina-oq-gulli.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Firuza-ko‘k, oltinrang bodom naqshli — kashemir",
