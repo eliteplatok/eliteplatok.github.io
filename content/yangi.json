@@ -1933,7 +1933,11 @@
             "images/pashmina-yurak-bordo-yashil-kinder.jpg",
             "images/yurak-boks-1.jpg",
             "images/yurak-boks-2.jpg"
-          ]
+          ],
+          "price": "430 000 so‘m",
+          "price_ru": "430 000 сум",
+          "price_en": "430,000 UZS",
+          "price_number": 430000
         },
         {
           "name": "Pashmina yurak boks — bordo va to‘q yashil",
@@ -1982,25 +1986,25 @@
       "color": "",
       "color_ru": "",
       "color_en": "",
-      "description": "Yurak boks — yurakcha qutida 2 ta katta pashmina ro‘mol va katta Kinder, lenta bilan bezatilgan. Narxi 330 000 so‘m.",
-      "description_ru": "Бокс «Сердце» — 2 большие пашмины и большой Kinder в коробке-сердце, с лентой. Цена 330 000 сум.",
-      "description_en": "Heart Box — 2 large pashmina scarves and a big Kinder in a heart box, with a ribbon. Price 330,000 UZS.",
-      "details": "💝 Yurak boks — tayyor sovg‘a.\n\nYurakcha qutiga 2 ta katta pashmina ro‘mol joylanadi, ustiga katta Kinder qo‘yilib, lenta bilan bezatiladi.\n\nNarxi 330 000 so‘m.",
-      "details_ru": "💝 Бокс «Сердце» — готовый подарок.\n\nВ коробку-сердце укладываем 2 большие пашмины, сверху шоколад и лента.\n\nЦена 330 000 сум.",
-      "details_en": "💝 Heart Box — a ready gift.\n\n2 large pashmina scarves in a heart box, topped with chocolate and a ribbon.\n\nPrice 330,000 UZS.",
+      "description": "Yurak boks — yurakcha qutida ro‘mol yoki pashmina va katta Kinder, lenta bilan. Narxlar: 4 ta ro‘mol + Kinder — 230 000; 1 ta pashmina + Kinder — 280 000; 5 ta ro‘mol + Kinder — 330 000; 2 ta katta pashmina + Kinder — 430 000 so‘m.",
+      "description_ru": "Бокс «Сердце» — платки или пашмина и большой Kinder в коробке-сердце, с лентой. Цены: 4 платка + Kinder — 230 000; 1 пашмина + Kinder — 280 000; 5 платков + Kinder — 330 000; 2 большие пашмины + Kinder — 430 000 сум.",
+      "description_en": "Heart Box — scarves or pashmina with a big Kinder in a heart box, with a ribbon. Prices: 4 scarves + Kinder — 230,000; 1 pashmina + Kinder — 280,000; 5 scarves + Kinder — 330,000; 2 large pashminas + Kinder — 430,000 UZS.",
+      "details": "💝 Yurak boks — tayyor sovg‘a.\n\n• 4 ta ro‘mol + Kinder — 230 000 so‘m\n• 1 ta pashmina + Kinder — 280 000 so‘m\n• 5 ta ro‘mol + Kinder — 330 000 so‘m\n• 2 ta katta pashmina + Kinder — 430 000 so‘m\n\nHammasi yurakcha qutida, lenta bilan bezatiladi.",
+      "details_ru": "💝 Бокс «Сердце» — готовый подарок.\n\n• 4 платка + Kinder — 230 000 сум\n• 1 пашмина + Kinder — 280 000 сум\n• 5 платков + Kinder — 330 000 сум\n• 2 большие пашмины + Kinder — 430 000 сум\n\nВсё в коробке-сердце с лентой.",
+      "details_en": "💝 Heart Box — a ready gift.\n\n• 4 scarves + Kinder — 230,000 UZS\n• 1 pashmina + Kinder — 280,000 UZS\n• 5 scarves + Kinder — 330,000 UZS\n• 2 large pashminas + Kinder — 430,000 UZS\n\nAll in a heart box with a ribbon.",
       "care": "",
       "care_ru": "",
       "care_en": "",
-      "price": "330 000 so‘m",
-      "price_ru": "330 000 сум",
-      "price_en": "330,000 UZS",
+      "price": "230 000 so‘mdan",
+      "price_ru": "от 230 000 сум",
+      "price_en": "from 230,000 UZS",
       "price_note": "",
       "price_note_ru": "",
       "price_note_en": "",
       "old_price": "",
       "old_price_ru": "",
       "old_price_en": "",
-      "price_number": 330000,
+      "price_number": 230000,
       "price_usd": 0,
       "promo3": false,
       "promo_qty": 0,
@@ -2017,7 +2021,32 @@
       "ig_video": "https://www.instagram.com/reel/Dg20MQaoZo4/",
       "sold_week": 0,
       "variants": [
-
+        {
+          "name": "Yurak boks — 5 ta premium ro‘mol + Kinder",
+          "name_ru": "Сердце — 5 премиальных платков + Kinder",
+          "name_en": "Heart box — 5 premium scarves + Kinder",
+          "images": [
+            "images/yurak-boks-3.jpg"
+          ],
+          "price": "330 000 so‘m",
+          "price_ru": "330 000 сум",
+          "price_en": "330,000 UZS",
+          "price_number": 330000
+        },
+        {
+          "name": "Yurak boks — 2 ta katta pashmina + Kinder",
+          "name_ru": "Сердце — 2 большие пашмины + Kinder",
+          "name_en": "Heart box — 2 large pashminas + Kinder",
+          "images": [
+            "images/pashmina-yurak-bordo-yashil-kinder.jpg",
+            "images/yurak-boks-1.jpg",
+            "images/yurak-boks-2.jpg"
+          ],
+          "price": "430 000 so‘m",
+          "price_ru": "430 000 сум",
+          "price_en": "430,000 UZS",
+          "price_number": 430000
+        }
       ]
     },
     {
