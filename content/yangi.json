@@ -1902,9 +1902,9 @@
       "color": "",
       "color_ru": "",
       "color_en": "",
-      "description": "Pashmina yurak nabor — yurakcha qutida ikkita pashmina ro‘mol, atirgul va lenta bilan. Narxi 330 000 so‘m.",
-      "description_ru": "Набор «Сердце» — две пашмины в коробке-сердце, с розой и лентой. Цена 330 000 сум.",
-      "description_en": "Pashmina Heart Set — two pashmina scarves in a heart box, with a rose and a ribbon. Price 330,000 UZS.",
+      "description": "Pashmina yurak boks — yurakcha qutida 2 ta katta pashmina ro‘mol, atirgul yoki Kinder va lenta bilan. Pashmina juftligini o‘zingiz tanlaysiz. Narxi 330 000 so‘m.",
+      "description_ru": "Набор «Сердце» — две большие пашмины в коробке-сердце, с розой или Kinder и лентой. Пару пашмин выбираете сами. Цена 330 000 сум.",
+      "description_en": "Pashmina Heart Set — two large pashmina scarves in a heart box, with a rose or Kinder and a ribbon. You choose the pair. Price 330,000 UZS.",
       "details": "💝 Pashmina yurak nabor — sevganlaringiz uchun tayyor sovg‘a.\n\nYurakcha qutiga ikkita pashmina ro‘mol joylanadi, atirgul va lenta bilan bezatiladi.\n\nNarxi 330 000 so‘m.",
       "details_ru": "💝 Набор «Сердце» — готовый подарок для любимых.\n\nВ коробку-сердце укладываем две пашмины и украшаем розой и лентой.\n\nЦена 330 000 сум.",
       "details_en": "💝 Pashmina Heart Set — a ready gift for your loved ones.\n\nTwo pashmina scarves are placed in a heart box and finished with a rose and a ribbon.\n\nPrice 330,000 UZS.",
@@ -1937,7 +1937,52 @@
       "ig_video": "https://www.instagram.com/reel/Dg1zqs5MW4j/",
       "sold_week": 0,
       "variants": [
-
+        {
+          "name": "Pashmina yurak boks — to‘q ko‘k va havorang, atirgul bilan",
+          "name_ru": "Сердце с пашминой — тёмно-синий и голубой, с розой",
+          "name_en": "Pashmina heart box — navy and light blue, with a rose",
+          "images": [
+            "images/pashmina-yurak-kok-havorang.jpg",
+            "images/pashmina-yurak-kok-havorang-gul.jpg",
+            "images/pashmina-yurak-1.jpg",
+            "images/pashmina-yurak-2.jpg"
+          ]
+        },
+        {
+          "name": "Pashmina yurak boks — bordo va to‘q yashil, Kinder bilan",
+          "name_ru": "Сердце с пашминой — бордо и тёмно-зелёный, с Kinder",
+          "name_en": "Pashmina heart box — burgundy and dark green, with Kinder",
+          "images": [
+            "images/pashmina-yurak-bordo-yashil-kinder.jpg",
+            "images/yurak-boks-1.jpg",
+            "images/yurak-boks-2.jpg"
+          ]
+        },
+        {
+          "name": "Pashmina yurak boks — bordo va to‘q yashil",
+          "name_ru": "Сердце с пашминой — бордо и тёмно-зелёный",
+          "name_en": "Pashmina heart box — burgundy and dark green",
+          "images": [
+            "images/pashmina-yurak-bordo-yashil.jpg"
+          ]
+        },
+        {
+          "name": "Pashmina yurak boks — bej-kulrang, oq atirgul bilan",
+          "name_ru": "Сердце с пашминой — бежево-серый, с белой розой",
+          "name_en": "Pashmina heart box — beige grey, with a white rose",
+          "images": [
+            "images/pashmina-yurak-bej-kulrang.jpg"
+          ]
+        },
+        {
+          "name": "Pashmina yurak boks — bordo va to‘q kulrang",
+          "name_ru": "Сердце с пашминой — бордо и тёмно-серый",
+          "name_en": "Pashmina heart box — burgundy and charcoal",
+          "images": [
+            "images/pashmina-yurak-bordo-kulrang.jpg",
+            "images/pashmina-yurak-ikki-xil.jpg"
+          ]
+        }
       ]
     },
     {
@@ -1945,11 +1990,11 @@
       "name_ru": "Бокс «Сердце»",
       "name_en": "Heart Box",
       "images": [
-        "images/yurak-boks-3.jpg",
         "images/yurak-boks-1.jpg",
-        "images/yurak-boks-2.jpg"
+        "images/yurak-boks-2.jpg",
+        "images/pashmina-yurak-bordo-yashil-kinder.jpg"
       ],
-      "cover": "images/yurak-boks-3.jpg",
+      "cover": "images/yurak-boks-1.jpg",
       "size": "",
       "size_ru": "",
       "size_en": "",
@@ -1959,12 +2004,12 @@
       "color": "",
       "color_ru": "",
       "color_en": "",
-      "description": "Yurak boks — yurakcha qutida 5 ta premium tvil ro‘mol va shokolad, lenta bilan bezatilgan. Narxi 330 000 so‘m.",
-      "description_ru": "Бокс «Сердце» — 5 премиальных платков из твила и шоколад в коробке-сердце, с лентой. Цена 330 000 сум.",
-      "description_en": "Heart Box — 5 premium twill scarves and chocolate in a heart box, tied with a ribbon. Price 330,000 UZS.",
-      "details": "💝 Yurak boks — tayyor sovg‘a.\n\nYurakcha qutiga 5 ta premium tvil ro‘mol joylanadi, ustiga shokolad qo‘yilib, lenta bilan bezatiladi.\n\nNarxi 330 000 so‘m.",
-      "details_ru": "💝 Бокс «Сердце» — готовый подарок.\n\nВ коробку-сердце укладываем 5 премиальных платков из твила, сверху шоколад и лента.\n\nЦена 330 000 сум.",
-      "details_en": "💝 Heart Box — a ready gift.\n\n5 premium twill scarves in a heart box, topped with chocolate and a ribbon.\n\nPrice 330,000 UZS.",
+      "description": "Yurak boks — yurakcha qutida 2 ta katta pashmina ro‘mol va katta Kinder, lenta bilan bezatilgan. Narxi 330 000 so‘m.",
+      "description_ru": "Бокс «Сердце» — 2 большие пашмины и большой Kinder в коробке-сердце, с лентой. Цена 330 000 сум.",
+      "description_en": "Heart Box — 2 large pashmina scarves and a big Kinder in a heart box, with a ribbon. Price 330,000 UZS.",
+      "details": "💝 Yurak boks — tayyor sovg‘a.\n\nYurakcha qutiga 2 ta katta pashmina ro‘mol joylanadi, ustiga katta Kinder qo‘yilib, lenta bilan bezatiladi.\n\nNarxi 330 000 so‘m.",
+      "details_ru": "💝 Бокс «Сердце» — готовый подарок.\n\nВ коробку-сердце укладываем 2 большие пашмины, сверху шоколад и лента.\n\nЦена 330 000 сум.",
+      "details_en": "💝 Heart Box — a ready gift.\n\n2 large pashmina scarves in a heart box, topped with chocolate and a ribbon.\n\nPrice 330,000 UZS.",
       "care": "",
       "care_ru": "",
       "care_en": "",
