@@ -26,9 +26,9 @@
       "material": "Angora va kashemir (Hindiston, Kashmir)",
       "material_ru": "Ангора и кашемир (Индия, Кашмир)",
       "material_en": "Angora and cashmere (Kashmir, India)",
-      "color": "33 xil rang (13 tasi kashemir): qizil, bordo, pushti, pushti-lila, jigarrang, kulrang-jigarrang, to‘q bordo, qora, qora-jigarrang, qora-kulrang, kulrang, och kulrang, xantal, xantal-jigarrang, bej-shaftoli, kumushrang, to‘q yashil, zaytun-yashil, zaytun-jigarrang, terrakota, firuza, ko‘k, havorang, oq",
-      "color_ru": "33 цветов (13 — кашемир): красный, бордовый, розовый, розово-лиловый, коричневый, серо-коричневый, тёмно-бордовый, чёрный, чёрно-коричневый, чёрно-серый, серый, светло-серый, горчичный, горчично-коричневый, бежево-персиковый, серебристый, тёмно-зелёный, оливково-зелёный, оливково-коричневый, терракотовый, бирюзовый, синий, голубой, белый",
-      "color_en": "33 colours (13 cashmere): red, burgundy, pink, pink-lilac, brown, grey-brown, dark burgundy, black, black-brown, black-grey, grey, light grey, mustard, mustard-brown, beige-peach, silver, dark green, olive green, olive-brown, terracotta, teal, blue, sky blue, white",
+      "color": "45 xil rang (15 tasi yangi kelgan, 13 tasi kashemir): qizil, bordo, pushti, pushti-lila, jigarrang, kulrang-jigarrang, to‘q bordo, qora, qora-jigarrang, qora-kulrang, kulrang, och kulrang, xantal, xantal-jigarrang, bej-shaftoli, kumushrang, to‘q yashil, zaytun-yashil, zaytun-jigarrang, terrakota, firuza, ko‘k, havorang, oq",
+      "color_ru": "45 цветов (15 новинок, 13 — кашемир): красный, бордовый, розовый, розово-лиловый, коричневый, серо-коричневый, тёмно-бордовый, чёрный, чёрно-коричневый, чёрно-серый, серый, светло-серый, горчичный, горчично-коричневый, бежево-персиковый, серебристый, тёмно-зелёный, оливково-зелёный, оливково-коричневый, терракотовый, бирюзовый, синий, голубой, белый",
+      "color_en": "45 colours (15 new arrivals, 13 cashmere): red, burgundy, pink, pink-lilac, brown, grey-brown, dark burgundy, black, black-brown, black-grey, grey, light grey, mustard, mustard-brown, beige-peach, silver, dark green, olive green, olive-brown, terracotta, teal, blue, sky blue, white",
       "description": "−50% chegirma! Pashmina 300 000 emas, 150 000 so‘m. Ikki xil: haqiqiy angora — qalin, 320 g; kashemir — yengilroq, 300 g. Ikkalasi ham 180 sm.",
       "description_ru": "Скидка −50%! Пашмина за 150 000 вместо 300 000 сум. Два вида: натуральная ангора — плотная, 320 г; кашемир — легче, 300 г. Обе 180 см.",
       "description_en": "50% off! Pashmina for 150,000 instead of 300,000 UZS. Two kinds: genuine angora — thick, 320 g; cashmere — lighter, 300 g. Both 180 cm.",
@@ -64,6 +64,144 @@
       "ig_video": "https://www.instagram.com/reel/Dg1xDTqMVAn/",
       "sold_week": 50,
       "variants": [
+        {
+          "name": "Bordo-qizil, oltinrang popukli — yangi",
+          "name_ru": "Бордово-красный, золотистая бахрома — новинка",
+          "name_en": "Burgundy red, golden fringe — new",
+          "images": [
+            "images/pashmina-n3255.jpg"
+          ]
+        },
+        {
+          "name": "Qizil-to‘q sariq, oltinrang popukli — yangi",
+          "name_ru": "Красно-оранжевый, золотистая бахрома — новинка",
+          "name_en": "Red-orange, golden fringe — new",
+          "images": [
+            "images/pashmina-n3256.jpg"
+          ]
+        },
+        {
+          "name": "Havorang, rangli medalyon naqshli — yangi",
+          "name_ru": "Голубой, цветные медальоны — новинка",
+          "name_en": "Light blue, coloured medallions — new",
+          "images": [
+            "images/pashmina-n3247.jpg",
+            "images/pashmina-n3247-yoyilgan.jpg"
+          ]
+        },
+        {
+          "name": "Firuza-kulrang, rangli medalyon naqshli — yangi",
+          "name_ru": "Бирюзово-серый, цветные медальоны — новинка",
+          "name_en": "Teal grey, coloured medallions — new",
+          "images": [
+            "images/pashmina-n3249.jpg",
+            "images/pashmina-n3249-yoyilgan.jpg"
+          ]
+        },
+        {
+          "name": "To‘q ko‘k-lila, rangli medalyon naqshli — yangi",
+          "name_ru": "Тёмно-синий с лиловым, цветные медальоны — новинка",
+          "name_en": "Navy lilac, coloured medallions — new",
+          "images": [
+            "images/pashmina-n3248.jpg",
+            "images/pashmina-n3248-yoyilgan.jpg"
+          ]
+        },
+        {
+          "name": "Qora, rangli medalyon naqshli — yangi",
+          "name_ru": "Чёрный, цветные медальоны — новинка",
+          "name_en": "Black, coloured medallions — new",
+          "images": [
+            "images/pashmina-n3246.jpg",
+            "images/pashmina-n3246-yoyilgan.jpg"
+          ]
+        },
+        {
+          "name": "Kulrang-oq, medalyon naqshli, oq popukli — yangi",
+          "name_ru": "Серо-белый, медальоны, белая бахрома — новинка",
+          "name_en": "Grey white, medallions, white fringe — new",
+          "images": [
+            "images/pashmina-n3250.jpg",
+            "images/pashmina-n3250-yoyilgan.jpg"
+          ]
+        },
+        {
+          "name": "Jigarrang-bordo, rangli naqshli — yangi",
+          "name_ru": "Коричнево-бордовый, цветной узор — новинка",
+          "name_en": "Brown burgundy, coloured pattern — new",
+          "images": [
+            "images/pashmina-n3253.jpg",
+            "images/pashmina-n3253-yoyilgan.jpg"
+          ]
+        },
+        {
+          "name": "Och pushti, rangli naqshli, krem popukli — yangi",
+          "name_ru": "Светло-розовый, цветной узор, кремовая бахрома — новинка",
+          "name_en": "Light pink, coloured pattern, cream fringe — new",
+          "images": [
+            "images/pashmina-n3251.jpg",
+            "images/pashmina-n3251-yoyilgan.jpg"
+          ]
+        },
+        {
+          "name": "Pushti-lila, rangli bodom naqshli — yangi",
+          "name_ru": "Розово-лиловый, цветной пейсли — новинка",
+          "name_en": "Pink lilac, coloured paisley — new",
+          "images": [
+            "images/pashmina-n3254.jpg",
+            "images/pashmina-n3254-yoyilgan.jpg"
+          ]
+        },
+        {
+          "name": "Pushti-kulrang, rangli bodom naqshli, kulrang popukli — yangi",
+          "name_ru": "Розово-серый, цветной пейсли, серая бахрома — новинка",
+          "name_en": "Pink grey, coloured paisley, grey fringe — new",
+          "images": [
+            "images/pashmina-n3259.jpg"
+          ]
+        },
+        {
+          "name": "Ko‘k-binafsha, rangli naqshli — yangi",
+          "name_ru": "Сине-фиолетовый, цветной узор — новинка",
+          "name_en": "Blue violet, coloured pattern — new",
+          "images": [
+            "images/pashmina-n3260.jpg",
+            "images/pashmina-n3260-yoyilgan.jpg"
+          ]
+        },
+        {
+          "name": "Firuza-ko‘k, bodom naqshli, firuza popukli — yangi",
+          "name_ru": "Бирюзово-синий, пейсли, бирюзовая бахрома — новинка",
+          "name_en": "Turquoise blue, paisley, turquoise fringe — new",
+          "images": [
+            "images/pashmina-n3252.jpg"
+          ]
+        },
+        {
+          "name": "Bej-zaytun, bodom naqshli, oltinrang popukli — yangi",
+          "name_ru": "Беж-оливковый, пейсли, золотистая бахрома — новинка",
+          "name_en": "Beige olive, paisley, golden fringe — new",
+          "images": [
+            "images/pashmina-n3257.jpg"
+          ]
+        },
+        {
+          "name": "Qora-oq, mayda naqshli, kulrang hoshiyali — yangi",
+          "name_ru": "Чёрно-белый, мелкий узор, серая кайма — новинка",
+          "name_en": "Black white, small pattern, grey border — new",
+          "images": [
+            "images/pashmina-n3245.jpg"
+          ]
+        },
+        {
+          "name": "Bordo-qizil, bodom va gulli — kashemir",
+          "name_ru": "Бордово-красный, пейсли и цветы — кашемир",
+          "name_en": "Burgundy red, paisley and flowers — cashmere",
+          "images": [
+            "images/pashmina-f8492.jpg",
+            "images/pashmina-f8463.jpg"
+          ]
+        },
         {
           "name": "Qora-jigarrang, zang rang bodom hoshiyali — kashemir",
           "name_ru": "Чёрно-коричневый, ржавая кайма пейсли — кашемир",
@@ -353,18 +491,6 @@
             "images/pashmina-f8477.jpg"
           ],
           "stock": 1
-        },
-        {
-          "name": "Bordo-qizil, bodom va gulli — kashemir · ZAKAZ: oldindan to‘lov, 4–7 kunda",
-          "name_ru": "Бордово-красный, пейсли с цветами — кашемир · ПОД ЗАКАЗ: предоплата, 4–7 дней",
-          "name_en": "Burgundy-red, paisley and flowers — cashmere · TO ORDER: prepaid, 4–7 days",
-          "images": [
-            "images/pashmina-f8492.jpg",
-            "images/pashmina-f8463.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": true,
-          "on_order": true
         },
         {
           "name": "Qora, kulrang bodom naqshli",
@@ -2046,6 +2172,416 @@
           "price_ru": "430 000 сум",
           "price_en": "430,000 UZS",
           "price_number": 430000
+        }
+      ]
+    },
+    {
+      "name": "Angora Oduvanchik sharf",
+      "name_ru": "Шарф из ангоры «Одуванчик»",
+      "name_en": "Angora Dandelion Scarf",
+      "images": [
+
+      ],
+      "cover": "images/angora-oduvanchik-3230.jpg",
+      "size": "70×180 sm",
+      "size_ru": "70×180 см",
+      "size_en": "70×180 cm",
+      "material": "Angora",
+      "material_ru": "Ангора",
+      "material_en": "Angora",
+      "color": "6 xil rang — qoqio‘t (oduvanchik) naqshli",
+      "color_ru": "6 цв. — с узором одуванчиков",
+      "color_en": "6 colours — with a dandelion pattern",
+      "description": "Angora Oduvanchik sharf — yumshoq va issiq angora sharf, qoqio‘t (oduvanchik) naqshli. O‘lchami 70×180 sm. Narxi 150 000 so‘m.",
+      "description_ru": "Шарф из ангоры «Одуванчик» — мягкий и тёплый шарф из ангоры, с узором одуванчиков. Размер 70×180 см. Цена 150 000 сум.",
+      "description_en": "Angora Dandelion Scarf — a soft, warm angora scarf, with a dandelion pattern. Size 70×180 cm. Price 150,000 UZS.",
+      "details": "🧣 Angora Oduvanchik sharf\n\nYumshoq va issiq angora, qoqio‘t (oduvanchik) naqshli.\nO‘lchami: 70×180 sm.\n\nNarxi 150 000 so‘m.\n\n6 xil rang bor. Rangni tanlab, rasmini ko‘ring.",
+      "details_ru": "🧣 Шарф из ангоры «Одуванчик»\n\nМягкая и тёплая ангора, с узором одуванчиков.\nРазмер: 70×180 см.\n\nЦена 150 000 сум.\n\n6 цв. Выберите цвет, чтобы увидеть фото.",
+      "details_en": "🧣 Angora Dandelion Scarf\n\nSoft, warm angora, with a dandelion pattern.\nSize: 70×180 cm.\n\nPrice 150,000 UZS.\n\n6 colours. Pick a colour to see its photo.",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "150 000 so‘m",
+      "price_ru": "150 000 сум",
+      "price_en": "150,000 UZS",
+      "price_note": "Yangi",
+      "price_note_ru": "Новинка",
+      "price_note_en": "New",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 150000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "Yangi",
+      "badge_ru": "Новинка",
+      "badge_en": "New",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sharf",
+      "ig_video": "",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Kulrang — oduvanchik",
+          "name_ru": "Серый — одуванчик",
+          "name_en": "Grey — dandelion",
+          "images": [
+            "images/angora-oduvanchik-3230.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qora — oduvanchik",
+          "name_ru": "Чёрный — одуванчик",
+          "name_en": "Black — dandelion",
+          "images": [
+            "images/angora-oduvanchik-3231.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Pushti — oduvanchik",
+          "name_ru": "Розовый — одуванчик",
+          "name_en": "Pink — dandelion",
+          "images": [
+            "images/angora-oduvanchik-3232.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Jigarrang — oduvanchik",
+          "name_ru": "Коричневый — одуванчик",
+          "name_en": "Brown — dandelion",
+          "images": [
+            "images/angora-oduvanchik-3233.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Zaytun-yashil — oduvanchik",
+          "name_ru": "Оливково-зелёный — одуванчик",
+          "name_en": "Olive green — dandelion",
+          "images": [
+            "images/angora-oduvanchik-3234.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "To‘q ko‘k — oduvanchik",
+          "name_ru": "Тёмно-синий — одуванчик",
+          "name_en": "Navy — dandelion",
+          "images": [
+            "images/angora-oduvanchik-3235.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
+    },
+    {
+      "name": "Angora sharf, geometrik naqshli",
+      "name_ru": "Шарф из ангоры, геометрический узор",
+      "name_en": "Angora Scarf, Geometric Pattern",
+      "images": [
+
+      ],
+      "cover": "images/angora-geometrik-3236.jpg",
+      "size": "70×180 sm",
+      "size_ru": "70×180 см",
+      "size_en": "70×180 cm",
+      "material": "Angora",
+      "material_ru": "Ангора",
+      "material_en": "Angora",
+      "color": "3 xil rang — yirik geometrik naqshli, yo‘l-yo‘l hoshiyali",
+      "color_ru": "3 цв. — с крупным геометрическим узором и полосами",
+      "color_en": "3 colours — with a large geometric pattern and stripes",
+      "description": "Angora sharf, geometrik naqshli — yumshoq va issiq angora sharf, yirik geometrik naqshli, yo‘l-yo‘l hoshiyali. O‘lchami 70×180 sm. Narxi 150 000 so‘m.",
+      "description_ru": "Шарф из ангоры, геометрический узор — мягкий и тёплый шарф из ангоры, с крупным геометрическим узором и полосами. Размер 70×180 см. Цена 150 000 сум.",
+      "description_en": "Angora Scarf, Geometric Pattern — a soft, warm angora scarf, with a large geometric pattern and stripes. Size 70×180 cm. Price 150,000 UZS.",
+      "details": "🧣 Angora sharf, geometrik naqshli\n\nYumshoq va issiq angora, yirik geometrik naqshli, yo‘l-yo‘l hoshiyali.\nO‘lchami: 70×180 sm.\n\nNarxi 150 000 so‘m.\n\n3 xil rang bor. Rangni tanlab, rasmini ko‘ring.",
+      "details_ru": "🧣 Шарф из ангоры, геометрический узор\n\nМягкая и тёплая ангора, с крупным геометрическим узором и полосами.\nРазмер: 70×180 см.\n\nЦена 150 000 сум.\n\n3 цв. Выберите цвет, чтобы увидеть фото.",
+      "details_en": "🧣 Angora Scarf, Geometric Pattern\n\nSoft, warm angora, with a large geometric pattern and stripes.\nSize: 70×180 cm.\n\nPrice 150,000 UZS.\n\n3 colours. Pick a colour to see its photo.",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "150 000 so‘m",
+      "price_ru": "150 000 сум",
+      "price_en": "150,000 UZS",
+      "price_note": "Yangi",
+      "price_note_ru": "Новинка",
+      "price_note_en": "New",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 150000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "Yangi",
+      "badge_ru": "Новинка",
+      "badge_en": "New",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sharf",
+      "ig_video": "",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Kulrang-qora — geometrik",
+          "name_ru": "Серо-чёрный — геометрия",
+          "name_en": "Grey black — geometric",
+          "images": [
+            "images/angora-geometrik-3236.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Bej-jigarrang — geometrik",
+          "name_ru": "Беж-коричневый — геометрия",
+          "name_en": "Beige brown — geometric",
+          "images": [
+            "images/angora-geometrik-3237.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Jigarrang-kulrang — geometrik",
+          "name_ru": "Коричнево-серый — геометрия",
+          "name_en": "Brown grey — geometric",
+          "images": [
+            "images/angora-geometrik-3238.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
+    },
+    {
+      "name": "Angora sharf, gul-yulduzcha naqshli",
+      "name_ru": "Шарф из ангоры, узор цветы и звёзды",
+      "name_en": "Angora Scarf, Flower and Star Pattern",
+      "images": [
+
+      ],
+      "cover": "images/angora-gulli-3239.jpg",
+      "size": "70×180 sm",
+      "size_ru": "70×180 см",
+      "size_en": "70×180 cm",
+      "material": "Angora",
+      "material_ru": "Ангора",
+      "material_en": "Angora",
+      "color": "3 xil rang — mayda gul va yulduzcha naqshli",
+      "color_ru": "3 цв. — с мелким узором из цветов и звёзд",
+      "color_en": "3 colours — with a small flower and star pattern",
+      "description": "Angora sharf, gul-yulduzcha naqshli — yumshoq va issiq angora sharf, mayda gul va yulduzcha naqshli. O‘lchami 70×180 sm. Narxi 150 000 so‘m.",
+      "description_ru": "Шарф из ангоры, узор цветы и звёзды — мягкий и тёплый шарф из ангоры, с мелким узором из цветов и звёзд. Размер 70×180 см. Цена 150 000 сум.",
+      "description_en": "Angora Scarf, Flower and Star Pattern — a soft, warm angora scarf, with a small flower and star pattern. Size 70×180 cm. Price 150,000 UZS.",
+      "details": "🧣 Angora sharf, gul-yulduzcha naqshli\n\nYumshoq va issiq angora, mayda gul va yulduzcha naqshli.\nO‘lchami: 70×180 sm.\n\nNarxi 150 000 so‘m.\n\n3 xil rang bor. Rangni tanlab, rasmini ko‘ring.",
+      "details_ru": "🧣 Шарф из ангоры, узор цветы и звёзды\n\nМягкая и тёплая ангора, с мелким узором из цветов и звёзд.\nРазмер: 70×180 см.\n\nЦена 150 000 сум.\n\n3 цв. Выберите цвет, чтобы увидеть фото.",
+      "details_en": "🧣 Angora Scarf, Flower and Star Pattern\n\nSoft, warm angora, with a small flower and star pattern.\nSize: 70×180 cm.\n\nPrice 150,000 UZS.\n\n3 colours. Pick a colour to see its photo.",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "150 000 so‘m",
+      "price_ru": "150 000 сум",
+      "price_en": "150,000 UZS",
+      "price_note": "Yangi",
+      "price_note_ru": "Новинка",
+      "price_note_en": "New",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 150000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "Yangi",
+      "badge_ru": "Новинка",
+      "badge_en": "New",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sharf",
+      "ig_video": "",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Qizil — gul-yulduzcha",
+          "name_ru": "Красный — цветы и звёзды",
+          "name_en": "Red — flowers and stars",
+          "images": [
+            "images/angora-gulli-3239.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Bej — gul-yulduzcha",
+          "name_ru": "Бежевый — цветы и звёзды",
+          "name_en": "Beige — flowers and stars",
+          "images": [
+            "images/angora-gulli-3240.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "To‘q ko‘k — gul-yulduzcha",
+          "name_ru": "Тёмно-синий — цветы и звёзды",
+          "name_en": "Navy — flowers and stars",
+          "images": [
+            "images/angora-gulli-3241.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
+    },
+    {
+      "name": "Angora sharf, zanjir naqshli",
+      "name_ru": "Шарф из ангоры, узор-цепочка",
+      "name_en": "Angora Scarf, Chain Pattern",
+      "images": [
+
+      ],
+      "cover": "images/angora-zanjir-3243.jpg",
+      "size": "70×180 sm",
+      "size_ru": "70×180 см",
+      "size_en": "70×180 cm",
+      "material": "Angora",
+      "material_ru": "Ангора",
+      "material_en": "Angora",
+      "color": "1 xil rang — mayda zanjir naqshli",
+      "color_ru": "1 цв. — с мелким узором-цепочкой",
+      "color_en": "1 colours — with a small chain pattern",
+      "description": "Angora sharf, zanjir naqshli — yumshoq va issiq angora sharf, mayda zanjir naqshli. O‘lchami 70×180 sm. Narxi 150 000 so‘m.",
+      "description_ru": "Шарф из ангоры, узор-цепочка — мягкий и тёплый шарф из ангоры, с мелким узором-цепочкой. Размер 70×180 см. Цена 150 000 сум.",
+      "description_en": "Angora Scarf, Chain Pattern — a soft, warm angora scarf, with a small chain pattern. Size 70×180 cm. Price 150,000 UZS.",
+      "details": "🧣 Angora sharf, zanjir naqshli\n\nYumshoq va issiq angora, mayda zanjir naqshli.\nO‘lchami: 70×180 sm.\n\nNarxi 150 000 so‘m.",
+      "details_ru": "🧣 Шарф из ангоры, узор-цепочка\n\nМягкая и тёплая ангора, с мелким узором-цепочкой.\nРазмер: 70×180 см.\n\nЦена 150 000 сум.",
+      "details_en": "🧣 Angora Scarf, Chain Pattern\n\nSoft, warm angora, with a small chain pattern.\nSize: 70×180 cm.\n\nPrice 150,000 UZS.",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "150 000 so‘m",
+      "price_ru": "150 000 сум",
+      "price_en": "150,000 UZS",
+      "price_note": "Yangi",
+      "price_note_ru": "Новинка",
+      "price_note_en": "New",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 150000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "Yangi",
+      "badge_ru": "Новинка",
+      "badge_en": "New",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sharf",
+      "ig_video": "",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Qora — zanjir naqshli",
+          "name_ru": "Чёрный — узор-цепочка",
+          "name_en": "Black — chain pattern",
+          "images": [
+            "images/angora-zanjir-3243.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
+    },
+    {
+      "name": "Angora sharf, harfli naqshli",
+      "name_ru": "Шарф из ангоры, узор из букв",
+      "name_en": "Angora Scarf, Letter Pattern",
+      "images": [
+
+      ],
+      "cover": "images/angora-harfli-3244.jpg",
+      "size": "70×180 sm",
+      "size_ru": "70×180 см",
+      "size_en": "70×180 cm",
+      "material": "Angora",
+      "material_ru": "Ангора",
+      "material_en": "Angora",
+      "color": "1 xil rang — harfli naqshli, chetida yirik yozuv",
+      "color_ru": "1 цв. — с узором из букв и крупной надписью по краю",
+      "color_en": "1 colours — with a letter pattern and a large inscription at the edge",
+      "description": "Angora sharf, harfli naqshli — yumshoq va issiq angora sharf, harfli naqshli, chetida yirik yozuv. O‘lchami 70×180 sm. Narxi 150 000 so‘m.",
+      "description_ru": "Шарф из ангоры, узор из букв — мягкий и тёплый шарф из ангоры, с узором из букв и крупной надписью по краю. Размер 70×180 см. Цена 150 000 сум.",
+      "description_en": "Angora Scarf, Letter Pattern — a soft, warm angora scarf, with a letter pattern and a large inscription at the edge. Size 70×180 cm. Price 150,000 UZS.",
+      "details": "🧣 Angora sharf, harfli naqshli\n\nYumshoq va issiq angora, harfli naqshli, chetida yirik yozuv.\nO‘lchami: 70×180 sm.\n\nNarxi 150 000 so‘m.",
+      "details_ru": "🧣 Шарф из ангоры, узор из букв\n\nМягкая и тёплая ангора, с узором из букв и крупной надписью по краю.\nРазмер: 70×180 см.\n\nЦена 150 000 сум.",
+      "details_en": "🧣 Angora Scarf, Letter Pattern\n\nSoft, warm angora, with a letter pattern and a large inscription at the edge.\nSize: 70×180 cm.\n\nPrice 150,000 UZS.",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "150 000 so‘m",
+      "price_ru": "150 000 сум",
+      "price_en": "150,000 UZS",
+      "price_note": "Yangi",
+      "price_note_ru": "Новинка",
+      "price_note_en": "New",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 150000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "Yangi",
+      "badge_ru": "Новинка",
+      "badge_en": "New",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sharf",
+      "ig_video": "",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Qora — harfli naqsh",
+          "name_ru": "Чёрный — узор из букв",
+          "name_en": "Black — letter pattern",
+          "images": [
+            "images/angora-harfli-3244.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
         }
       ]
     },
