@@ -119,13 +119,12 @@
   html.min #yangi .card .ph{margin-bottom:0}
   html.min #yangi .card h3,html.min #yangi .card .meta,html.min #yangi .card .sw-mini,html.min #yangi .card .d,html.min #yangi .card .price,html.min #yangi .card .order,html.min #yangi .card .pconv,html.min #yangi .card .pnote,html.min #yangi .card .promo{display:none}
   @media (max-width:760px){.hero.mini .mini-ph{grid-template-columns:1fr}.hero.mini .mini-ph img.side{display:none}.hero.mini{height:86vh;min-height:0}.hero.mini .mini-txt{bottom:9%}.hero.mini .mini-txt img.mini-logo{width:90%;margin-bottom:22px}html.min #yangi{padding-top:36px}}
-  /* minimal mode, desktop: product photos stacked vertically (scroll), info stays sticky on the right; phones keep the swipe carousel */
+  /* minimal mode, desktop: product photos in a swipe carousel like the cards (arrows + dots), whole 3:4 photo fits the screen, gallery stays put while info scrolls */
   @media (min-width:1001px){
     html.min .pm-body{grid-template-columns:1.1fr 1fr;max-width:1400px}
-    html.min .pm-slides{display:block;overflow:visible;height:auto;min-height:0;scroll-snap-type:none}
-    html.min .pm-slides img{height:auto;aspect-ratio:3/4;display:block;margin:0 0 4px}
-    html.min .pm-gal .arr,html.min .pm-gal .dots,html.min .pm-thumbs,html.min .pm-gal .count{display:none}
-    html.min .pm-gal{background:none}
+    html.min .pm-gal{background:none;position:sticky;top:64px;align-self:start;width:min(100%,calc((100vh - 100px)*.75));justify-self:center}
+    html.min .pm-slides{height:calc(100vh - 100px);min-height:0}
+    html.min .pm-thumbs,html.min .pm-gal .count{display:none}
     html.min .allc{display:none}
   }
   /* performance: animations only run while their block is on screen */
