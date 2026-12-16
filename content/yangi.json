@@ -2769,15 +2769,15 @@
       "material": "",
       "material_ru": "",
       "material_en": "",
-      "color": "Sovg‘a sumkalari va qutilari (50 000), premium qutilar (100 000), bepul paket",
+      "color": "Sovg‘a sumkalari va qutilari (50 000), premium qutilar va yangi sumka+quti to‘plamlari (100 000), bepul paket",
       "color_ru": "Подарочные пакеты и коробки (50 000), премиум коробки (100 000), бесплатный пакет",
       "color_en": "Gift bags and boxes (50,000), premium boxes (100,000), free bag",
       "description": "Upakovka va karobkalar — ro‘molingizni chiroyli qadoqlab beramiz: sovg‘a sumkalari va qutilari 50 000, premium quti va sumka 100 000 so‘m, Elite Platok paketi bepul.",
       "description_ru": "Подарочная упаковка: пакеты и коробки 50 000, премиум коробка и пакет 100 000 сум, пакет Elite Platok — бесплатно.",
       "description_en": "Gift packaging: gift bags and boxes 50,000, premium box and bag 100,000 UZS, Elite Platok bag free.",
-      "details": "🎁 Ro‘molingizni sovg‘aga tayyorlab beramiz.\n\n• Sovg‘a sumkalari va qutilari (och sariq, jigarrang, rangli rasmli, limon-sariq, to‘q sariq) — 50 000 so‘m\n• Premium quti va sumka (sariq, pushti gulli, oq, qora, oq-qizil gulli, to‘q sariq) — 100 000 so‘m\n• Elite Platok paketi — bepul\n\nQadoqni tanlab, ro‘mol bilan birga buyurtma qiling.",
-      "details_ru": "🎁 Оформим ваш платок как подарок.\n\n• Подарочные пакеты и коробки (светло-жёлтый, коричневый, с цветным рисунком, лимонно-жёлтый, оранжевый) — 50 000 сум\n• Премиум коробка и пакет (жёлтая, розовая с цветами, белая, чёрная, бело-красная с цветами, оранжевая) — 100 000 сум\n• Пакет Elite Platok — бесплатно\n\nВыберите упаковку и закажите вместе с платком.",
-      "details_en": "🎁 We will wrap your scarf as a gift.\n\n• Gift bags and boxes (light yellow, brown, illustrated, lemon yellow, orange) — 50,000 UZS\n• Premium box and bag (yellow, pink floral, white, black, white-red floral, orange) — 100,000 UZS\n• Elite Platok bag — free\n\nPick a packaging and order it with your scarf.",
+      "details": "🎁 Ro‘molingizni sovg‘aga tayyorlab beramiz.\n\n• Sovg‘a sumkalari va qutilari (och sariq, jigarrang, rangli rasmli, limon-sariq, to‘q sariq) — 50 000 so‘m\n• Premium quti va sumka (sariq, pushti gulli, oq, qora, oq-qizil gulli, to‘q sariq) — 100 000 so‘m\n• Yangi: hujjat qutisi shaklidagi sumka va quti to‘plamlari — 9 xil dizayn (bordo, oq, qora, yashil, ko‘k, sariq…) — 100 000 so‘m\n• Elite Platok paketi — bepul\n\nQadoqni tanlab, ro‘mol bilan birga buyurtma qiling.",
+      "details_ru": "🎁 Оформим ваш платок как подарок.\n\n• Подарочные пакеты и коробки (светло-жёлтый, коричневый, с цветным рисунком, лимонно-жёлтый, оранжевый) — 50 000 сум\n• Премиум коробка и пакет (жёлтая, розовая с цветами, белая, чёрная, бело-красная с цветами, оранжевая) — 100 000 сум\n• Новинка: наборы пакет + плоская коробка — 9 дизайнов (бордовый, белый, чёрный, зелёный, синий, жёлтый…) — 100 000 сум\n• Пакет Elite Platok — бесплатно\n\nВыберите упаковку и закажите вместе с платком.",
+      "details_en": "🎁 We will wrap your scarf as a gift.\n\n• Gift bags and boxes (light yellow, brown, illustrated, lemon yellow, orange) — 50,000 UZS\n• Premium box and bag (yellow, pink floral, white, black, white-red floral, orange) — 100,000 UZS\n• New: bag + flat box sets — 9 designs (burgundy, white, black, green, blue, yellow…) — 100,000 UZS\n• Elite Platok bag — free\n\nPick a packaging and order it with your scarf.",
       "care": "",
       "care_ru": "",
       "care_en": "",
@@ -2876,6 +2876,132 @@
           "images": [
             "images/qadoq-tosariq-sumka-50000.jpg"
           ]
+        },
+        {
+          "name": "Bordo, oltinrang gul shoxli sumka va quti — 100 000",
+          "name_ru": "Бордовый, золотые ветки с цветами: пакет и коробка — 100 000",
+          "name_en": "Burgundy, golden blossom branches: bag and box — 100,000",
+          "images": [
+            "images/qadoq-dok-bordo-oltin-shox-100000.jpg"
+          ],
+          "price": "100 000 so‘m",
+          "price_ru": "100 000 сум",
+          "price_en": "100,000 UZS",
+          "price_number": 100000,
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Oq, qizil gulli sumka va quti — 100 000",
+          "name_ru": "Белый, красные цветы: пакет и коробка — 100 000",
+          "name_en": "White, red flowers: bag and box — 100,000",
+          "images": [
+            "images/qadoq-dok-oq-qizil-gulli-100000.jpg"
+          ],
+          "price": "100 000 so‘m",
+          "price_ru": "100 000 сум",
+          "price_en": "100,000 UZS",
+          "price_number": 100000,
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Oq, qizil gilos shoxli sumka va quti — 100 000",
+          "name_ru": "Белый, ветка красной вишни: пакет и коробка — 100 000",
+          "name_en": "White, red cherry blossom: bag and box — 100,000",
+          "images": [
+            "images/qadoq-dok-oq-gilos-100000.jpg"
+          ],
+          "price": "100 000 so‘m",
+          "price_ru": "100 000 сум",
+          "price_en": "100,000 UZS",
+          "price_number": 100000,
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Bordo, pushti gulli sumka va quti — 100 000",
+          "name_ru": "Бордовый, розовые цветы: пакет и коробка — 100 000",
+          "name_en": "Burgundy, pink flowers: bag and box — 100,000",
+          "images": [
+            "images/qadoq-dok-bordo-pushti-gulli-100000.jpg"
+          ],
+          "price": "100 000 so‘m",
+          "price_ru": "100 000 сум",
+          "price_en": "100,000 UZS",
+          "price_number": 100000,
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qora, pushti atirgulli sumka va quti — 100 000",
+          "name_ru": "Чёрный, розовые розы: пакет и коробка — 100 000",
+          "name_en": "Black, pink roses: bag and box — 100,000",
+          "images": [
+            "images/qadoq-dok-qora-atirgul-100000.jpg"
+          ],
+          "price": "100 000 so‘m",
+          "price_ru": "100 000 сум",
+          "price_en": "100,000 UZS",
+          "price_number": 100000,
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Yashil, oltinrang gul shoxli sumka va quti — 100 000",
+          "name_ru": "Зелёный, золотые ветки с цветами: пакет и коробка — 100 000",
+          "name_en": "Green, golden blossom branches: bag and box — 100,000",
+          "images": [
+            "images/qadoq-dok-yashil-oltin-shox-100000.jpg"
+          ],
+          "price": "100 000 so‘m",
+          "price_ru": "100 000 сум",
+          "price_en": "100,000 UZS",
+          "price_number": 100000,
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Ko‘k, bodom naqshli sumka va quti — 100 000",
+          "name_ru": "Синий, пейсли: пакет и коробка — 100 000",
+          "name_en": "Blue, paisley: bag and box — 100,000",
+          "images": [
+            "images/qadoq-dok-kok-bodom-100000.jpg"
+          ],
+          "price": "100 000 so‘m",
+          "price_ru": "100 000 сум",
+          "price_en": "100,000 UZS",
+          "price_number": 100000,
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Oq-oltinrang, kapalakli sumka va quti — 100 000",
+          "name_ru": "Бело-золотой, с бабочками: пакет и коробка — 100 000",
+          "name_en": "White and gold, butterflies: bag and box — 100,000",
+          "images": [
+            "images/qadoq-dok-oq-oltin-kapalak-100000.jpg"
+          ],
+          "price": "100 000 so‘m",
+          "price_ru": "100 000 сум",
+          "price_en": "100,000 UZS",
+          "price_number": 100000,
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Sariq-oltinrang gulli sumka va quti — 100 000",
+          "name_ru": "Жёлто-золотой, цветочный: пакет и коробка — 100 000",
+          "name_en": "Yellow and gold, floral: bag and box — 100,000",
+          "images": [
+            "images/qadoq-dok-sariq-oltin-gulli-100000.jpg"
+          ],
+          "price": "100 000 so‘m",
+          "price_ru": "100 000 сум",
+          "price_en": "100,000 UZS",
+          "price_number": 100000,
+          "sold_out": false,
+          "card_hide": false
         },
         {
           "name": "Sariq quti-sumka — 100 000",
