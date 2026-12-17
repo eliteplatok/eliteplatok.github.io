@@ -154,9 +154,13 @@
       "name_ru": "Сердце: пашмина + сумка",
       "name_en": "Heart box: pashmina + bag",
       "images": [
-        "images/pashmina-sumka-yurak-1.jpg"
+        "images/pashmina-sumka-yurak-2.jpg",
+        "images/pashmina-sumka-yurak-1.jpg",
+        "images/pashmina-sumka-yurak-3.jpg",
+        "images/pashmina-sumka-yurak-4.jpg",
+        "images/pashmina-sumka-yurak-5.jpg"
       ],
-      "cover": "images/pashmina-sumka-yurak-1.jpg",
+      "cover": "images/pashmina-sumka-yurak-2.jpg",
       "size": "",
       "size_ru": "",
       "size_en": "",
@@ -166,12 +170,12 @@
       "color": "",
       "color_ru": "",
       "color_en": "",
-      "description": "Yurakcha qutida sovg‘a nabor: pashmina ro‘mol va kichik ayollar sumkasi. Narxi 350 000 so‘m.",
-      "description_ru": "Подарочный набор в коробке-сердце: пашмина и небольшая женская сумка. Цена 350 000 сум.",
-      "description_en": "Gift set in a heart box: a pashmina scarf and a small women’s bag. Price 350,000 UZS.",
-      "details": "💝 Pashmina + sumka yurak boks — sevganlaringiz uchun tayyor sovg‘a.\n\nIchida: pashmina ro‘mol va kichik ayollar sumkasi.\n\nNarxi 350 000 so‘m.",
-      "details_ru": "💝 Сердце «пашмина + сумка» — готовый подарок для любимых.\n\nВнутри: пашмина и небольшая женская сумка.\n\nЦена 350 000 сум.",
-      "details_en": "💝 Pashmina + bag heart box — a ready gift for your loved ones.\n\nInside: a pashmina scarf and a small women’s bag.\n\nPrice 350,000 UZS.",
+      "description": "Yurakcha qutida sovg‘a nabor: pashmina ro‘mol va ayollar sumkasi. 4 xil sumka: bej silindr, kulrang zanjirli, jigarrang va qora lak. Narxi 350 000 so‘m.",
+      "description_ru": "Подарочный набор в коробке-сердце: пашмина и женская сумка. 4 вида сумок: бежевая цилиндр, серая на цепочке, коричневая и чёрная лаковая. Цена 350 000 сум.",
+      "description_en": "Gift set in a heart box: a pashmina scarf and a women’s bag. 4 bag styles: beige barrel, grey with a chain, brown, and black patent. Price 350,000 UZS.",
+      "details": "💝 Pashmina + sumka yurak boks — sevganlaringiz uchun tayyor sovg‘a.\n\nIchida: pashmina ro‘mol va ayollar sumkasi. Sumkani 4 xildan tanlaysiz: bej silindr, kulrang zanjirli, jigarrang yoki qora lak.\n\nNarxi 350 000 so‘m.",
+      "details_ru": "💝 Сердце «пашмина + сумка» — готовый подарок для любимых.\n\nВнутри: пашмина и женская сумка. Сумку выбираете из 4 видов: бежевая цилиндр, серая на цепочке, коричневая или чёрная лаковая.\n\nЦена 350 000 сум.",
+      "details_en": "💝 Pashmina + bag heart box — a ready gift for your loved ones.\n\nInside: a pashmina scarf and a women’s bag. Choose from 4 bag styles: beige barrel, grey with a chain, brown or black patent.\n\nPrice 350,000 UZS.",
       "care": "",
       "care_ru": "",
       "care_en": "",
@@ -200,7 +204,40 @@
       "tags": "sovg‘a",
       "ig_video": "",
       "sold_week": 0,
-      "variants": []
+      "variants": [
+        {
+          "name": "Pashmina + sumka — bej silindr sumka",
+          "name_ru": "Пашмина + сумка — бежевая сумка-цилиндр",
+          "name_en": "Pashmina + bag — beige barrel bag",
+          "images": [
+            "images/pashmina-sumka-yurak-1.jpg"
+          ]
+        },
+        {
+          "name": "Pashmina + sumka — kulrang zanjirli sumka",
+          "name_ru": "Пашмина + сумка — серая сумка на цепочке",
+          "name_en": "Pashmina + bag — grey chain bag",
+          "images": [
+            "images/pashmina-sumka-yurak-3.jpg"
+          ]
+        },
+        {
+          "name": "Pashmina + sumka — jigarrang sumka",
+          "name_ru": "Пашмина + сумка — коричневая сумка",
+          "name_en": "Pashmina + bag — brown bag",
+          "images": [
+            "images/pashmina-sumka-yurak-4.jpg"
+          ]
+        },
+        {
+          "name": "Pashmina + sumka — qora lak sumka",
+          "name_ru": "Пашмина + сумка — чёрная лаковая сумка",
+          "name_en": "Pashmina + bag — black patent bag",
+          "images": [
+            "images/pashmina-sumka-yurak-5.jpg"
+          ]
+        }
+      ]
     },
     {
       "name": "Pashmina ro‘mollar",
