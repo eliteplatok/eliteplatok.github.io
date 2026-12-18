@@ -369,9 +369,9 @@
       "description": "−50% chegirma! Pashmina 300 000 emas, 150 000 so‘m. Ikki xil: haqiqiy angora — qalin, 320 g; kashemir — yengilroq, 300 g. Ikkalasi ham 180 sm.",
       "description_ru": "Скидка −50%! Пашмина за 150 000 вместо 300 000 сум. Два вида: натуральная ангора — плотная, 320 г; кашемир — легче, 300 г. Обе 180 см.",
       "description_en": "50% off! Pashmina for 150,000 instead of 300,000 UZS. Two kinds: genuine angora — thick, 320 g; cashmere — lighter, 300 g. Both 180 cm.",
-      "details": "❄️ Qishki maxsus taklif: pashminaga −50% chegirma!\n\nPashmina — Hindistonning Kashmir hududida to‘qilgan. Ikki xil bor:\n• Angora — qalinroq, 320 g.\n• Kashemir — yengilroq, 300 g (rang nomida «kashemir» deb belgilangan).\nIkkalasining ham uzunligi 180 sm. Yumshoq, issiq va mayin: katushkalanmaydi, elektrlanmaydi, ranglari yuvilib ketmaydi — yillar davomida o‘z holatini o‘zgartirmaydi.\n\nNarxi 300 000 emas, 150 000 so‘m.\n\n109 xil rang va naqsh. Har birini tanlab, rasmini ko‘ring. Hammasi bir xil narxda — 150 000 so‘m.",
-      "details_ru": "❄️ Специальное зимнее предложение: скидка 50% на пашмину!\n\nПашмина соткана в Кашмире (Индия). Два вида:\n• Ангора — плотнее, 320 г.\n• Кашемир — легче, 300 г (в названии цвета отмечено «кашемир»).\nДлина обоих — 180 см. Мягкая, тёплая и нежная: не скатывается, не электризуется, цвета не линяют — годами сохраняет вид.\n\nЦена 150 000 вместо 300 000 сум.\n\n109 расцветок и узоров. Выберите цвет, чтобы посмотреть фото. Все по одной цене — 150 000 сум.",
-      "details_en": "❄️ Special winter offer: 50% off pashmina!\n\nPashmina woven in Kashmir, India. Two kinds:\n• Angora — thicker, 320 g.\n• Cashmere — lighter, 300 g (marked “cashmere” in the colour name).\nBoth are 180 cm long. Soft, warm and gentle: no pilling, no static, colours don’t fade — keeps its look for years.\n\nPrice 150,000 instead of 300,000 UZS.\n\n109 colours and patterns. Pick one to see its photo. All the same price — 150,000 UZS.",
+      "details": "❄️ Qishki maxsus taklif: pashminaga −50% chegirma!\n\nPashmina — Hindistonning Kashmir hududida to‘qilgan. Ikki xil bor:\n• Angora — qalinroq, 320 g.\n• Kashemir — yengilroq, 300 g (rang nomida «kashemir» deb belgilangan).\nIkkalasining ham uzunligi 180 sm. Yumshoq, issiq va mayin: katushkalanmaydi, elektrlanmaydi, ranglari yuvilib ketmaydi — yillar davomida o‘z holatini o‘zgartirmaydi.\n\nNarxi 300 000 emas, 150 000 so‘m.\n\n112 xil rang va naqsh. Har birini tanlab, rasmini ko‘ring. Hammasi bir xil narxda — 150 000 so‘m.",
+      "details_ru": "❄️ Специальное зимнее предложение: скидка 50% на пашмину!\n\nПашмина соткана в Кашмире (Индия). Два вида:\n• Ангора — плотнее, 320 г.\n• Кашемир — легче, 300 г (в названии цвета отмечено «кашемир»).\nДлина обоих — 180 см. Мягкая, тёплая и нежная: не скатывается, не электризуется, цвета не линяют — годами сохраняет вид.\n\nЦена 150 000 вместо 300 000 сум.\n\n112 расцветок и узоров. Выберите цвет, чтобы посмотреть фото. Все по одной цене — 150 000 сум.",
+      "details_en": "❄️ Special winter offer: 50% off pashmina!\n\nPashmina woven in Kashmir, India. Two kinds:\n• Angora — thicker, 320 g.\n• Cashmere — lighter, 300 g (marked “cashmere” in the colour name).\nBoth are 180 cm long. Soft, warm and gentle: no pilling, no static, colours don’t fade — keeps its look for years.\n\nPrice 150,000 instead of 300,000 UZS.\n\n112 colours and patterns. Pick one to see its photo. All the same price — 150,000 UZS.",
       "care": "",
       "care_ru": "",
       "care_en": "",
@@ -401,6 +401,30 @@
       "ig_video": "https://www.instagram.com/reel/Dg1xDTqMVAn/",
       "sold_week": 50,
       "variants": [
+        {
+          "name": "Oq, qora katakli, oq popukli — kashemir",
+          "name_ru": "Белый в чёрную клетку, белая бахрома — кашемир",
+          "name_en": "White with black check, white fringe — cashmere",
+          "images": [
+            "images/pashmina-k3478.jpg"
+          ]
+        },
+        {
+          "name": "Malina-pushti, mayda halqa naqshli, krem popukli — kashemir",
+          "name_ru": "Малиново-розовый с мелкими кольцами, кремовая бахрома — кашемир",
+          "name_en": "Raspberry pink, small ring pattern, cream fringe — cashmere",
+          "images": [
+            "images/pashmina-k3479.jpg"
+          ]
+        },
+        {
+          "name": "Kulrang-ko‘k, oq katakli — kashemir",
+          "name_ru": "Серо-синий в белую клетку — кашемир",
+          "name_en": "Grey-blue with white check — cashmere",
+          "images": [
+            "images/pashmina-k3480.jpg"
+          ]
+        },
         {
           "name": "Ko‘k-binafsha, zigzag naqshli, havorang popukli — kashemir",
           "name_ru": "Сине-фиолетовый зигзаг, голубая бахрома — кашемир",
@@ -1486,9 +1510,9 @@
       "description": "Qizil va bordo-qizil pashminalar — 11 xil naqsh. Kashemir (300 g) va angora (320 g), uzunligi 180 sm. Narxi 300 000 so‘m.",
       "description_ru": "Красные и бордово-красные пашмины — 11 узоров. Кашемир (300 г) и ангора (320 г), длина 180 см. Цена 300 000 сум.",
       "description_en": "Red and burgundy-red pashminas — 11 patterns. Cashmere (300 g) and angora (320 g), 180 cm long. Price 300,000 UZS.",
-      "details": "❤️ Qizil pashmina — eng ko‘p so‘raladigan rang.\n\nPashmina Hindistonning Kashmir hududida to‘qilgan. Kashemir — yengilroq, 300 g; angora — qalinroq, 320 g (rang nomida belgilangan). Uzunligi 180 sm. Yumshoq va issiq: katushkalanmaydi, elektrlanmaydi, rangi yuvilib ketmaydi.\n\n11 xil qizil naqsh — har birini tanlab, rasmini ko‘ring.\n\nNarxi 300 000 so‘m.",
-      "details_ru": "❤️ Красная пашмина — самый востребованный цвет.\n\nПашмина соткана в Кашмире (Индия). Кашемир — легче, 300 г; ангора — плотнее, 320 г (указано в названии цвета). Длина 180 см. Мягкая и тёплая: не скатывается, не электризуется, цвет не линяет.\n\n11 красных узоров — выберите, чтобы посмотреть фото.\n\nЦена 300 000 сум.",
-      "details_en": "❤️ Red pashmina — the most asked-for colour.\n\nWoven in Kashmir, India. Cashmere — lighter, 300 g; angora — thicker, 320 g (marked in the colour name). 180 cm long. Soft and warm: no pilling, no static, the colour doesn’t fade.\n\n11 red patterns — pick one to see its photo.\n\nPrice 300,000 UZS.",
+      "details": "❤️ Qizil pashmina — eng ko‘p so‘raladigan rang.\n\nPashmina Hindistonning Kashmir hududida to‘qilgan. Kashemir — yengilroq, 300 g; angora — qalinroq, 320 g (rang nomida belgilangan). Uzunligi 180 sm. Yumshoq va issiq: katushkalanmaydi, elektrlanmaydi, rangi yuvilib ketmaydi.\n\n12 xil qizil naqsh — har birini tanlab, rasmini ko‘ring.\n\nNarxi 300 000 so‘m.",
+      "details_ru": "❤️ Красная пашмина — самый востребованный цвет.\n\nПашмина соткана в Кашмире (Индия). Кашемир — легче, 300 г; ангора — плотнее, 320 г (указано в названии цвета). Длина 180 см. Мягкая и тёплая: не скатывается, не электризуется, цвет не линяет.\n\n12 красных узоров — выберите, чтобы посмотреть фото.\n\nЦена 300 000 сум.",
+      "details_en": "❤️ Red pashmina — the most asked-for colour.\n\nWoven in Kashmir, India. Cashmere — lighter, 300 g; angora — thicker, 320 g (marked in the colour name). 180 cm long. Soft and warm: no pilling, no static, the colour doesn’t fade.\n\n12 red patterns — pick one to see its photo.\n\nPrice 300,000 UZS.",
       "care": "",
       "care_ru": "",
       "care_en": "",
@@ -1518,6 +1542,14 @@
       "ig_video": "",
       "sold_week": 0,
       "variants": [
+        {
+          "name": "Qizil, och katakli, rangli popukli — kashemir",
+          "name_ru": "Красный в светлую клетку, разноцветная бахрома — кашемир",
+          "name_en": "Red with subtle check, multicolour fringe — cashmere",
+          "images": [
+            "images/pashmina-k3481.jpg"
+          ]
+        },
         {
           "name": "Qizil, mayda bodom naqshli — kashemir",
           "name_ru": "Красный, мелкий пейсли — кашемир",
