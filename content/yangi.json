@@ -356,7 +356,7 @@
       "name_ru": "Палантины пашмина",
       "name_en": "Pashmina Shawls",
       "images": [],
-      "cover": "images/pashmina-f8402.jpg",
+      "cover": "images/pashmina-k3478.jpg",
       "size": "Uzunligi 180 sm; angora — 320 g, kashemir — 300 g",
       "size_ru": "Длина 180 см; ангора — 320 г, кашемир — 300 г",
       "size_en": "Length 180 cm; angora — 320 g, cashmere — 300 g",
@@ -369,9 +369,9 @@
       "description": "−50% chegirma! Pashmina 300 000 emas, 150 000 so‘m. Ikki xil: haqiqiy angora — qalin, 320 g; kashemir — yengilroq, 300 g. Ikkalasi ham 180 sm.",
       "description_ru": "Скидка −50%! Пашмина за 150 000 вместо 300 000 сум. Два вида: натуральная ангора — плотная, 320 г; кашемир — легче, 300 г. Обе 180 см.",
       "description_en": "50% off! Pashmina for 150,000 instead of 300,000 UZS. Two kinds: genuine angora — thick, 320 g; cashmere — lighter, 300 g. Both 180 cm.",
-      "details": "❄️ Qishki maxsus taklif: pashminaga −50% chegirma!\n\nPashmina — Hindistonning Kashmir hududida to‘qilgan. Ikki xil bor:\n• Angora — qalinroq, 320 g.\n• Kashemir — yengilroq, 300 g (rang nomida «kashemir» deb belgilangan).\nIkkalasining ham uzunligi 180 sm. Yumshoq, issiq va mayin: katushkalanmaydi, elektrlanmaydi, ranglari yuvilib ketmaydi — yillar davomida o‘z holatini o‘zgartirmaydi.\n\nNarxi 300 000 emas, 150 000 so‘m.\n\n64 xil rang va naqsh. Har birini tanlab, rasmini ko‘ring. Hammasi bir xil narxda — 150 000 so‘m.",
-      "details_ru": "❄️ Специальное зимнее предложение: скидка 50% на пашмину!\n\nПашмина соткана в Кашмире (Индия). Два вида:\n• Ангора — плотнее, 320 г.\n• Кашемир — легче, 300 г (в названии цвета отмечено «кашемир»).\nДлина обоих — 180 см. Мягкая, тёплая и нежная: не скатывается, не электризуется, цвета не линяют — годами сохраняет вид.\n\nЦена 150 000 вместо 300 000 сум.\n\n64 расцветок и узоров. Выберите цвет, чтобы посмотреть фото. Все по одной цене — 150 000 сум.",
-      "details_en": "❄️ Special winter offer: 50% off pashmina!\n\nPashmina woven in Kashmir, India. Two kinds:\n• Angora — thicker, 320 g.\n• Cashmere — lighter, 300 g (marked “cashmere” in the colour name).\nBoth are 180 cm long. Soft, warm and gentle: no pilling, no static, colours don’t fade — keeps its look for years.\n\nPrice 150,000 instead of 300,000 UZS.\n\n64 colours and patterns. Pick one to see its photo. All the same price — 150,000 UZS.",
+      "details": "❄️ Qishki maxsus taklif: pashminaga −50% chegirma!\n\nPashmina — Hindistonning Kashmir hududida to‘qilgan. Ikki xil bor:\n• Angora — qalinroq, 320 g.\n• Kashemir — yengilroq, 300 g (rang nomida «kashemir» deb belgilangan).\nIkkalasining ham uzunligi 180 sm. Yumshoq, issiq va mayin: katushkalanmaydi, elektrlanmaydi, ranglari yuvilib ketmaydi — yillar davomida o‘z holatini o‘zgartirmaydi.\n\nNarxi 300 000 emas, 150 000 so‘m.\n\n38 xil rang va naqsh. Har birini tanlab, rasmini ko‘ring. Hammasi bir xil narxda — 150 000 so‘m.",
+      "details_ru": "❄️ Специальное зимнее предложение: скидка 50% на пашмину!\n\nПашмина соткана в Кашмире (Индия). Два вида:\n• Ангора — плотнее, 320 г.\n• Кашемир — легче, 300 г (в названии цвета отмечено «кашемир»).\nДлина обоих — 180 см. Мягкая, тёплая и нежная: не скатывается, не электризуется, цвета не линяют — годами сохраняет вид.\n\nЦена 150 000 вместо 300 000 сум.\n\n38 расцветок и узоров. Выберите цвет, чтобы посмотреть фото. Все по одной цене — 150 000 сум.",
+      "details_en": "❄️ Special winter offer: 50% off pashmina!\n\nPashmina woven in Kashmir, India. Two kinds:\n• Angora — thicker, 320 g.\n• Cashmere — lighter, 300 g (marked “cashmere” in the colour name).\nBoth are 180 cm long. Soft, warm and gentle: no pilling, no static, colours don’t fade — keeps its look for years.\n\nPrice 150,000 instead of 300,000 UZS.\n\n38 colours and patterns. Pick one to see its photo. All the same price — 150,000 UZS.",
       "care": "",
       "care_ru": "",
       "care_en": "",
@@ -736,7 +736,9 @@
             "images/pashmina-qora-zang-b-s.jpg",
             "images/pashmina-qora-zang-b-flat.jpg"
           ],
-          "stock": 13
+          "stock": 13,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Zaytun-yashil, qizil bodom naqshli — kashemir",
@@ -748,7 +750,9 @@
             "images/pashmina-zaytun-yashil-s.jpg",
             "images/pashmina-zaytun-yashil-flat.jpg"
           ],
-          "stock": 11
+          "stock": 11,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Rang-barang, qizil-to‘q sariq gulli",
@@ -757,7 +761,9 @@
           "images": [
             "images/pashmina-t3121.jpg"
           ],
-          "stock": 9
+          "stock": 9,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "To‘q yashil-qora, katta bodom naqshli",
@@ -766,7 +772,9 @@
           "images": [
             "images/pashmina-f8450.jpg"
           ],
-          "stock": 8
+          "stock": 8,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Moviy-firuza, bodom va gulli — kashemir",
@@ -775,7 +783,9 @@
           "images": [
             "images/pashmina-f8493.jpg"
           ],
-          "stock": 8
+          "stock": 8,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Firuza, bodom naqshli",
@@ -784,7 +794,9 @@
           "images": [
             "images/pashmina-t3119.jpg"
           ],
-          "stock": 8
+          "stock": 8,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Xantal-oltinrang, katta bodom naqshli — kashemir",
@@ -794,7 +806,9 @@
             "images/pashmina-f8411.jpg",
             "images/pashmina-xantal-oltin.jpg"
           ],
-          "stock": 8
+          "stock": 8,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "To‘q ko‘k-binafsha, rangli mayda bodom naqshli",
@@ -804,7 +818,9 @@
             "images/pashmina-f8451.jpg",
             "images/pashmina-kok-binafsha.jpg"
           ],
-          "stock": 7
+          "stock": 7,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Ko‘k, katta bodom va gul naqshli",
@@ -814,7 +830,9 @@
             "images/pashmina-f8446.jpg",
             "images/pashmina-kok-gulli.jpg"
           ],
-          "stock": 7
+          "stock": 7,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "To‘q yashil, katta bodom hoshiyali",
@@ -824,7 +842,9 @@
             "images/pashmina-f8449.jpg",
             "images/pashmina-p1764.jpg"
           ],
-          "stock": 7
+          "stock": 7,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Kulrang-havorang, xantal katta bodom naqshli",
@@ -834,7 +854,9 @@
             "images/pashmina-t3122.jpg",
             "images/pashmina-f8452.jpg"
           ],
-          "stock": 7
+          "stock": 7,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Qora, kulrang-oq bodom naqshli — kashemir",
@@ -856,7 +878,9 @@
           "images": [
             "images/pashmina-f8473.jpg"
           ],
-          "stock": 5
+          "stock": 5,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Kulrang-ko‘k, to‘q sariq va ko‘k gulli, firuza popukli",
@@ -865,7 +889,9 @@
           "images": [
             "images/pashmina-o114981.jpg"
           ],
-          "stock": 3
+          "stock": 3,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Pushti-lila, mayda bodom naqshli — kashemir",
@@ -877,7 +903,9 @@
             "images/pashmina-pushti-lila-s.jpg",
             "images/pashmina-pushti-lila-flat.jpg"
           ],
-          "stock": 3
+          "stock": 3,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Jigarrang, oq-kulrang bodom naqshli — kashemir",
@@ -886,7 +914,9 @@
           "images": [
             "images/pashmina-f8491.jpg"
           ],
-          "stock": 3
+          "stock": 3,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Xantal rang, bodom naqshli",
@@ -898,7 +928,9 @@
             "images/pashmina-p1772-b.jpg",
             "images/pashmina-f8442.jpg"
           ],
-          "stock": 2
+          "stock": 2,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "To‘q yashil, krem hoshiyali bodom naqshli — kashemir",
@@ -907,7 +939,9 @@
           "images": [
             "images/pashmina-f8474.jpg"
           ],
-          "stock": 2
+          "stock": 2,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Kulrang-oltinrang, bodom va gulli — kashemir",
@@ -916,7 +950,9 @@
           "images": [
             "images/pashmina-f8489.jpg"
           ],
-          "stock": 2
+          "stock": 2,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Lila-ko‘k, to‘q sariq gulli",
@@ -925,7 +961,9 @@
           "images": [
             "images/pashmina-t3120.jpg"
           ],
-          "stock": 2
+          "stock": 2,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Xantal-jigarrang, katta bodom hoshiyali",
@@ -935,7 +973,9 @@
             "images/pashmina-f8439.jpg",
             "images/pashmina-p1747.jpg"
           ],
-          "stock": 2
+          "stock": 2,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Ko‘k, katta bodom hoshiyali",
@@ -946,7 +986,9 @@
             "images/pashmina-f8447.jpg",
             "images/pashmina-p1795.jpg"
           ],
-          "stock": 1
+          "stock": 1,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Bordo, mayda oltinrang naqshli — kashemir",
@@ -957,7 +999,9 @@
             "images/pashmina-bordo-oltin.jpg",
             "images/pashmina-bordo-oltin-s.jpg"
           ],
-          "stock": 1
+          "stock": 1,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "To‘q yashil, bodom naqshli",
@@ -967,7 +1011,9 @@
             "images/pashmina-f8448.jpg",
             "images/pashmina-p1793.jpg"
           ],
-          "stock": 1
+          "stock": 1,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Xantal-kulrang, mayda gulli, yo‘l-yo‘l hoshiyali",
@@ -976,7 +1022,9 @@
           "images": [
             "images/pashmina-f8440.jpg"
           ],
-          "stock": 1
+          "stock": 1,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Kulrang-qora, oq popukli bodom naqshli",
@@ -985,7 +1033,9 @@
           "images": [
             "images/pashmina-f8459.jpg"
           ],
-          "stock": 1
+          "stock": 1,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "To‘q ko‘k, krem hoshiyali bodom naqshli — kashemir",
@@ -994,7 +1044,9 @@
           "images": [
             "images/pashmina-f8477.jpg"
           ],
-          "stock": 1
+          "stock": 1,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Qora, kulrang bodom naqshli",
@@ -1511,12 +1563,12 @@
       "color": "63 xil rang (27 tasi yangi kelgan, 31 tasi kashemir): qizil, bordo, pushti, pushti-lila, jigarrang, kulrang-jigarrang, to‘q bordo, qora, qora-jigarrang, qora-kulrang, kulrang, och kulrang, xantal, xantal-jigarrang, bej-shaftoli, kumushrang, to‘q yashil, zaytun-yashil, zaytun-jigarrang, terrakota, firuza, ko‘k, havorang, oq",
       "color_ru": "63 цветов (27 новинок, 31 — кашемир): красный, бордовый, розовый, розово-лиловый, коричневый, серо-коричневый, тёмно-бордовый, чёрный, чёрно-коричневый, чёрно-серый, серый, светло-серый, горчичный, горчично-коричневый, бежево-персиковый, серебристый, тёмно-зелёный, оливково-зелёный, оливково-коричневый, терракотовый, бирюзовый, синий, голубой, белый",
       "color_en": "63 colours (27 new arrivals, 31 cashmere): red, burgundy, pink, pink-lilac, brown, grey-brown, dark burgundy, black, black-brown, black-grey, grey, light grey, mustard, mustard-brown, beige-peach, silver, dark green, olive green, olive-brown, terracotta, teal, blue, sky blue, white",
-      "description": "Qizil va bordo-qizil pashminalar — 11 xil naqsh. Kashemir (300 g) va angora (320 g), uzunligi 180 sm. Narxi 300 000 so‘m.",
-      "description_ru": "Красные и бордово-красные пашмины — 11 узоров. Кашемир (300 г) и ангора (320 г), длина 180 см. Цена 300 000 сум.",
-      "description_en": "Red and burgundy-red pashminas — 11 patterns. Cashmere (300 g) and angora (320 g), 180 cm long. Price 300,000 UZS.",
-      "details": "❤️ Qizil pashmina — eng ko‘p so‘raladigan rang.\n\nPashmina Hindistonning Kashmir hududida to‘qilgan. Kashemir — yengilroq, 300 g; angora — qalinroq, 320 g (rang nomida belgilangan). Uzunligi 180 sm. Yumshoq va issiq: katushkalanmaydi, elektrlanmaydi, rangi yuvilib ketmaydi.\n\n12 xil qizil naqsh — har birini tanlab, rasmini ko‘ring.\n\nNarxi 300 000 so‘m.",
-      "details_ru": "❤️ Красная пашмина — самый востребованный цвет.\n\nПашмина соткана в Кашмире (Индия). Кашемир — легче, 300 г; ангора — плотнее, 320 г (указано в названии цвета). Длина 180 см. Мягкая и тёплая: не скатывается, не электризуется, цвет не линяет.\n\n12 красных узоров — выберите, чтобы посмотреть фото.\n\nЦена 300 000 сум.",
-      "details_en": "❤️ Red pashmina — the most asked-for colour.\n\nWoven in Kashmir, India. Cashmere — lighter, 300 g; angora — thicker, 320 g (marked in the colour name). 180 cm long. Soft and warm: no pilling, no static, the colour doesn’t fade.\n\n12 red patterns — pick one to see its photo.\n\nPrice 300,000 UZS.",
+      "description": "Qizil va bordo-qizil pashminalar — 7 xil naqsh. Kashemir (300 g) va angora (320 g), uzunligi 180 sm. Narxi 300 000 so‘m.",
+      "description_ru": "Красные и бордово-красные пашмины — 7 узоров. Кашемир (300 г) и ангора (320 г), длина 180 см. Цена 300 000 сум.",
+      "description_en": "Red and burgundy-red pashminas — 7 patterns. Cashmere (300 g) and angora (320 g), 180 cm long. Price 300,000 UZS.",
+      "details": "❤️ Qizil pashmina — eng ko‘p so‘raladigan rang.\n\nPashmina Hindistonning Kashmir hududida to‘qilgan. Kashemir — yengilroq, 300 g; angora — qalinroq, 320 g (rang nomida belgilangan). Uzunligi 180 sm. Yumshoq va issiq: katushkalanmaydi, elektrlanmaydi, rangi yuvilib ketmaydi.\n\n7 xil qizil naqsh — har birini tanlab, rasmini ko‘ring.\n\nNarxi 300 000 so‘m.",
+      "details_ru": "❤️ Красная пашмина — самый востребованный цвет.\n\nПашмина соткана в Кашмире (Индия). Кашемир — легче, 300 г; ангора — плотнее, 320 г (указано в названии цвета). Длина 180 см. Мягкая и тёплая: не скатывается, не электризуется, цвет не линяет.\n\n7 красных узоров — выберите, чтобы посмотреть фото.\n\nЦена 300 000 сум.",
+      "details_en": "❤️ Red pashmina — the most asked-for colour.\n\nWoven in Kashmir, India. Cashmere — lighter, 300 g; angora — thicker, 320 g (marked in the colour name). 180 cm long. Soft and warm: no pilling, no static, the colour doesn’t fade.\n\n7 red patterns — pick one to see its photo.\n\nPrice 300,000 UZS.",
       "care": "",
       "care_ru": "",
       "care_en": "",
@@ -1579,7 +1631,9 @@
             "images/pashmina-qizil-mayda.jpg",
             "images/pashmina-qizil-mayda-s.jpg"
           ],
-          "stock": 3
+          "stock": 3,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Qizil, oltinrang katta bodom naqshli — kashemir",
@@ -1643,7 +1697,9 @@
           "images": [
             "images/pashmina-f8437.jpg"
           ],
-          "stock": 4
+          "stock": 4,
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Qizil, katta bodom naqshli",
