@@ -146,7 +146,9 @@
       "tags": "sovg‘a",
       "ig_video": "",
       "sold_week": 0,
-      "variants": []
+      "variants": [
+
+      ]
     },
     {
       "name": "Pashmina + mandarin buket",
@@ -205,7 +207,9 @@
       "tags": "sovg‘a",
       "ig_video": "",
       "sold_week": 0,
-      "variants": []
+      "variants": [
+
+      ]
     },
     {
       "name": "Pashmina + zakolka nabor",
@@ -259,7 +263,9 @@
       "tags": "sovg‘a",
       "ig_video": "",
       "sold_week": 0,
-      "variants": []
+      "variants": [
+
+      ]
     },
     {
       "name": "Pashmina + sumka yurak boks",
@@ -355,7 +361,9 @@
       "name": "Pashmina ro‘mollar",
       "name_ru": "Палантины пашмина",
       "name_en": "Pashmina Shawls",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "images/pashmina-k3478.jpg",
       "size": "Uzunligi 180 sm; angora — 320 g, kashemir — 300 g",
       "size_ru": "Длина 180 см; ангора — 320 г, кашемир — 300 г",
@@ -1646,7 +1654,14 @@
           "name_en": "Burgundy red, golden fringe — new",
           "images": [
             "images/pashmina-n3255.jpg"
-          ]
+          ],
+          "price": "300 000 so‘m",
+          "price_ru": "300 000 сум",
+          "price_en": "300,000 UZS",
+          "price_number": 300000,
+          "price_note": "Qizil rang — chegirmasiz",
+          "price_note_ru": "Красный — без скидки",
+          "price_note_en": "Red — no discount"
         },
         {
           "name": "Qizil-to‘q sariq, oltinrang popukli — yangi",
@@ -1654,7 +1669,14 @@
           "name_en": "Red-orange, golden fringe — new",
           "images": [
             "images/pashmina-n3256.jpg"
-          ]
+          ],
+          "price": "300 000 so‘m",
+          "price_ru": "300 000 сум",
+          "price_en": "300,000 UZS",
+          "price_number": 300000,
+          "price_note": "Qizil rang — chegirmasiz",
+          "price_note_ru": "Красный — без скидки",
+          "price_note_en": "Red — no discount"
         },
         {
           "name": "Bordo-qizil, bodom va gulli — kashemir",
@@ -1664,7 +1686,14 @@
             "images/pashmina-f3312.jpg",
             "images/pashmina-f8492.jpg",
             "images/pashmina-f8463.jpg"
-          ]
+          ],
+          "price": "300 000 so‘m",
+          "price_ru": "300 000 сум",
+          "price_en": "300,000 UZS",
+          "price_number": 300000,
+          "price_note": "Qizil rang — chegirmasiz",
+          "price_note_ru": "Красный — без скидки",
+          "price_note_en": "Red — no discount"
         },
         {
           "name": "To‘q qizil, bodom hoshiyali, yo‘l-yo‘l — kashemir",
@@ -1693,7 +1722,9 @@
       "name": "Adras angora",
       "name_ru": "Адрас ангора",
       "name_en": "Adras Angora",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "images/adras-angora-8481.jpg",
       "size": "Uzunligi 180 sm, 320 g",
       "size_ru": "Длина 180 см, 320 г",
@@ -1825,7 +1856,9 @@
       "name": "Ikki tomonlama katakli sharf",
       "name_ru": "Двусторонний шарф в клетку",
       "name_en": "Double-sided Check Scarf",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "images/ikki-tomonlama-sharf-1.jpg",
       "size": "Qalin, 420 g",
       "size_ru": "Плотный, 420 г",
@@ -1968,7 +2001,9 @@
       "name": "Premialka",
       "name_ru": "Премиалка",
       "name_en": "Premialka",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "images/premialka-1.jpg",
       "size": "90×90 sm",
       "size_ru": "90×90 см",
@@ -2060,7 +2095,9 @@
       "name": "Balaklava angora",
       "name_ru": "Балаклава из ангоры",
       "name_en": "Angora Balaclava",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "images/balaklava-3124.jpg",
       "size": "300 g, qalin",
       "size_ru": "300 г, плотная",
@@ -2213,7 +2250,9 @@
       "name": "Monogramma naqshli sharf",
       "name_ru": "Шарф с монограммой",
       "name_en": "Monogram Scarf",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "images/monogramma-sharf-3108.jpg",
       "size": "Qalin, 420 g",
       "size_ru": "Плотный, 420 г",
@@ -2315,7 +2354,9 @@
       "name": "Manzarali naqshli sharf",
       "name_ru": "Шарф с пейзажным узором",
       "name_en": "Scenic Print Scarf",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "images/naqshli-sharf-3011.jpg",
       "size": "",
       "size_ru": "",
@@ -2445,7 +2486,9 @@
       "name": "Buket Pashmina",
       "name_ru": "Букет с пашминой",
       "name_en": "Pashmina Bouquet",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "images/buket-pashmina-b1.jpg",
       "size": "60 sm quti",
       "size_ru": "Коробка 60 см",
@@ -2635,7 +2678,9 @@
       "tags": "sovg‘a",
       "ig_video": "https://www.instagram.com/reel/DgxhFG5s_Z0/",
       "sold_week": 0,
-      "variants": []
+      "variants": [
+
+      ]
     },
     {
       "name": "Pashmina yurak nabor",
@@ -2746,7 +2791,9 @@
       "name": "Angora Oduvanchik sharf",
       "name_ru": "Шарф из ангоры «Одуванчик»",
       "name_en": "Angora Dandelion Scarf",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "images/angora-oduvanchik-3230.jpg",
       "size": "70×180 sm",
       "size_ru": "70×180 см",
@@ -2858,7 +2905,9 @@
       "name": "Angora sharf, geometrik naqshli",
       "name_ru": "Шарф из ангоры, геометрический узор",
       "name_en": "Angora Scarf, Geometric Pattern",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "images/angora-geometrik-3236.jpg",
       "size": "70×180 sm",
       "size_ru": "70×180 см",
@@ -2940,7 +2989,9 @@
       "name": "Angora sharf, gul-yulduzcha naqshli",
       "name_ru": "Шарф из ангоры, узор цветы и звёзды",
       "name_en": "Angora Scarf, Flower and Star Pattern",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "images/angora-gulli-3239.jpg",
       "size": "70×180 sm",
       "size_ru": "70×180 см",
@@ -3022,7 +3073,9 @@
       "name": "Angora sharf, zanjir naqshli",
       "name_ru": "Шарф из ангоры, узор-цепочка",
       "name_en": "Angora Scarf, Chain Pattern",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "images/angora-zanjir-3243.jpg",
       "size": "70×180 sm",
       "size_ru": "70×180 см",
@@ -3084,7 +3137,9 @@
       "name": "Angora sharf, harfli naqshli",
       "name_ru": "Шарф из ангоры, узор из букв",
       "name_en": "Angora Scarf, Letter Pattern",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "images/angora-harfli-3244.jpg",
       "size": "70×180 sm",
       "size_ru": "70×180 см",
@@ -3146,7 +3201,9 @@
       "name": "Secret Santa angora sharf",
       "name_ru": "Шарф из ангоры Secret Santa",
       "name_en": "Secret Santa Angora Scarf",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "images/secret-santa-1.jpg",
       "size": "",
       "size_ru": "",
@@ -3305,13 +3362,17 @@
       "tags": "",
       "ig_video": "https://www.instagram.com/reel/DguDHihxlBu/",
       "sold_week": 0,
-      "variants": []
+      "variants": [
+
+      ]
     },
     {
       "name": "Upakovka va karobkalar",
       "name_ru": "Упаковка и коробки",
       "name_en": "Packaging and Boxes",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "",
       "size": "",
       "size_ru": "",
@@ -3793,7 +3854,9 @@
       "name": "Angora sharf",
       "name_ru": "Шарф из ангоры",
       "name_en": "Angora Scarf",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "images/angora-sharf-3.jpg",
       "size": "",
       "size_ru": "",
@@ -3939,7 +4002,9 @@
       "name": "Bir tonli sharflar",
       "name_ru": "Однотонные шарфы",
       "name_en": "Solid Colour Scarves",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "images/bir-tonli-sharf-1.jpg",
       "size": "70×180 sm",
       "size_ru": "70×180 см",
@@ -4085,7 +4150,9 @@
       "name": "Kashemir 90/90",
       "name_ru": "Кашемир 90/90",
       "name_en": "Cashmere 90/90",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "",
       "size": "90 × 90 sm",
       "size_ru": "90 × 90 см",
@@ -4389,7 +4456,9 @@
       "name": "Kashemir 110/110",
       "name_ru": "Кашемир 110/110",
       "name_en": "Cashmere 110/110",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "",
       "size": "110 × 110 sm",
       "size_ru": "110 × 110 см",
@@ -4434,13 +4503,17 @@
       "tags": "",
       "ig_video": "https://www.instagram.com/reel/DgAC2CnMkt6/",
       "sold_week": 0,
-      "variants": []
+      "variants": [
+
+      ]
     },
     {
       "name": "O‘zbek ipagi to‘plami",
       "name_ru": "Коллекция «Узбекский шёлк»",
       "name_en": "Uzbek Silk Collection",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "",
       "size": "110 × 110 sm",
       "size_ru": "110 × 110 см",
@@ -4891,7 +4964,9 @@
       "name": "Yevro sherst ro‘mollar",
       "name_ru": "Европейские шерстяные платки",
       "name_en": "European Wool Scarves",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "",
       "size": "110 × 110 sm",
       "size_ru": "110 × 110 см",
@@ -5112,7 +5187,9 @@
       "name": "Organza ro‘mol",
       "name_ru": "Платок из органзы",
       "name_en": "Organza scarf",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "",
       "size": "100 × 100 sm",
       "size_ru": "100 × 100 см",
@@ -5251,7 +5328,9 @@
       "name": "Monoton tvil",
       "name_ru": "Монотонный твил",
       "name_en": "Monotone Twill",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "",
       "size": "90 × 90 sm",
       "material": "Tvil shoyi, bir rangli",
@@ -5522,7 +5601,9 @@
       "name": "Yevropa kashemir ro‘mollar",
       "name_ru": "Европейские кашемировые платки",
       "name_en": "European Cashmere Scarves",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "",
       "size": "100 × 100 sm",
       "size_ru": "100 × 100 см",
@@ -5847,7 +5928,9 @@
       "name": "Turkiya jatka ro‘mollar",
       "name_ru": "Платки из турецкой жатки",
       "name_en": "Turkish Jatka Scarves",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "",
       "size": "100 × 100 sm",
       "size_ru": "100 × 100 см",
@@ -6275,7 +6358,9 @@
       "name": "Xitoy tvil sholk ro‘mollar",
       "name_ru": "Китайские платки из твил-шёлка",
       "name_en": "Chinese Twill Silk Scarves",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "",
       "size": "90 × 90 sm",
       "size_ru": "90 × 90 см",
@@ -7473,7 +7558,9 @@
       "name": "Pion print tvil",
       "name_ru": "Твил с принтом пионов",
       "name_en": "Peony Print Twill",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "",
       "size": "90 × 90 sm",
       "size_ru": "90 × 90 см",
@@ -7585,7 +7672,9 @@
       "name": "«Polo Lux» havorang to‘plam",
       "name_ru": "Голубая коллекция «Polo Lux»",
       "name_en": "«Polo Lux» Sky-Blue Collection",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "",
       "size": "90 × 90 sm",
       "size_ru": "90 × 90 см",
@@ -7816,7 +7905,9 @@
       "name": "Bodom sholk ro‘mollar",
       "name_ru": "Платки «Бодом» из шёлка",
       "name_en": "Bodom Silk Scarves",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "",
       "size": "110 × 110 sm",
       "size_ru": "110 × 110 см",
@@ -7938,7 +8029,9 @@
       "name": "Bahor sholk ro‘mollar",
       "name_ru": "Платки «Бахор» из шёлка",
       "name_en": "Bahor Silk Scarves",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "",
       "size": "110 × 110 sm",
       "size_ru": "110 × 110 см",
@@ -8071,7 +8164,9 @@
       "name": "«Arabica» sholk ro‘mollar",
       "name_ru": "Платки «Arabica» из шёлка",
       "name_en": "«Arabica» Silk Scarves",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "",
       "size": "110 × 110 sm",
       "size_ru": "110 × 110 см",
@@ -8205,7 +8300,9 @@
       "name": "«1969» printlari",
       "name_ru": "Принты «1969»",
       "name_en": "“1969” Prints",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "",
       "size": "110 × 110 sm",
       "size_ru": "110 × 110 см",
@@ -8439,7 +8536,9 @@
       "tags": "",
       "ig_video": "https://www.instagram.com/reel/Df9lcaOsEVL/",
       "sold_week": 0,
-      "variants": []
+      "variants": [
+
+      ]
     },
     {
       "name": "Chechenka sharflar",
@@ -8492,7 +8591,9 @@
       "tags": "",
       "ig_video": "https://www.instagram.com/reel/Df9EdDSxKlG/",
       "sold_week": 0,
-      "variants": []
+      "variants": [
+
+      ]
     },
     {
       "name": "Bandamka (kosinka)",
@@ -8757,7 +8858,9 @@
       "sold_out": false,
       "sold_photos": "",
       "tags": "abaya",
-      "variants": [],
+      "variants": [
+
+      ],
       "price_ru": "900 000 сум",
       "price_en": "900,000 UZS",
       "price_note_ru": "Специальная цена — на оставшиеся штуки",
@@ -8769,7 +8872,9 @@
       "name": "Dog‘iston tvil sholk ro‘mollar",
       "name_ru": "Дагестанские платки из твил-шёлка",
       "name_en": "Dagestan Twill Silk Scarves",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "images/dagiston-p2544.jpg",
       "size": "90 × 90 sm",
       "size_ru": "90 × 90 см",
@@ -9090,7 +9195,9 @@
       "name": "Kapyushonli to‘plamlar",
       "name_ru": "Комплекты с капюшоном",
       "name_en": "Hooded Sets",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "images/kap-kulrang-2.jpg",
       "size": "",
       "size_ru": "",
@@ -9207,7 +9314,9 @@
       "name": "Yevro natural sholk ro‘mollar",
       "name_ru": "Европейские платки из натурального шёлка",
       "name_en": "European Natural Silk Scarves",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "images/yevro-sholk-8.jpg",
       "size": "90 × 90 sm",
       "size_ru": "90 × 90 см",
@@ -9592,7 +9701,9 @@
       "name": "Jakkard sholk ro‘mollar",
       "name_ru": "Платки из жаккардового шёлка",
       "name_en": "Jacquard Silk Scarves",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "",
       "size": "90 × 90 sm",
       "size_ru": "90 × 90 см",
@@ -9763,7 +9874,9 @@
       "name": "«ADEL» namozlik",
       "name_ru": "Намазлык «ADEL»",
       "name_en": "“ADEL” prayer set",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "",
       "size": "Free size",
       "size_ru": "Free size (свободный размер)",
@@ -9890,7 +10003,9 @@
       "name": "«ELF PRIVE» namozlik",
       "name_ru": "Намазлык «ELF PRIVE»",
       "name_en": "“ELF PRIVE” prayer set",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "",
       "size": "Free size",
       "size_ru": "Free size (свободный размер)",
@@ -10035,7 +10150,9 @@
       "sold_out": true,
       "sold_photos": "",
       "tags": "namozlik",
-      "variants": [],
+      "variants": [
+
+      ],
       "price_ru": "899 000 сум",
       "price_en": "899,000 UZS",
       "price_note_ru": "",
@@ -10045,7 +10162,9 @@
       "name": "Pushti Italia ro‘mollar",
       "name_ru": "Розовые итальянские платки",
       "name_en": "Pink Italian Scarves",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "images/pushti-9-2.jpg",
       "size": "90 × 90 sm",
       "size_ru": "90 × 90 см",
@@ -10291,7 +10410,9 @@
       "name": "Jakkard ro‘mollar",
       "name_ru": "Жаккардовые платки",
       "name_en": "Jacquard scarves",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "images/jakkard-n15.jpg",
       "size": "1 × 1 m (100 × 100 sm)",
       "size_ru": "1 × 1 м (100 × 100 см)",
@@ -10683,7 +10804,9 @@
       "name": "Kashka sharflar",
       "name_ru": "Шарфы кашка",
       "name_en": "Kashka scarves",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "images/kashka-3314.jpg",
       "size": "70 × 170 sm",
       "size_ru": "70 × 170 см",
@@ -10991,7 +11114,9 @@
       "name": "Shifon sharflar",
       "name_ru": "Шифоновые шарфы",
       "name_en": "Chiffon scarves",
-      "images": [],
+      "images": [
+
+      ],
       "cover": "",
       "size": "",
       "material": "Shifon",
