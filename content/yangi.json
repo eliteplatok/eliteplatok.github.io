@@ -1719,6 +1719,122 @@
       ]
     },
     {
+      "name": "Katta katakli angora sharf",
+      "name_ru": "Шарф из ангоры в крупную клетку",
+      "name_en": "Angora Scarf, Large Check",
+      "images": [
+
+      ],
+      "cover": "images/angora-katak-3548.jpg",
+      "size": "75×180 sm",
+      "size_ru": "75×180 см",
+      "size_en": "75×180 cm",
+      "material": "Angora, jun",
+      "material_ru": "Ангора, шерсть",
+      "material_en": "Angora, wool",
+      "color": "6 xil rang — katta katakli",
+      "color_ru": "6 цв. — крупная клетка",
+      "color_en": "6 colours — large check",
+      "description": "Katta katakli angora sharf — qalin, yumshoq va momiq junli sharf. O‘lchami 75×180 sm. Erkaklar uchun ham, ayollar uchun ham mos (uniseks). Narxi 300 000 so‘m.",
+      "description_ru": "Шарф из ангоры в крупную клетку — плотный, мягкий и пушистый шерстяной шарф. Размер 75×180 см. Подходит и мужчинам, и женщинам (унисекс). Цена 300 000 сум.",
+      "description_en": "Angora scarf in a large check — a thick, soft and fluffy wool scarf. Size 75×180 cm. Suits both men and women (unisex). Price 300,000 UZS.",
+      "details": "🧣 Katta katakli angora sharf\n\nQalin, yumshoq va momiq — angora va jun.\nO‘lchami: 75×180 sm.\nErkaklarga ham, ayollarga ham mos — uniseks. Erkak kishiga sovg‘a uchun ayni muddao.\n\nNarxi 300 000 so‘m.\n\n6 xil rang bor. Rangni tanlab, rasmini ko‘ring.",
+      "details_ru": "🧣 Шарф из ангоры в крупную клетку\n\nПлотный, мягкий и пушистый — ангора и шерсть.\nРазмер: 75×180 см.\nПодходит и мужчинам, и женщинам — унисекс. Отличный подарок мужчине.\n\nЦена 300 000 сум.\n\n6 цв. Выберите цвет, чтобы увидеть фото.",
+      "details_en": "🧣 Angora Scarf, Large Check\n\nThick, soft and fluffy — angora and wool.\nSize: 75×180 cm.\nSuits both men and women — unisex. A great gift for a man.\n\nPrice 300,000 UZS.\n\n6 colours. Pick a colour to see its photo.",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "300 000 so‘m",
+      "price_ru": "300 000 сум",
+      "price_en": "300,000 UZS",
+      "price_note": "Yangi",
+      "price_note_ru": "Новинка",
+      "price_note_en": "New",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 300000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "Yangi",
+      "badge_ru": "Новинка",
+      "badge_en": "New",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sharf erkak uniseks",
+      "ig_video": "",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Qora-kulrang-oq — katta katakli",
+          "name_ru": "Чёрно-серо-белый — крупная клетка",
+          "name_en": "Black, grey and white — large check",
+          "images": [
+            "images/angora-katak-3548.jpg",
+            "images/angora-katak-3546.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qora-kulrang-pushti bej — katta katakli",
+          "name_ru": "Чёрно-серый с розово-бежевым — крупная клетка",
+          "name_en": "Black and grey with pink-beige — large check",
+          "images": [
+            "images/angora-katak-3549.jpg",
+            "images/angora-katak-3547.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Jigarrang-karamel — katta katakli",
+          "name_ru": "Коричнево-карамельный — крупная клетка",
+          "name_en": "Brown and caramel — large check",
+          "images": [
+            "images/angora-katak-3550.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "To‘q ko‘k-havorang — katta katakli",
+          "name_ru": "Тёмно-синий с голубым — крупная клетка",
+          "name_en": "Navy and light blue — large check",
+          "images": [
+            "images/angora-katak-3551.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Pushti-lila-kulrang — katta katakli",
+          "name_ru": "Розово-сиренево-серый — крупная клетка",
+          "name_en": "Pink, lilac and grey — large check",
+          "images": [
+            "images/angora-katak-3552.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Firuza-zaytun-lila — katta katakli",
+          "name_ru": "Бирюзово-оливково-сиреневый — крупная клетка",
+          "name_en": "Turquoise, olive and lilac — large check",
+          "images": [
+            "images/angora-katak-3553.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
+    },
+    {
       "name": "Adras angora",
       "name_ru": "Адрас ангора",
       "name_en": "Adras Angora",
