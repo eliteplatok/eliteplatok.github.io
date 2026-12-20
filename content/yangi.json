@@ -13,14 +13,23 @@
   "link_label_en": "View all",
   "products": [
     {
-      "name": "Love boks — 6 ta premium ro‘mol, yurak boks",
-      "name_ru": "Love-бокс — 6 премиальных платков в коробке-сердце",
-      "name_en": "Love box — 6 premium scarves in a heart box",
+      "name": "Love boks — yurak bokslar",
+      "name_ru": "Love-бокс — коробки-сердца",
+      "name_en": "Love box — heart boxes",
       "images": [
+        "images/yurak-boks-6-tvil-3682.jpg",
         "images/love-boks-6-romol-3654.jpg",
+        "images/yurak-boks-6-tvil-gulli-3681.jpg",
+        "images/yurak-boks-angora-kinder-3680.jpg",
+        "images/yurak-boks-pashmina-3-romol-3679.jpg",
+        "images/yurak-boks-pashmina-3-romol-kinder-3675.jpg",
+        "images/yurak-boks-2-pashmina-3678.jpg",
+        "images/yurak-boks-2-pashmina-3673.jpg",
+        "images/yurak-boks-2-pashmina-qizil-3677.jpg",
+        "images/yurak-boks-2-qizil-pashmina-kinder-3676.jpg",
         "images/mega-yurak-boks-3595.jpg"
       ],
-      "cover": "images/love-boks-6-romol-3654.jpg",
+      "cover": "images/yurak-boks-6-tvil-3682.jpg",
       "size": "",
       "size_ru": "",
       "size_en": "",
@@ -30,25 +39,25 @@
       "color": "",
       "color_ru": "",
       "color_en": "",
-      "description": "Yurakcha qutida tayyor sovg‘a: 6 ta premium ro‘mol — 199 000 so‘m. Shokoladli varianti (5 ta ro‘mol + 8 ta shokoladli tayoqcha) — 299 000 so‘m.",
-      "description_ru": "Готовый подарок в коробке-сердце: 6 премиальных платков — 199 000 сум. С шоколадом (5 платков + 8 шоколадных палочек) — 299 000 сум.",
-      "description_en": "A ready gift in a heart box: 6 premium scarves — 199,000 UZS. With chocolate (5 scarves + 8 chocolate sticks) — 299,000 UZS.",
-      "details": "Yurakcha qutida tayyor sovg‘a!\n\n• 6 ta premium ro‘mol bilan to‘ldirilgan yurak boks — 199 000 so‘m\n• Shokoladli: 5 ta premium ro‘mol + 8 ta shokoladli tayoqcha — 299 000 so‘m\n\nHammasi yurakcha qutida, lenta bilan bezatiladi.\n\nBuyurtma uchun Telegram’da menejerimizga yozing: https://t.me/shahnoza_nodirovna",
-      "details_ru": "Готовый подарок в коробке-сердце!\n\n• Коробка-сердце с 6 премиальными платками — 199 000 сум\n• С шоколадом: 5 премиальных платков + 8 шоколадных палочек — 299 000 сум\n\nВсё в коробке-сердце с лентой.\n\nДля заказа напишите нашему менеджеру в Telegram: https://t.me/shahnoza_nodirovna",
-      "details_en": "A ready gift in a heart box!\n\n• Heart box filled with 6 premium scarves — 199,000 UZS\n• With chocolate: 5 premium scarves + 8 chocolate sticks — 299,000 UZS\n\nAll in a heart box with a ribbon.\n\nTo order, message our manager on Telegram: https://t.me/shahnoza_nodirovna",
+      "description": "Yurakcha qutida tayyor sovg‘a: 6 ta premium tvil shoyi ro‘mol — 200 000; pashmina va Kinder syurpriz bilan — 180 000; 2 ta pashmina — 300 000 so‘m va boshqa variantlar.",
+      "description_ru": "Готовый подарок в коробке-сердце: 6 премиальных платков из твила-шёлка — 200 000; пашмина с Kinder Сюрпризом — 180 000; 2 пашмины — 300 000 сум и другие варианты.",
+      "description_en": "A ready gift in a heart box: 6 premium silk twill scarves — 200,000; pashmina with a Kinder Surprise — 180,000; 2 pashminas — 300,000 UZS and more.",
+      "details": "Yurakcha qutida tayyor sovg‘a!\n\n• 6 ta premium tvil shoyi ro‘mol (naqshli) — 200 000 so‘m\n• 6 ta premium tvil shoyi ro‘mol (gulli) — 200 000 so‘m\n• Qalin qishki angora pashmina + katta Kinder syurpriz — 180 000 so‘m\n• 1 ta pashmina + 3 ta premium tvil shoyi ro‘mol (1×1) — 250 000 so‘m\n• 1 ta pashmina + 3 ta premium tvil shoyi ro‘mol + katta Kinder syurpriz — 350 000 so‘m\n• 2 ta pashmina — 300 000 so‘m\n• 2 ta qizil pashmina — 400 000 so‘m\n• 2 ta qizil pashmina + katta Kinder syurpriz — 500 000 so‘m\n• Shokoladli: 5 ta ro‘mol + 8 ta shokoladli tayoqcha — 299 000 so‘m\n\nBuyurtma uchun Telegram’da menejerimizga yozing: https://t.me/shahnoza_nodirovna",
+      "details_ru": "Готовый подарок в коробке-сердце!\n\n• 6 премиальных платков из твила-шёлка (узорные) — 200 000 сум\n• 6 премиальных платков из твила-шёлка (цветочные) — 200 000 сум\n• Тёплая зимняя пашмина-ангора + большой Kinder Сюрприз — 180 000 сум\n• 1 пашмина + 3 премиальных платка из твила-шёлка (1×1) — 250 000 сум\n• 1 пашмина + 3 премиальных платка + большой Kinder Сюрприз — 350 000 сум\n• 2 пашмины — 300 000 сум\n• 2 красные пашмины — 400 000 сум\n• 2 красные пашмины + большой Kinder Сюрприз — 500 000 сум\n• С шоколадом: 5 платков + 8 шоколадных палочек — 299 000 сум\n\nДля заказа напишите менеджеру в Telegram: https://t.me/shahnoza_nodirovna",
+      "details_en": "A ready gift in a heart box!\n\n• 6 premium silk twill scarves (toile print) — 200,000 UZS\n• 6 premium silk twill scarves (floral) — 200,000 UZS\n• Warm winter angora pashmina + big Kinder Surprise — 180,000 UZS\n• 1 pashmina + 3 premium silk twill scarves (1×1) — 250,000 UZS\n• 1 pashmina + 3 premium scarves + big Kinder Surprise — 350,000 UZS\n• 2 pashminas — 300,000 UZS\n• 2 red pashminas — 400,000 UZS\n• 2 red pashminas + big Kinder Surprise — 500,000 UZS\n• With chocolate: 5 scarves + 8 chocolate sticks — 299,000 UZS\n\nTo order, message our manager on Telegram: https://t.me/shahnoza_nodirovna",
       "care": "",
       "care_ru": "",
       "care_en": "",
-      "price": "199 000 so‘m",
-      "price_ru": "199 000 сум",
-      "price_en": "199,000 UZS",
+      "price": "180 000 so‘mdan",
+      "price_ru": "от 180 000 сум",
+      "price_en": "from 180,000 UZS",
       "price_note": "",
       "price_note_ru": "",
       "price_note_en": "",
       "old_price": "",
       "old_price_ru": "",
       "old_price_en": "",
-      "price_number": 199000,
+      "price_number": 180000,
       "price_usd": 0,
       "promo3": false,
       "promo_qty": 0,
@@ -66,14 +75,121 @@
       "sold_week": 0,
       "variants": [
         {
-          "name": "6 ta premium ro‘mol, yurak boks — 199 000",
-          "name_ru": "6 премиальных платков, коробка-сердце — 199 000",
-          "name_en": "6 premium scarves, heart box — 199,000",
+          "name": "6 ta premium tvil shoyi ro‘mol (naqshli) — 200 000",
+          "name_ru": "6 премиальных платков из твила-шёлка (узорные) — 200 000",
+          "name_en": "6 premium silk twill scarves (toile print) — 200,000",
           "images": [
+            "images/yurak-boks-6-tvil-3682.jpg",
             "images/love-boks-6-romol-3654.jpg"
           ],
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "price": "200 000 so‘m",
+          "price_ru": "200 000 сум",
+          "price_en": "200,000 UZS",
+          "price_number": 200000
+        },
+        {
+          "name": "6 ta premium tvil shoyi ro‘mol (gulli) — 200 000",
+          "name_ru": "6 премиальных платков из твила-шёлка (цветочные) — 200 000",
+          "name_en": "6 premium silk twill scarves (floral) — 200,000",
+          "images": [
+            "images/yurak-boks-6-tvil-gulli-3681.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "price": "200 000 so‘m",
+          "price_ru": "200 000 сум",
+          "price_en": "200,000 UZS",
+          "price_number": 200000
+        },
+        {
+          "name": "Qalin qishki angora pashmina + katta Kinder syurpriz — 180 000",
+          "name_ru": "Тёплая зимняя пашмина-ангора + большой Kinder Сюрприз — 180 000",
+          "name_en": "Warm winter angora pashmina + big Kinder Surprise — 180,000",
+          "images": [
+            "images/yurak-boks-angora-kinder-3680.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "price": "180 000 so‘m",
+          "price_ru": "180 000 сум",
+          "price_en": "180,000 UZS",
+          "price_number": 180000
+        },
+        {
+          "name": "1 ta pashmina + 3 ta premium tvil shoyi ro‘mol (1×1) — 250 000",
+          "name_ru": "1 пашмина + 3 премиальных платка из твила-шёлка (1×1) — 250 000",
+          "name_en": "1 pashmina + 3 premium silk twill scarves (1×1) — 250,000",
+          "images": [
+            "images/yurak-boks-pashmina-3-romol-3679.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "price": "250 000 so‘m",
+          "price_ru": "250 000 сум",
+          "price_en": "250,000 UZS",
+          "price_number": 250000
+        },
+        {
+          "name": "1 ta pashmina + 3 ta premium tvil shoyi ro‘mol + katta Kinder syurpriz — 350 000",
+          "name_ru": "1 пашмина + 3 премиальных платка + большой Kinder Сюрприз — 350 000",
+          "name_en": "1 pashmina + 3 premium scarves + big Kinder Surprise — 350,000",
+          "images": [
+            "images/yurak-boks-pashmina-3-romol-kinder-3675.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "price": "350 000 so‘m",
+          "price_ru": "350 000 сум",
+          "price_en": "350,000 UZS",
+          "price_number": 350000
+        },
+        {
+          "name": "2 ta pashmina — 300 000",
+          "name_ru": "2 пашмины — 300 000",
+          "name_en": "2 pashminas — 300,000",
+          "images": [
+            "images/yurak-boks-2-pashmina-3678.jpg",
+            "images/yurak-boks-2-pashmina-3673.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "price": "300 000 so‘m",
+          "price_ru": "300 000 сум",
+          "price_en": "300,000 UZS",
+          "price_number": 300000,
+          "price_note": "Chegirma: 330 000 → 300 000",
+          "price_note_ru": "Скидка: 330 000 → 300 000",
+          "price_note_en": "Sale: 330,000 → 300,000"
+        },
+        {
+          "name": "2 ta qizil pashmina — 400 000",
+          "name_ru": "2 красные пашмины — 400 000",
+          "name_en": "2 red pashminas — 400,000",
+          "images": [
+            "images/yurak-boks-2-pashmina-qizil-3677.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "price": "400 000 so‘m",
+          "price_ru": "400 000 сум",
+          "price_en": "400,000 UZS",
+          "price_number": 400000
+        },
+        {
+          "name": "2 ta qizil pashmina + katta Kinder syurpriz — 500 000",
+          "name_ru": "2 красные пашмины + большой Kinder Сюрприз — 500 000",
+          "name_en": "2 red pashminas + big Kinder Surprise — 500,000",
+          "images": [
+            "images/yurak-boks-2-qizil-pashmina-kinder-3676.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "price": "500 000 so‘m",
+          "price_ru": "500 000 сум",
+          "price_en": "500,000 UZS",
+          "price_number": 500000
         },
         {
           "name": "Shokoladli: 5 ta ro‘mol + 8 ta shokoladli tayoqcha — 299 000",
@@ -89,144 +205,6 @@
           "price_en": "299,000 UZS",
           "price_number": 299000
         }
-      ]
-    },
-    {
-      "name": "Yurak boks",
-      "name_ru": "Бокс «Сердце»",
-      "name_en": "Heart Box",
-      "images": [
-        "images/yurak-boks-1.jpg",
-        "images/pashmina-yurak-kok-havorang.jpg",
-        "images/pashmina-yurak-bej-kulrang.jpg",
-        "images/pashmina-yurak-bordo-kulrang.jpg"
-      ],
-      "cover": "images/yurak-boks-1.jpg",
-      "size": "",
-      "size_ru": "",
-      "size_en": "",
-      "material": "",
-      "material_ru": "",
-      "material_en": "",
-      "color": "",
-      "color_ru": "",
-      "color_en": "",
-      "description": "🍫 Shokoladli taklif! Yurakcha qutida ro‘mol yoki pashmina va shokoladli syurpriz, lenta bilan. 4 ta ro‘mol + 1 ta shokolad — 280 000; 5 ta ro‘mol + 1 ta shokolad — 330 000; 1 ta pashmina + 1 ta shokolad — 280 000; 2 ta pashmina + 1 ta shokolad — 430 000 so‘m.",
-      "description_ru": "🍫 Шоколадное предложение! Платки или пашмина и шоколадный сюрприз в коробке-сердце, с лентой. 4 платка + 1 шоколад — 280 000; 5 платков + 1 шоколад — 330 000; 1 пашмина + 1 шоколад — 280 000; 2 пашмины + 1 шоколад — 430 000 сум.",
-      "description_en": "🍫 Chocolate offer! Scarves or pashmina with a chocolate surprise in a heart box, with a ribbon. 4 scarves + 1 chocolate — 280,000; 5 scarves + 1 chocolate — 330,000; 1 pashmina + 1 chocolate — 280,000; 2 pashminas + 1 chocolate — 430,000 UZS.",
-      "details": "🍫 Shokoladli taklif — yurakcha qutida tayyor sovg‘a!\n\n• 4 ta ro‘mol + 1 ta shokolad — 280 000 so‘m\n• 5 ta ro‘mol + 1 ta shokolad — 330 000 so‘m\n• 1 ta pashmina + 1 ta shokolad — 280 000 so‘m\n• 2 ta pashmina + 1 ta shokolad — 430 000 so‘m\n\nHammasi yurakcha qutida, lenta bilan bezatiladi.\n\nBuyurtma uchun Telegram’da menejerimizga yozing: https://t.me/shahnoza_nodirovna",
-      "details_ru": "🍫 Шоколадное предложение — готовый подарок в коробке-сердце!\n\n• 4 платка + 1 шоколад — 280 000 сум\n• 5 платков + 1 шоколад — 330 000 сум\n• 1 пашмина + 1 шоколад — 280 000 сум\n• 2 пашмины + 1 шоколад — 430 000 сум\n\nВсё в коробке-сердце с лентой.\n\nДля заказа напишите нашему менеджеру в Telegram: https://t.me/shahnoza_nodirovna",
-      "details_en": "🍫 Chocolate offer — a ready gift in a heart box!\n\n• 4 scarves + 1 chocolate — 280,000 UZS\n• 5 scarves + 1 chocolate — 330,000 UZS\n• 1 pashmina + 1 chocolate — 280,000 UZS\n• 2 pashminas + 1 chocolate — 430,000 UZS\n\nAll in a heart box with a ribbon.\n\nTo order, message our manager on Telegram: https://t.me/shahnoza_nodirovna",
-      "care": "",
-      "care_ru": "",
-      "care_en": "",
-      "price": "280 000 so‘mdan",
-      "price_ru": "от 280 000 сум",
-      "price_en": "from 280,000 UZS",
-      "price_note": "",
-      "price_note_ru": "",
-      "price_note_en": "",
-      "old_price": "",
-      "old_price_ru": "",
-      "old_price_en": "",
-      "price_number": 280000,
-      "price_usd": 0,
-      "promo3": false,
-      "promo_qty": 0,
-      "promo_total": 0,
-      "promo_usd": 0,
-      "promo_group": "",
-      "badge": "🍫 Shokoladli taklif",
-      "badge_ru": "🍫 С шоколадом",
-      "badge_en": "🍫 With chocolate",
-      "is_new": true,
-      "sold_out": false,
-      "sold_photos": "",
-      "tags": "sovg‘a",
-      "ig_video": "https://www.instagram.com/reel/Dg43cg1o6ss/",
-      "sold_week": 0,
-      "variants": [
-        {
-          "name": "Yurak boks — 5 ta ro‘mol + 1 ta shokolad",
-          "name_ru": "Сердце — 5 платков + 1 шоколад",
-          "name_en": "Heart box — 5 scarves + 1 chocolate",
-          "images": [
-            "images/yurak-boks-3.jpg"
-          ],
-          "price": "330 000 so‘m",
-          "price_ru": "330 000 сум",
-          "price_en": "330,000 UZS",
-          "price_number": 330000
-        },
-        {
-          "name": "Yurak boks — 2 ta pashmina + 1 ta shokolad",
-          "name_ru": "Сердце — 2 пашмины + 1 шоколад",
-          "name_en": "Heart box — 2 pashminas + 1 chocolate",
-          "images": [
-            "images/pashmina-yurak-bordo-yashil-kinder.jpg",
-            "images/yurak-boks-1.jpg",
-            "images/yurak-boks-2.jpg"
-          ],
-          "price": "430 000 so‘m",
-          "price_ru": "430 000 сум",
-          "price_en": "430,000 UZS",
-          "price_number": 430000
-        }
-      ]
-    },
-    {
-      "name": "Ro‘mol + zakolka yurak boks",
-      "name_ru": "Сердце-бокс: платки + заколки",
-      "name_en": "Heart box: scarves + hair clips",
-      "images": [
-        "images/romol-zakolka-yurak-boks-1.jpg"
-      ],
-      "cover": "images/romol-zakolka-yurak-boks-1.jpg",
-      "size": "",
-      "size_ru": "",
-      "size_en": "",
-      "material": "",
-      "material_ru": "",
-      "material_en": "",
-      "color": "",
-      "color_ru": "",
-      "color_en": "",
-      "description": "Yurakcha qutida sovg‘a nabor: 4 ta shoyi ro‘mol, zakolkalar to‘plami va 2 ta yumshoq rezinka. Ro‘mollar va zakolkalarni o‘zingizga yoqqaniga almashtirib beramiz. Narxi 199 000 so‘m.",
-      "description_ru": "Подарочный набор в коробке-сердце: 4 шёлковых платка, набор заколок и 2 мягкие резинки. Платки и заколки можно заменить на другие на ваш выбор. Цена 199 000 сум.",
-      "description_en": "Gift set in a heart box: 4 silky scarves, a set of hair clips and 2 soft scrunchies. Scarves and clips can be swapped for others of your choice. Price 199,000 UZS.",
-      "details": "💝 Ro‘mol + zakolka yurak boks — qizlar uchun tayyor sovg‘a.\n\nIchida: 4 ta naqshli shoyi ro‘mol, zakolkalar to‘plami va 2 ta yumshoq rezinka (oq va jigarrang).\n\nRo‘mol yoki zakolkalar yoqmasa, o‘zingiz tanlagan boshqasiga almashtirib beramiz.\n\nNarxi: 199 000 so‘m.",
-      "details_ru": "💝 Сердце-бокс «платки + заколки» — готовый подарок для девушки.\n\nВнутри: 4 шёлковых платка с узором, набор заколок и 2 мягкие резинки (белая и коричневая).\n\nПлатки и заколки можно заменить на другие — на ваш выбор.\n\nЦена: 199 000 сум.",
-      "details_en": "💝 Scarves + hair clips heart box — a ready gift for her.\n\nInside: 4 patterned silky scarves, a set of hair clips and 2 soft scrunchies (white and brown).\n\nScarves and clips can be swapped for others of your choice.\n\nPrice: 199,000 UZS.",
-      "care": "",
-      "care_ru": "",
-      "care_en": "",
-      "price": "199 000 so‘m",
-      "price_ru": "199 000 сум",
-      "price_en": "199,000 UZS",
-      "price_note": "",
-      "price_note_ru": "",
-      "price_note_en": "",
-      "old_price": "",
-      "old_price_ru": "",
-      "old_price_en": "",
-      "price_number": 199000,
-      "price_usd": 0,
-      "promo3": false,
-      "promo_qty": 0,
-      "promo_total": 0,
-      "promo_usd": 0,
-      "promo_group": "",
-      "badge": "",
-      "badge_ru": "",
-      "badge_en": "",
-      "is_new": true,
-      "sold_out": false,
-      "sold_photos": "",
-      "tags": "sovg‘a",
-      "ig_video": "",
-      "sold_week": 0,
-      "variants": [
-
       ]
     },
     {
@@ -288,152 +266,6 @@
       "sold_week": 0,
       "variants": [
 
-      ]
-    },
-    {
-      "name": "Pashmina + zakolka nabor",
-      "name_ru": "Набор: пашмина + заколки",
-      "name_en": "Set: pashmina + hair clips",
-      "images": [
-        "images/pashmina-zakolka-yurak-1.jpg",
-        "images/pashmina-zakolka-yurak-2.jpg"
-      ],
-      "cover": "images/pashmina-zakolka-yurak-1.jpg",
-      "size": "",
-      "size_ru": "",
-      "size_en": "",
-      "material": "",
-      "material_ru": "",
-      "material_en": "",
-      "color": "",
-      "color_ru": "",
-      "color_en": "",
-      "description": "Yurakcha qutida sovg‘a nabor: pashmina ro‘mol, zakolkalar to‘plami, alohida zakolka va 2 ta yumshoq rezinka. Chegirmada 299 000 so‘m (oldin 410 000 so‘m edi).",
-      "description_ru": "Подарочный набор в коробке-сердце: пашмина, набор заколок, отдельная заколка и 2 мягкие резинки. Со скидкой 299 000 сум (раньше 410 000 сум).",
-      "description_en": "Gift set in a heart box: a pashmina scarf, a set of hair clips, a separate clip and 2 soft scrunchies. On sale: 299,000 UZS (was 410,000 UZS).",
-      "details": "💝 Pashmina + zakolka nabor — qizlar uchun tayyor sovg‘a.\n\nIchida: pashmina ro‘mol, zakolkalar to‘plami, alohida zakolka va 2 ta yumshoq rezinka (oq va jigarrang).\n\nChegirmada: 299 000 so‘m (oldin 410 000 so‘m edi).",
-      "details_ru": "💝 Сердце «пашмина + заколки» — готовый подарок для девушки.\n\nВнутри: пашмина, набор заколок, отдельная заколка и 2 мягкие резинки (белая и коричневая).\n\nСо скидкой: 299 000 сум (раньше 410 000 сум).",
-      "details_en": "💝 Pashmina + hair clips heart box — a ready gift for her.\n\nInside: a pashmina scarf, a set of hair clips, a separate clip and 2 soft scrunchies (white and brown).\n\nOn sale: 299,000 UZS (was 410,000 UZS).",
-      "care": "",
-      "care_ru": "",
-      "care_en": "",
-      "price": "299 000 so‘m",
-      "price_ru": "299 000 сум",
-      "price_en": "299,000 UZS",
-      "price_note": "Chegirmada",
-      "price_note_ru": "Со скидкой",
-      "price_note_en": "On sale",
-      "old_price": "410 000 so‘m",
-      "old_price_ru": "410 000 сум",
-      "old_price_en": "410,000 UZS",
-      "price_number": 299000,
-      "price_usd": 0,
-      "promo3": false,
-      "promo_qty": 0,
-      "promo_total": 0,
-      "promo_usd": 0,
-      "promo_group": "",
-      "badge": "−27%",
-      "badge_ru": "−27%",
-      "badge_en": "−27%",
-      "is_new": true,
-      "sold_out": false,
-      "sold_photos": "",
-      "tags": "sovg‘a",
-      "ig_video": "",
-      "sold_week": 0,
-      "variants": [
-
-      ]
-    },
-    {
-      "name": "Pashmina + sumka yurak boks",
-      "name_ru": "Сердце: пашмина + сумка",
-      "name_en": "Heart box: pashmina + bag",
-      "images": [
-        "images/pashmina-sumka-yurak-2.jpg",
-        "images/pashmina-sumka-yurak-1.jpg",
-        "images/pashmina-sumka-yurak-3.jpg",
-        "images/pashmina-sumka-yurak-4.jpg",
-        "images/pashmina-sumka-yurak-5.jpg"
-      ],
-      "cover": "images/pashmina-sumka-yurak-2.jpg",
-      "size": "",
-      "size_ru": "",
-      "size_en": "",
-      "material": "",
-      "material_ru": "",
-      "material_en": "",
-      "color": "",
-      "color_ru": "",
-      "color_en": "",
-      "description": "Yurakcha qutida sovg‘a nabor: pashmina ro‘mol va ayollar sumkasi. 4 xil sumka: bej silindr, kulrang zanjirli, jigarrang va qora lak. Narxi 330 000 so‘m.",
-      "description_ru": "Подарочный набор в коробке-сердце: пашмина и женская сумка. 4 вида сумок: бежевая цилиндр, серая на цепочке, коричневая и чёрная лаковая. Цена 330 000 сум.",
-      "description_en": "Gift set in a heart box: a pashmina scarf and a women’s bag. 4 bag styles: beige barrel, grey with a chain, brown, and black patent. Price 330,000 UZS.",
-      "details": "💝 Pashmina + sumka yurak boks — sevganlaringiz uchun tayyor sovg‘a.\n\nIchida: pashmina ro‘mol va ayollar sumkasi. Sumkani 4 xildan tanlaysiz: bej silindr, kulrang zanjirli, jigarrang yoki qora lak.\n\nNarxi 330 000 so‘m.",
-      "details_ru": "💝 Сердце «пашмина + сумка» — готовый подарок для любимых.\n\nВнутри: пашмина и женская сумка. Сумку выбираете из 4 видов: бежевая цилиндр, серая на цепочке, коричневая или чёрная лаковая.\n\nЦена 330 000 сум.",
-      "details_en": "💝 Pashmina + bag heart box — a ready gift for your loved ones.\n\nInside: a pashmina scarf and a women’s bag. Choose from 4 bag styles: beige barrel, grey with a chain, brown or black patent.\n\nPrice 330,000 UZS.",
-      "care": "",
-      "care_ru": "",
-      "care_en": "",
-      "price": "330 000 so‘m",
-      "price_ru": "330 000 сум",
-      "price_en": "330,000 UZS",
-      "price_note": "",
-      "price_note_ru": "",
-      "price_note_en": "",
-      "old_price": "",
-      "old_price_ru": "",
-      "old_price_en": "",
-      "price_number": 330000,
-      "price_usd": 0,
-      "promo3": false,
-      "promo_qty": 0,
-      "promo_total": 0,
-      "promo_usd": 0,
-      "promo_group": "",
-      "badge": "",
-      "badge_ru": "",
-      "badge_en": "",
-      "is_new": true,
-      "sold_out": false,
-      "sold_photos": "",
-      "tags": "sovg‘a",
-      "ig_video": "",
-      "sold_week": 0,
-      "variants": [
-        {
-          "name": "Pashmina + sumka — bej silindr sumka",
-          "name_ru": "Пашмина + сумка — бежевая сумка-цилиндр",
-          "name_en": "Pashmina + bag — beige barrel bag",
-          "images": [
-            "images/pashmina-sumka-yurak-1.jpg"
-          ]
-        },
-        {
-          "name": "Pashmina + sumka — kulrang zanjirli sumka",
-          "name_ru": "Пашмина + сумка — серая сумка на цепочке",
-          "name_en": "Pashmina + bag — grey chain bag",
-          "images": [
-            "images/pashmina-sumka-yurak-3.jpg"
-          ]
-        },
-        {
-          "name": "Pashmina + sumka — jigarrang sumka",
-          "name_ru": "Пашмина + сумка — коричневая сумка",
-          "name_en": "Pashmina + bag — brown bag",
-          "images": [
-            "images/pashmina-sumka-yurak-4.jpg"
-          ]
-        },
-        {
-          "name": "Pashmina + sumka — qora lak sumka",
-          "name_ru": "Пашмина + сумка — чёрная лаковая сумка",
-          "name_en": "Pashmina + bag — black patent bag",
-          "images": [
-            "images/pashmina-sumka-yurak-5.jpg"
-          ]
-        }
       ]
     },
     {
@@ -3655,111 +3487,6 @@
       ]
     },
     {
-      "name": "Pashmina yurak nabor",
-      "name_ru": "Набор «Сердце» с пашминой",
-      "name_en": "Pashmina Heart Set",
-      "images": [
-        "images/pashmina-yurak-1.jpg",
-        "images/pashmina-yurak-2.jpg"
-      ],
-      "cover": "images/pashmina-yurak-1.jpg",
-      "size": "",
-      "size_ru": "",
-      "size_en": "",
-      "material": "",
-      "material_ru": "",
-      "material_en": "",
-      "color": "",
-      "color_ru": "",
-      "color_en": "",
-      "description": "Pashmina yurak boks — yurakcha qutida 2 ta katta pashmina ro‘mol, atirgul yoki shokoladli syurpriz va lenta bilan. Pashmina juftligini o‘zingiz tanlaysiz. Narxi 330 000 so‘m.",
-      "description_ru": "Набор «Сердце» — две большие пашмины в коробке-сердце, с розой или шоколадным сюрпризом и лентой. Пару пашмин выбираете сами. Цена 330 000 сум.",
-      "description_en": "Pashmina Heart Set — two large pashmina scarves in a heart box, with a rose or a chocolate surprise and a ribbon. You choose the pair. Price 330,000 UZS.",
-      "details": "💝 Pashmina yurak nabor — sevganlaringiz uchun tayyor sovg‘a.\n\nYurakcha qutiga ikkita pashmina ro‘mol joylanadi, atirgul va lenta bilan bezatiladi.\n\nNarxi 330 000 so‘m.",
-      "details_ru": "💝 Набор «Сердце» — готовый подарок для любимых.\n\nВ коробку-сердце укладываем две пашмины и украшаем розой и лентой.\n\nЦена 330 000 сум.",
-      "details_en": "💝 Pashmina Heart Set — a ready gift for your loved ones.\n\nTwo pashmina scarves are placed in a heart box and finished with a rose and a ribbon.\n\nPrice 330,000 UZS.",
-      "care": "",
-      "care_ru": "",
-      "care_en": "",
-      "price": "330 000 so‘m",
-      "price_ru": "330 000 сум",
-      "price_en": "330,000 UZS",
-      "price_note": "",
-      "price_note_ru": "",
-      "price_note_en": "",
-      "old_price": "",
-      "old_price_ru": "",
-      "old_price_en": "",
-      "price_number": 330000,
-      "price_usd": 0,
-      "promo3": false,
-      "promo_qty": 0,
-      "promo_total": 0,
-      "promo_usd": 0,
-      "promo_group": "",
-      "badge": "",
-      "badge_ru": "",
-      "badge_en": "",
-      "is_new": true,
-      "sold_out": false,
-      "sold_photos": "",
-      "tags": "sovg‘a",
-      "ig_video": "https://www.instagram.com/reel/Dg1zqs5MW4j/",
-      "sold_week": 0,
-      "variants": [
-        {
-          "name": "Pashmina yurak boks — to‘q ko‘k va havorang, atirgul bilan",
-          "name_ru": "Сердце с пашминой — тёмно-синий и голубой, с розой",
-          "name_en": "Pashmina heart box — navy and light blue, with a rose",
-          "images": [
-            "images/pashmina-yurak-kok-havorang.jpg",
-            "images/pashmina-yurak-kok-havorang-gul.jpg",
-            "images/pashmina-yurak-1.jpg",
-            "images/pashmina-yurak-2.jpg"
-          ]
-        },
-        {
-          "name": "Pashmina yurak boks — bordo va to‘q yashil, shokoladli syurpriz bilan",
-          "name_ru": "Сердце с пашминой — бордо и тёмно-зелёный, с шоколадным сюрпризом",
-          "name_en": "Pashmina heart box — burgundy and dark green, with a chocolate surprise",
-          "images": [
-            "images/pashmina-yurak-bordo-yashil-kinder.jpg",
-            "images/yurak-boks-1.jpg",
-            "images/yurak-boks-2.jpg"
-          ],
-          "price": "430 000 so‘m",
-          "price_ru": "430 000 сум",
-          "price_en": "430,000 UZS",
-          "price_number": 430000
-        },
-        {
-          "name": "Pashmina yurak boks — bordo va to‘q yashil",
-          "name_ru": "Сердце с пашминой — бордо и тёмно-зелёный",
-          "name_en": "Pashmina heart box — burgundy and dark green",
-          "images": [
-            "images/pashmina-yurak-bordo-yashil.jpg"
-          ]
-        },
-        {
-          "name": "Pashmina yurak boks — bej-kulrang, oq atirgul bilan",
-          "name_ru": "Сердце с пашминой — бежево-серый, с белой розой",
-          "name_en": "Pashmina heart box — beige grey, with a white rose",
-          "images": [
-            "images/pashmina-yurak-bej-kulrang.jpg"
-          ]
-        },
-        {
-          "name": "Pashmina yurak boks — bordo va to‘q kulrang",
-          "name_ru": "Сердце с пашминой — бордо и тёмно-серый",
-          "name_en": "Pashmina heart box — burgundy and charcoal",
-          "images": [
-            "images/pashmina-yurak-bordo-kulrang.jpg",
-            "images/pashmina-yurak-ikki-xil.jpg"
-          ]
-        }
-      ]
-    },
-    {
       "name": "Angora Oduvanchik sharf",
       "name_ru": "Шарф из ангоры «Одуванчик»",
       "name_en": "Angora Dandelion Scarf",
@@ -4311,61 +4038,6 @@
           "sold_out": false,
           "card_hide": false
         }
-      ]
-    },
-    {
-      "name": "Love boks",
-      "name_ru": "Love Box",
-      "name_en": "Love Box",
-      "images": [
-        "images/love-boks.jpg"
-      ],
-      "cover": "",
-      "size": "Yurakcha quti, 6 ta ro‘mol",
-      "size_ru": "Коробка-сердце, 6 платков",
-      "size_en": "Heart box, 6 scarves",
-      "material": "Premium tvil",
-      "material_ru": "Премиальный твил",
-      "material_en": "Premium twill",
-      "color": "",
-      "color_ru": "",
-      "color_en": "",
-      "description": "Love boks — yurakcha qutida 6 ta premium ro‘mol: Xitoy tvil, O‘zbek ipagi va Kashemir 90 sm kolleksiyalaridan aralash tanlaysiz. Chiroyli bezaklar bilan qadoqlab jo‘natamiz. Narxi 230 000 so‘m.",
-      "description_ru": "Love Box — 6 премиальных платков в коробке-сердце: выбирайте вперемешку из коллекций китайский твил, узбекский шёлк и кашемир 90 см. Красиво упаковываем. Цена 230 000 сум.",
-      "description_en": "Love Box — 6 premium headscarves in a heart-shaped box, mixed from our Chinese twill, Uzbek silk and Cashmere 90 cm collections. Beautifully gift-wrapped. Price 230,000 UZS.",
-      "details": "Sevgan insoningizni xursand qilmoqchimisiz? Love boks — yurakcha qutida 6 ta premium tvil ro‘mol. Chiroyli lentalar va bezaklar bilan qadoqlab jo‘natamiz.\n\nRo‘mollarni o‘zingiz tanlaysiz: Xitoy tvil, O‘zbek ipagi va Kashemir 90 sm kolleksiyalaridan aralash qilib istalgan 6 tasini tanlab olishingiz mumkin.\n\nTo‘plam ko‘rinishini Instagramdagi videoda ko‘ring — «Videoni ko‘rish» tugmasini bosing.\n\nNarxi 230 000 so‘m.\n\nTanlash uchun Telegram’da menejerimizga yozing: https://t.me/shahnoza_nodirovna",
-      "details_ru": "Хотите порадовать любимого человека? Love Box — 6 премиальных твиловых платков в коробке-сердце. Красиво упаковываем с лентами и декором и отправляем.\n\nПлатки выбираете сами: любые 6, вперемешку из коллекций «Китайский твил», «Узбекский шёлк» и «Кашемир 90 см».\n\nКак выглядит набор — смотрите в видео в Instagram: нажмите «Смотреть видео».\n\nЦена 230 000 сум.\n\nДля выбора напишите нашему менеджеру в Telegram: https://t.me/shahnoza_nodirovna",
-      "details_en": "Want to make someone you love happy? The Love Box holds 6 premium twill headscarves in a heart-shaped box, beautifully wrapped with ribbons and decor.\n\nYou choose the scarves yourself: any 6, mixed from our Chinese twill, Uzbek silk and Cashmere 90 cm collections.\n\nSee the box in our Instagram video — tap “Watch video”.\n\nPrice 230,000 UZS.\n\nTo choose, message our manager on Telegram: https://t.me/shahnoza_nodirovna",
-      "care": "",
-      "care_ru": "",
-      "care_en": "",
-      "price": "230 000 so‘m",
-      "price_ru": "230 000 сум",
-      "price_en": "230,000 UZS",
-      "price_note": "Sovg‘a to‘plami",
-      "price_note_ru": "Подарочный набор",
-      "price_note_en": "Gift set",
-      "old_price": "",
-      "old_price_ru": "",
-      "old_price_en": "",
-      "price_number": 230000,
-      "price_usd": 0,
-      "promo3": false,
-      "promo_qty": 0,
-      "promo_total": 0,
-      "promo_usd": 0,
-      "promo_group": "",
-      "badge": "Sovg‘a uchun",
-      "badge_ru": "В подарок",
-      "badge_en": "Gift idea",
-      "is_new": true,
-      "sold_out": false,
-      "sold_photos": "",
-      "tags": "",
-      "ig_video": "https://www.instagram.com/reel/DguDHihxlBu/",
-      "sold_week": 0,
-      "variants": [
-
       ]
     },
     {
@@ -12319,6 +11991,452 @@
           "sold_out": false,
           "card_hide": false
         }
+      ]
+    }
+  ],
+  "arxiv_products": [
+    {
+      "name": "Yurak boks",
+      "name_ru": "Бокс «Сердце»",
+      "name_en": "Heart Box",
+      "images": [
+        "images/yurak-boks-1.jpg",
+        "images/pashmina-yurak-kok-havorang.jpg",
+        "images/pashmina-yurak-bej-kulrang.jpg",
+        "images/pashmina-yurak-bordo-kulrang.jpg"
+      ],
+      "cover": "images/yurak-boks-1.jpg",
+      "size": "",
+      "size_ru": "",
+      "size_en": "",
+      "material": "",
+      "material_ru": "",
+      "material_en": "",
+      "color": "",
+      "color_ru": "",
+      "color_en": "",
+      "description": "🍫 Shokoladli taklif! Yurakcha qutida ro‘mol yoki pashmina va shokoladli syurpriz, lenta bilan. 4 ta ro‘mol + 1 ta shokolad — 280 000; 5 ta ro‘mol + 1 ta shokolad — 330 000; 1 ta pashmina + 1 ta shokolad — 280 000; 2 ta pashmina + 1 ta shokolad — 430 000 so‘m.",
+      "description_ru": "🍫 Шоколадное предложение! Платки или пашмина и шоколадный сюрприз в коробке-сердце, с лентой. 4 платка + 1 шоколад — 280 000; 5 платков + 1 шоколад — 330 000; 1 пашмина + 1 шоколад — 280 000; 2 пашмины + 1 шоколад — 430 000 сум.",
+      "description_en": "🍫 Chocolate offer! Scarves or pashmina with a chocolate surprise in a heart box, with a ribbon. 4 scarves + 1 chocolate — 280,000; 5 scarves + 1 chocolate — 330,000; 1 pashmina + 1 chocolate — 280,000; 2 pashminas + 1 chocolate — 430,000 UZS.",
+      "details": "🍫 Shokoladli taklif — yurakcha qutida tayyor sovg‘a!\n\n• 4 ta ro‘mol + 1 ta shokolad — 280 000 so‘m\n• 5 ta ro‘mol + 1 ta shokolad — 330 000 so‘m\n• 1 ta pashmina + 1 ta shokolad — 280 000 so‘m\n• 2 ta pashmina + 1 ta shokolad — 430 000 so‘m\n\nHammasi yurakcha qutida, lenta bilan bezatiladi.\n\nBuyurtma uchun Telegram’da menejerimizga yozing: https://t.me/shahnoza_nodirovna",
+      "details_ru": "🍫 Шоколадное предложение — готовый подарок в коробке-сердце!\n\n• 4 платка + 1 шоколад — 280 000 сум\n• 5 платков + 1 шоколад — 330 000 сум\n• 1 пашмина + 1 шоколад — 280 000 сум\n• 2 пашмины + 1 шоколад — 430 000 сум\n\nВсё в коробке-сердце с лентой.\n\nДля заказа напишите нашему менеджеру в Telegram: https://t.me/shahnoza_nodirovna",
+      "details_en": "🍫 Chocolate offer — a ready gift in a heart box!\n\n• 4 scarves + 1 chocolate — 280,000 UZS\n• 5 scarves + 1 chocolate — 330,000 UZS\n• 1 pashmina + 1 chocolate — 280,000 UZS\n• 2 pashminas + 1 chocolate — 430,000 UZS\n\nAll in a heart box with a ribbon.\n\nTo order, message our manager on Telegram: https://t.me/shahnoza_nodirovna",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "280 000 so‘mdan",
+      "price_ru": "от 280 000 сум",
+      "price_en": "from 280,000 UZS",
+      "price_note": "",
+      "price_note_ru": "",
+      "price_note_en": "",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 280000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "🍫 Shokoladli taklif",
+      "badge_ru": "🍫 С шоколадом",
+      "badge_en": "🍫 With chocolate",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sovg‘a",
+      "ig_video": "https://www.instagram.com/reel/Dg43cg1o6ss/",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Yurak boks — 5 ta ro‘mol + 1 ta shokolad",
+          "name_ru": "Сердце — 5 платков + 1 шоколад",
+          "name_en": "Heart box — 5 scarves + 1 chocolate",
+          "images": [
+            "images/yurak-boks-3.jpg"
+          ],
+          "price": "330 000 so‘m",
+          "price_ru": "330 000 сум",
+          "price_en": "330,000 UZS",
+          "price_number": 330000
+        },
+        {
+          "name": "Yurak boks — 2 ta pashmina + 1 ta shokolad",
+          "name_ru": "Сердце — 2 пашмины + 1 шоколад",
+          "name_en": "Heart box — 2 pashminas + 1 chocolate",
+          "images": [
+            "images/pashmina-yurak-bordo-yashil-kinder.jpg",
+            "images/yurak-boks-1.jpg",
+            "images/yurak-boks-2.jpg"
+          ],
+          "price": "430 000 so‘m",
+          "price_ru": "430 000 сум",
+          "price_en": "430,000 UZS",
+          "price_number": 430000
+        }
+      ]
+    },
+    {
+      "name": "Ro‘mol + zakolka yurak boks",
+      "name_ru": "Сердце-бокс: платки + заколки",
+      "name_en": "Heart box: scarves + hair clips",
+      "images": [
+        "images/romol-zakolka-yurak-boks-1.jpg"
+      ],
+      "cover": "images/romol-zakolka-yurak-boks-1.jpg",
+      "size": "",
+      "size_ru": "",
+      "size_en": "",
+      "material": "",
+      "material_ru": "",
+      "material_en": "",
+      "color": "",
+      "color_ru": "",
+      "color_en": "",
+      "description": "Yurakcha qutida sovg‘a nabor: 4 ta shoyi ro‘mol, zakolkalar to‘plami va 2 ta yumshoq rezinka. Ro‘mollar va zakolkalarni o‘zingizga yoqqaniga almashtirib beramiz. Narxi 199 000 so‘m.",
+      "description_ru": "Подарочный набор в коробке-сердце: 4 шёлковых платка, набор заколок и 2 мягкие резинки. Платки и заколки можно заменить на другие на ваш выбор. Цена 199 000 сум.",
+      "description_en": "Gift set in a heart box: 4 silky scarves, a set of hair clips and 2 soft scrunchies. Scarves and clips can be swapped for others of your choice. Price 199,000 UZS.",
+      "details": "💝 Ro‘mol + zakolka yurak boks — qizlar uchun tayyor sovg‘a.\n\nIchida: 4 ta naqshli shoyi ro‘mol, zakolkalar to‘plami va 2 ta yumshoq rezinka (oq va jigarrang).\n\nRo‘mol yoki zakolkalar yoqmasa, o‘zingiz tanlagan boshqasiga almashtirib beramiz.\n\nNarxi: 199 000 so‘m.",
+      "details_ru": "💝 Сердце-бокс «платки + заколки» — готовый подарок для девушки.\n\nВнутри: 4 шёлковых платка с узором, набор заколок и 2 мягкие резинки (белая и коричневая).\n\nПлатки и заколки можно заменить на другие — на ваш выбор.\n\nЦена: 199 000 сум.",
+      "details_en": "💝 Scarves + hair clips heart box — a ready gift for her.\n\nInside: 4 patterned silky scarves, a set of hair clips and 2 soft scrunchies (white and brown).\n\nScarves and clips can be swapped for others of your choice.\n\nPrice: 199,000 UZS.",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "199 000 so‘m",
+      "price_ru": "199 000 сум",
+      "price_en": "199,000 UZS",
+      "price_note": "",
+      "price_note_ru": "",
+      "price_note_en": "",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 199000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "",
+      "badge_ru": "",
+      "badge_en": "",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sovg‘a",
+      "ig_video": "",
+      "sold_week": 0,
+      "variants": [
+
+      ]
+    },
+    {
+      "name": "Pashmina + zakolka nabor",
+      "name_ru": "Набор: пашмина + заколки",
+      "name_en": "Set: pashmina + hair clips",
+      "images": [
+        "images/pashmina-zakolka-yurak-1.jpg",
+        "images/pashmina-zakolka-yurak-2.jpg"
+      ],
+      "cover": "images/pashmina-zakolka-yurak-1.jpg",
+      "size": "",
+      "size_ru": "",
+      "size_en": "",
+      "material": "",
+      "material_ru": "",
+      "material_en": "",
+      "color": "",
+      "color_ru": "",
+      "color_en": "",
+      "description": "Yurakcha qutida sovg‘a nabor: pashmina ro‘mol, zakolkalar to‘plami, alohida zakolka va 2 ta yumshoq rezinka. Chegirmada 299 000 so‘m (oldin 410 000 so‘m edi).",
+      "description_ru": "Подарочный набор в коробке-сердце: пашмина, набор заколок, отдельная заколка и 2 мягкие резинки. Со скидкой 299 000 сум (раньше 410 000 сум).",
+      "description_en": "Gift set in a heart box: a pashmina scarf, a set of hair clips, a separate clip and 2 soft scrunchies. On sale: 299,000 UZS (was 410,000 UZS).",
+      "details": "💝 Pashmina + zakolka nabor — qizlar uchun tayyor sovg‘a.\n\nIchida: pashmina ro‘mol, zakolkalar to‘plami, alohida zakolka va 2 ta yumshoq rezinka (oq va jigarrang).\n\nChegirmada: 299 000 so‘m (oldin 410 000 so‘m edi).",
+      "details_ru": "💝 Сердце «пашмина + заколки» — готовый подарок для девушки.\n\nВнутри: пашмина, набор заколок, отдельная заколка и 2 мягкие резинки (белая и коричневая).\n\nСо скидкой: 299 000 сум (раньше 410 000 сум).",
+      "details_en": "💝 Pashmina + hair clips heart box — a ready gift for her.\n\nInside: a pashmina scarf, a set of hair clips, a separate clip and 2 soft scrunchies (white and brown).\n\nOn sale: 299,000 UZS (was 410,000 UZS).",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "299 000 so‘m",
+      "price_ru": "299 000 сум",
+      "price_en": "299,000 UZS",
+      "price_note": "Chegirmada",
+      "price_note_ru": "Со скидкой",
+      "price_note_en": "On sale",
+      "old_price": "410 000 so‘m",
+      "old_price_ru": "410 000 сум",
+      "old_price_en": "410,000 UZS",
+      "price_number": 299000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "−27%",
+      "badge_ru": "−27%",
+      "badge_en": "−27%",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sovg‘a",
+      "ig_video": "",
+      "sold_week": 0,
+      "variants": [
+
+      ]
+    },
+    {
+      "name": "Pashmina + sumka yurak boks",
+      "name_ru": "Сердце: пашмина + сумка",
+      "name_en": "Heart box: pashmina + bag",
+      "images": [
+        "images/pashmina-sumka-yurak-2.jpg",
+        "images/pashmina-sumka-yurak-1.jpg",
+        "images/pashmina-sumka-yurak-3.jpg",
+        "images/pashmina-sumka-yurak-4.jpg",
+        "images/pashmina-sumka-yurak-5.jpg"
+      ],
+      "cover": "images/pashmina-sumka-yurak-2.jpg",
+      "size": "",
+      "size_ru": "",
+      "size_en": "",
+      "material": "",
+      "material_ru": "",
+      "material_en": "",
+      "color": "",
+      "color_ru": "",
+      "color_en": "",
+      "description": "Yurakcha qutida sovg‘a nabor: pashmina ro‘mol va ayollar sumkasi. 4 xil sumka: bej silindr, kulrang zanjirli, jigarrang va qora lak. Narxi 330 000 so‘m.",
+      "description_ru": "Подарочный набор в коробке-сердце: пашмина и женская сумка. 4 вида сумок: бежевая цилиндр, серая на цепочке, коричневая и чёрная лаковая. Цена 330 000 сум.",
+      "description_en": "Gift set in a heart box: a pashmina scarf and a women’s bag. 4 bag styles: beige barrel, grey with a chain, brown, and black patent. Price 330,000 UZS.",
+      "details": "💝 Pashmina + sumka yurak boks — sevganlaringiz uchun tayyor sovg‘a.\n\nIchida: pashmina ro‘mol va ayollar sumkasi. Sumkani 4 xildan tanlaysiz: bej silindr, kulrang zanjirli, jigarrang yoki qora lak.\n\nNarxi 330 000 so‘m.",
+      "details_ru": "💝 Сердце «пашмина + сумка» — готовый подарок для любимых.\n\nВнутри: пашмина и женская сумка. Сумку выбираете из 4 видов: бежевая цилиндр, серая на цепочке, коричневая или чёрная лаковая.\n\nЦена 330 000 сум.",
+      "details_en": "💝 Pashmina + bag heart box — a ready gift for your loved ones.\n\nInside: a pashmina scarf and a women’s bag. Choose from 4 bag styles: beige barrel, grey with a chain, brown or black patent.\n\nPrice 330,000 UZS.",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "330 000 so‘m",
+      "price_ru": "330 000 сум",
+      "price_en": "330,000 UZS",
+      "price_note": "",
+      "price_note_ru": "",
+      "price_note_en": "",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 330000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "",
+      "badge_ru": "",
+      "badge_en": "",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sovg‘a",
+      "ig_video": "",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Pashmina + sumka — bej silindr sumka",
+          "name_ru": "Пашмина + сумка — бежевая сумка-цилиндр",
+          "name_en": "Pashmina + bag — beige barrel bag",
+          "images": [
+            "images/pashmina-sumka-yurak-1.jpg"
+          ]
+        },
+        {
+          "name": "Pashmina + sumka — kulrang zanjirli sumka",
+          "name_ru": "Пашмина + сумка — серая сумка на цепочке",
+          "name_en": "Pashmina + bag — grey chain bag",
+          "images": [
+            "images/pashmina-sumka-yurak-3.jpg"
+          ]
+        },
+        {
+          "name": "Pashmina + sumka — jigarrang sumka",
+          "name_ru": "Пашмина + сумка — коричневая сумка",
+          "name_en": "Pashmina + bag — brown bag",
+          "images": [
+            "images/pashmina-sumka-yurak-4.jpg"
+          ]
+        },
+        {
+          "name": "Pashmina + sumka — qora lak sumka",
+          "name_ru": "Пашмина + сумка — чёрная лаковая сумка",
+          "name_en": "Pashmina + bag — black patent bag",
+          "images": [
+            "images/pashmina-sumka-yurak-5.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pashmina yurak nabor",
+      "name_ru": "Набор «Сердце» с пашминой",
+      "name_en": "Pashmina Heart Set",
+      "images": [
+        "images/pashmina-yurak-1.jpg",
+        "images/pashmina-yurak-2.jpg"
+      ],
+      "cover": "images/pashmina-yurak-1.jpg",
+      "size": "",
+      "size_ru": "",
+      "size_en": "",
+      "material": "",
+      "material_ru": "",
+      "material_en": "",
+      "color": "",
+      "color_ru": "",
+      "color_en": "",
+      "description": "Pashmina yurak boks — yurakcha qutida 2 ta katta pashmina ro‘mol, atirgul yoki shokoladli syurpriz va lenta bilan. Pashmina juftligini o‘zingiz tanlaysiz. Narxi 330 000 so‘m.",
+      "description_ru": "Набор «Сердце» — две большие пашмины в коробке-сердце, с розой или шоколадным сюрпризом и лентой. Пару пашмин выбираете сами. Цена 330 000 сум.",
+      "description_en": "Pashmina Heart Set — two large pashmina scarves in a heart box, with a rose or a chocolate surprise and a ribbon. You choose the pair. Price 330,000 UZS.",
+      "details": "💝 Pashmina yurak nabor — sevganlaringiz uchun tayyor sovg‘a.\n\nYurakcha qutiga ikkita pashmina ro‘mol joylanadi, atirgul va lenta bilan bezatiladi.\n\nNarxi 330 000 so‘m.",
+      "details_ru": "💝 Набор «Сердце» — готовый подарок для любимых.\n\nВ коробку-сердце укладываем две пашмины и украшаем розой и лентой.\n\nЦена 330 000 сум.",
+      "details_en": "💝 Pashmina Heart Set — a ready gift for your loved ones.\n\nTwo pashmina scarves are placed in a heart box and finished with a rose and a ribbon.\n\nPrice 330,000 UZS.",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "330 000 so‘m",
+      "price_ru": "330 000 сум",
+      "price_en": "330,000 UZS",
+      "price_note": "",
+      "price_note_ru": "",
+      "price_note_en": "",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 330000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "",
+      "badge_ru": "",
+      "badge_en": "",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sovg‘a",
+      "ig_video": "https://www.instagram.com/reel/Dg1zqs5MW4j/",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Pashmina yurak boks — to‘q ko‘k va havorang, atirgul bilan",
+          "name_ru": "Сердце с пашминой — тёмно-синий и голубой, с розой",
+          "name_en": "Pashmina heart box — navy and light blue, with a rose",
+          "images": [
+            "images/pashmina-yurak-kok-havorang.jpg",
+            "images/pashmina-yurak-kok-havorang-gul.jpg",
+            "images/pashmina-yurak-1.jpg",
+            "images/pashmina-yurak-2.jpg"
+          ]
+        },
+        {
+          "name": "Pashmina yurak boks — bordo va to‘q yashil, shokoladli syurpriz bilan",
+          "name_ru": "Сердце с пашминой — бордо и тёмно-зелёный, с шоколадным сюрпризом",
+          "name_en": "Pashmina heart box — burgundy and dark green, with a chocolate surprise",
+          "images": [
+            "images/pashmina-yurak-bordo-yashil-kinder.jpg",
+            "images/yurak-boks-1.jpg",
+            "images/yurak-boks-2.jpg"
+          ],
+          "price": "430 000 so‘m",
+          "price_ru": "430 000 сум",
+          "price_en": "430,000 UZS",
+          "price_number": 430000
+        },
+        {
+          "name": "Pashmina yurak boks — bordo va to‘q yashil",
+          "name_ru": "Сердце с пашминой — бордо и тёмно-зелёный",
+          "name_en": "Pashmina heart box — burgundy and dark green",
+          "images": [
+            "images/pashmina-yurak-bordo-yashil.jpg"
+          ]
+        },
+        {
+          "name": "Pashmina yurak boks — bej-kulrang, oq atirgul bilan",
+          "name_ru": "Сердце с пашминой — бежево-серый, с белой розой",
+          "name_en": "Pashmina heart box — beige grey, with a white rose",
+          "images": [
+            "images/pashmina-yurak-bej-kulrang.jpg"
+          ]
+        },
+        {
+          "name": "Pashmina yurak boks — bordo va to‘q kulrang",
+          "name_ru": "Сердце с пашминой — бордо и тёмно-серый",
+          "name_en": "Pashmina heart box — burgundy and charcoal",
+          "images": [
+            "images/pashmina-yurak-bordo-kulrang.jpg",
+            "images/pashmina-yurak-ikki-xil.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Love boks",
+      "name_ru": "Love Box",
+      "name_en": "Love Box",
+      "images": [
+        "images/love-boks.jpg"
+      ],
+      "cover": "",
+      "size": "Yurakcha quti, 6 ta ro‘mol",
+      "size_ru": "Коробка-сердце, 6 платков",
+      "size_en": "Heart box, 6 scarves",
+      "material": "Premium tvil",
+      "material_ru": "Премиальный твил",
+      "material_en": "Premium twill",
+      "color": "",
+      "color_ru": "",
+      "color_en": "",
+      "description": "Love boks — yurakcha qutida 6 ta premium ro‘mol: Xitoy tvil, O‘zbek ipagi va Kashemir 90 sm kolleksiyalaridan aralash tanlaysiz. Chiroyli bezaklar bilan qadoqlab jo‘natamiz. Narxi 230 000 so‘m.",
+      "description_ru": "Love Box — 6 премиальных платков в коробке-сердце: выбирайте вперемешку из коллекций китайский твил, узбекский шёлк и кашемир 90 см. Красиво упаковываем. Цена 230 000 сум.",
+      "description_en": "Love Box — 6 premium headscarves in a heart-shaped box, mixed from our Chinese twill, Uzbek silk and Cashmere 90 cm collections. Beautifully gift-wrapped. Price 230,000 UZS.",
+      "details": "Sevgan insoningizni xursand qilmoqchimisiz? Love boks — yurakcha qutida 6 ta premium tvil ro‘mol. Chiroyli lentalar va bezaklar bilan qadoqlab jo‘natamiz.\n\nRo‘mollarni o‘zingiz tanlaysiz: Xitoy tvil, O‘zbek ipagi va Kashemir 90 sm kolleksiyalaridan aralash qilib istalgan 6 tasini tanlab olishingiz mumkin.\n\nTo‘plam ko‘rinishini Instagramdagi videoda ko‘ring — «Videoni ko‘rish» tugmasini bosing.\n\nNarxi 230 000 so‘m.\n\nTanlash uchun Telegram’da menejerimizga yozing: https://t.me/shahnoza_nodirovna",
+      "details_ru": "Хотите порадовать любимого человека? Love Box — 6 премиальных твиловых платков в коробке-сердце. Красиво упаковываем с лентами и декором и отправляем.\n\nПлатки выбираете сами: любые 6, вперемешку из коллекций «Китайский твил», «Узбекский шёлк» и «Кашемир 90 см».\n\nКак выглядит набор — смотрите в видео в Instagram: нажмите «Смотреть видео».\n\nЦена 230 000 сум.\n\nДля выбора напишите нашему менеджеру в Telegram: https://t.me/shahnoza_nodirovna",
+      "details_en": "Want to make someone you love happy? The Love Box holds 6 premium twill headscarves in a heart-shaped box, beautifully wrapped with ribbons and decor.\n\nYou choose the scarves yourself: any 6, mixed from our Chinese twill, Uzbek silk and Cashmere 90 cm collections.\n\nSee the box in our Instagram video — tap “Watch video”.\n\nPrice 230,000 UZS.\n\nTo choose, message our manager on Telegram: https://t.me/shahnoza_nodirovna",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "230 000 so‘m",
+      "price_ru": "230 000 сум",
+      "price_en": "230,000 UZS",
+      "price_note": "Sovg‘a to‘plami",
+      "price_note_ru": "Подарочный набор",
+      "price_note_en": "Gift set",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 230000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "Sovg‘a uchun",
+      "badge_ru": "В подарок",
+      "badge_en": "Gift idea",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "",
+      "ig_video": "https://www.instagram.com/reel/DguDHihxlBu/",
+      "sold_week": 0,
+      "variants": [
+
       ]
     }
   ]
