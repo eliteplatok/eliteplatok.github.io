@@ -17,9 +17,10 @@
       "name_ru": "Love-бокс — 6 премиальных платков в коробке-сердце",
       "name_en": "Love box — 6 premium scarves in a heart box",
       "images": [
+        "images/love-boks-6-romol-3654.jpg",
         "images/mega-yurak-boks-3595.jpg"
       ],
-      "cover": "images/mega-yurak-boks-3595.jpg",
+      "cover": "images/love-boks-6-romol-3654.jpg",
       "size": "",
       "size_ru": "",
       "size_en": "",
@@ -64,6 +65,16 @@
       "ig_video": "",
       "sold_week": 0,
       "variants": [
+        {
+          "name": "6 ta premium ro‘mol, yurak boks — 199 000",
+          "name_ru": "6 премиальных платков, коробка-сердце — 199 000",
+          "name_en": "6 premium scarves, heart box — 199,000",
+          "images": [
+            "images/love-boks-6-romol-3654.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
         {
           "name": "Shokoladli: 5 ta ro‘mol + 8 ta shokoladli tayoqcha — 299 000",
           "name_ru": "С шоколадом: 5 платков + 8 шоколадных палочек — 299 000",
@@ -2034,6 +2045,536 @@
       ]
     },
     {
+      "name": "Monogramma naqshli popukli sharf",
+      "name_ru": "Шарф с монограммой и бахромой",
+      "name_en": "Monogram scarf with fringe",
+      "images": [
+        "images/monogram-popukli-3598.jpg"
+      ],
+      "cover": "images/monogram-popukli-3598.jpg",
+      "size": "",
+      "size_ru": "",
+      "size_en": "",
+      "material": "Angora",
+      "material_ru": "Ангора",
+      "material_en": "Angora",
+      "color": "8 xil rang",
+      "color_ru": "8 цветов",
+      "color_en": "8 colours",
+      "description": "Yumshoq, issiq sharf — monogramma naqshli, popukli. Kundalik va sovg‘aga.",
+      "description_ru": "Мягкий тёплый шарф с монограммой и бахромой. На каждый день и в подарок.",
+      "description_en": "Soft warm scarf with a monogram pattern and fringe. For everyday and as a gift.",
+      "details": "Yumshoq, issiq sharf — monogramma naqshli, popukli. Kundalik va sovg‘aga.\n\nNarxi: 150 000 so‘m.\n\nBuyurtma uchun Telegram’da menejerimizga yozing: https://t.me/shahnoza_nodirovna",
+      "details_ru": "Мягкий тёплый шарф с монограммой и бахромой. На каждый день и в подарок.\n\nЦена: 150 000 сум.\n\nДля заказа напишите нашему менеджеру в Telegram: https://t.me/shahnoza_nodirovna",
+      "details_en": "Soft warm scarf with a monogram pattern and fringe. For everyday and as a gift.\n\nPrice: 150,000 UZS.\n\nTo order, message our manager on Telegram: https://t.me/shahnoza_nodirovna",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "150 000 so‘m",
+      "price_ru": "150 000 сум",
+      "price_en": "150,000 UZS",
+      "price_note": "",
+      "price_note_ru": "",
+      "price_note_en": "",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 150000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "Yangi",
+      "badge_ru": "Новинка",
+      "badge_en": "New",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sharf",
+      "ig_video": "",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Oq-kulrang",
+          "name_ru": "Бело-серый",
+          "name_en": "White-grey",
+          "images": [
+            "images/monogram-popukli-3598.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Oq-bej",
+          "name_ru": "Бело-бежевый",
+          "name_en": "White-beige",
+          "images": [
+            "images/monogram-popukli-3599.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Karamel",
+          "name_ru": "Карамельный",
+          "name_en": "Caramel",
+          "images": [
+            "images/monogram-popukli-3600.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Oq, to‘q ko‘k naqshli",
+          "name_ru": "Белый с тёмно-синим",
+          "name_en": "White with navy",
+          "images": [
+            "images/monogram-popukli-3601.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Bej",
+          "name_ru": "Бежевый",
+          "name_en": "Beige",
+          "images": [
+            "images/monogram-popukli-3602.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Pushti-bej, ko‘k naqshli",
+          "name_ru": "Розово-бежевый с синим",
+          "name_en": "Pink-beige with blue",
+          "images": [
+            "images/monogram-popukli-3603.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Malina",
+          "name_ru": "Малиновый",
+          "name_en": "Raspberry",
+          "images": [
+            "images/monogram-popukli-3604.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qizil",
+          "name_ru": "Красный",
+          "name_en": "Red",
+          "images": [
+            "images/monogram-popukli-3605.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
+    },
+    {
+      "name": "Gulli kashemir sharf",
+      "name_ru": "Кашемировый шарф с цветами",
+      "name_en": "Floral cashmere scarf",
+      "images": [
+        "images/gulli-kashemir-sharf-3617.jpg"
+      ],
+      "cover": "images/gulli-kashemir-sharf-3617.jpg",
+      "size": "",
+      "size_ru": "",
+      "size_en": "",
+      "material": "Angora",
+      "material_ru": "Ангора",
+      "material_en": "Angora",
+      "color": "4 xil rang",
+      "color_ru": "4 цветов",
+      "color_en": "4 colours",
+      "description": "Mayin kashemir sharf — mayda gulli naqsh, hoshiyali.",
+      "description_ru": "Нежный кашемировый шарф с мелким цветочным узором и каймой.",
+      "description_en": "Soft cashmere scarf with a small floral pattern and border.",
+      "details": "Mayin kashemir sharf — mayda gulli naqsh, hoshiyali.\n\nNarxi: 150 000 so‘m.\n\nBuyurtma uchun Telegram’da menejerimizga yozing: https://t.me/shahnoza_nodirovna",
+      "details_ru": "Нежный кашемировый шарф с мелким цветочным узором и каймой.\n\nЦена: 150 000 сум.\n\nДля заказа напишите нашему менеджеру в Telegram: https://t.me/shahnoza_nodirovna",
+      "details_en": "Soft cashmere scarf with a small floral pattern and border.\n\nPrice: 150,000 UZS.\n\nTo order, message our manager on Telegram: https://t.me/shahnoza_nodirovna",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "150 000 so‘m",
+      "price_ru": "150 000 сум",
+      "price_en": "150,000 UZS",
+      "price_note": "",
+      "price_note_ru": "",
+      "price_note_en": "",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 150000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "Yangi",
+      "badge_ru": "Новинка",
+      "badge_en": "New",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sharf",
+      "ig_video": "",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "To‘q yashil-kulrang",
+          "name_ru": "Тёмно-зелёно-серый",
+          "name_en": "Dark green-grey",
+          "images": [
+            "images/gulli-kashemir-sharf-3617.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Bordo",
+          "name_ru": "Бордовый",
+          "name_en": "Burgundy",
+          "images": [
+            "images/gulli-kashemir-sharf-3618.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "To‘q jigarrang",
+          "name_ru": "Тёмно-коричневый",
+          "name_en": "Dark brown",
+          "images": [
+            "images/gulli-kashemir-sharf-3619.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Xantal",
+          "name_ru": "Горчичный",
+          "name_en": "Mustard",
+          "images": [
+            "images/gulli-kashemir-sharf-3620.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
+    },
+    {
+      "name": "Halqa naqshli popukli sharf",
+      "name_ru": "Шарф с узором-кольцами и бахромой",
+      "name_en": "Ring-pattern scarf with fringe",
+      "images": [
+        "images/halqa-popukli-3623.jpg"
+      ],
+      "cover": "images/halqa-popukli-3623.jpg",
+      "size": "",
+      "size_ru": "",
+      "size_en": "",
+      "material": "Angora",
+      "material_ru": "Ангора",
+      "material_en": "Angora",
+      "color": "4 xil rang",
+      "color_ru": "4 цветов",
+      "color_en": "4 colours",
+      "description": "Issiq sharf — halqa naqshli, popukli, ikki rangli hoshiya bilan.",
+      "description_ru": "Тёплый шарф с узором-кольцами, бахромой и двухцветной каймой.",
+      "description_en": "Warm scarf with a ring pattern, fringe and a two-tone border.",
+      "details": "Issiq sharf — halqa naqshli, popukli, ikki rangli hoshiya bilan.\n\nNarxi: 150 000 so‘m.\n\nBuyurtma uchun Telegram’da menejerimizga yozing: https://t.me/shahnoza_nodirovna",
+      "details_ru": "Тёплый шарф с узором-кольцами, бахромой и двухцветной каймой.\n\nЦена: 150 000 сум.\n\nДля заказа напишите нашему менеджеру в Telegram: https://t.me/shahnoza_nodirovna",
+      "details_en": "Warm scarf with a ring pattern, fringe and a two-tone border.\n\nPrice: 150,000 UZS.\n\nTo order, message our manager on Telegram: https://t.me/shahnoza_nodirovna",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "150 000 so‘m",
+      "price_ru": "150 000 сум",
+      "price_en": "150,000 UZS",
+      "price_note": "",
+      "price_note_ru": "",
+      "price_note_en": "",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 150000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "Yangi",
+      "badge_ru": "Новинка",
+      "badge_en": "New",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sharf",
+      "ig_video": "",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Qora-oq",
+          "name_ru": "Чёрно-белый",
+          "name_en": "Black-white",
+          "images": [
+            "images/halqa-popukli-3623.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Bej",
+          "name_ru": "Бежевый",
+          "name_en": "Beige",
+          "images": [
+            "images/halqa-popukli-3624.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Jigarrang",
+          "name_ru": "Коричневый",
+          "name_en": "Brown",
+          "images": [
+            "images/halqa-popukli-3625.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Bordo-pushti",
+          "name_ru": "Бордово-розовый",
+          "name_en": "Burgundy-pink",
+          "images": [
+            "images/halqa-popukli-3626.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
+    },
+    {
+      "name": "Belgili naqshli yupqa sharf",
+      "name_ru": "Лёгкий шарф с узором-знаками",
+      "name_en": "Light scarf with logo pattern",
+      "images": [
+        "images/belgili-yupqa-3632.jpg"
+      ],
+      "cover": "images/belgili-yupqa-3632.jpg",
+      "size": "",
+      "size_ru": "",
+      "size_en": "",
+      "material": "Angora",
+      "material_ru": "Ангора",
+      "material_en": "Angora",
+      "color": "4 xil rang",
+      "color_ru": "4 цветов",
+      "color_en": "4 colours",
+      "description": "Yengil, mayin sharf — belgili naqsh bilan. Demi-sezon uchun qulay.",
+      "description_ru": "Лёгкий мягкий шарф с узором-знаками. Удобен в межсезонье.",
+      "description_en": "Light soft scarf with a logo pattern. Great for mid-season.",
+      "details": "Yengil, mayin sharf — belgili naqsh bilan. Demi-sezon uchun qulay.\n\nNarxi: 150 000 so‘m.\n\nBuyurtma uchun Telegram’da menejerimizga yozing: https://t.me/shahnoza_nodirovna",
+      "details_ru": "Лёгкий мягкий шарф с узором-знаками. Удобен в межсезонье.\n\nЦена: 150 000 сум.\n\nДля заказа напишите нашему менеджеру в Telegram: https://t.me/shahnoza_nodirovna",
+      "details_en": "Light soft scarf with a logo pattern. Great for mid-season.\n\nPrice: 150,000 UZS.\n\nTo order, message our manager on Telegram: https://t.me/shahnoza_nodirovna",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "150 000 so‘m",
+      "price_ru": "150 000 сум",
+      "price_en": "150,000 UZS",
+      "price_note": "",
+      "price_note_ru": "",
+      "price_note_en": "",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 150000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "Yangi",
+      "badge_ru": "Новинка",
+      "badge_en": "New",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sharf",
+      "ig_video": "",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Kulrang",
+          "name_ru": "Серый",
+          "name_en": "Grey",
+          "images": [
+            "images/belgili-yupqa-3632.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Kulrang-jigarrang",
+          "name_ru": "Серо-коричневый",
+          "name_en": "Grey-brown",
+          "images": [
+            "images/belgili-yupqa-3633.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Zaytun yashil",
+          "name_ru": "Оливковый",
+          "name_en": "Olive green",
+          "images": [
+            "images/belgili-yupqa-3634.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "To‘q ko‘k",
+          "name_ru": "Тёмно-синий",
+          "name_en": "Navy",
+          "images": [
+            "images/belgili-yupqa-3635.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
+    },
+    {
+      "name": "Monogrammali yupqa sharf",
+      "name_ru": "Лёгкий шарф с монограммой",
+      "name_en": "Light monogram scarf",
+      "images": [
+        "images/monogram-yupqa-3648.jpg"
+      ],
+      "cover": "images/monogram-yupqa-3648.jpg",
+      "size": "",
+      "size_ru": "",
+      "size_en": "",
+      "material": "Angora",
+      "material_ru": "Ангора",
+      "material_en": "Angora",
+      "color": "6 xil rang",
+      "color_ru": "6 цветов",
+      "color_en": "6 colours",
+      "description": "Yengil, mayin sharf — monogramma naqshli, hoshiyali. Demi-sezon uchun qulay.",
+      "description_ru": "Лёгкий мягкий шарф с монограммой и каймой. Удобен в межсезонье.",
+      "description_en": "Light soft monogram scarf with a border. Great for mid-season.",
+      "details": "Yengil, mayin sharf — monogramma naqshli, hoshiyali. Demi-sezon uchun qulay.\n\nNarxi: 150 000 so‘m.\n\nBuyurtma uchun Telegram’da menejerimizga yozing: https://t.me/shahnoza_nodirovna",
+      "details_ru": "Лёгкий мягкий шарф с монограммой и каймой. Удобен в межсезонье.\n\nЦена: 150 000 сум.\n\nДля заказа напишите нашему менеджеру в Telegram: https://t.me/shahnoza_nodirovna",
+      "details_en": "Light soft monogram scarf with a border. Great for mid-season.\n\nPrice: 150,000 UZS.\n\nTo order, message our manager on Telegram: https://t.me/shahnoza_nodirovna",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "150 000 so‘m",
+      "price_ru": "150 000 сум",
+      "price_en": "150,000 UZS",
+      "price_note": "",
+      "price_note_ru": "",
+      "price_note_en": "",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 150000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "Yangi",
+      "badge_ru": "Новинка",
+      "badge_en": "New",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sharf",
+      "ig_video": "",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Kulrang-yashil",
+          "name_ru": "Серо-зелёный",
+          "name_en": "Grey-green",
+          "images": [
+            "images/monogram-yupqa-3648.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Moviy",
+          "name_ru": "Голубой",
+          "name_en": "Light blue",
+          "images": [
+            "images/monogram-yupqa-3649.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Pushti-kulrang",
+          "name_ru": "Розово-серый",
+          "name_en": "Pink-grey",
+          "images": [
+            "images/monogram-yupqa-3650.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Bej",
+          "name_ru": "Бежевый",
+          "name_en": "Beige",
+          "images": [
+            "images/monogram-yupqa-3651.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "To‘q ko‘k",
+          "name_ru": "Тёмно-синий",
+          "name_en": "Navy",
+          "images": [
+            "images/monogram-yupqa-3652.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Jigarrang",
+          "name_ru": "Коричневый",
+          "name_en": "Brown",
+          "images": [
+            "images/monogram-yupqa-3653.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
+    },
+    {
       "name": "Katta katakli angora sharf",
       "name_ru": "Шарф из ангоры в крупную клетку",
       "name_en": "Angora Scarf, Large Check",
@@ -3270,6 +3811,36 @@
       "ig_video": "",
       "sold_week": 0,
       "variants": [
+        {
+          "name": "Bordo (yangi)",
+          "name_ru": "Бордовый (новинка)",
+          "name_en": "Burgundy (new)",
+          "images": [
+            "images/oduvanchik-3609.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Jigarrang (yangi)",
+          "name_ru": "Коричневый (новинка)",
+          "name_en": "Brown (new)",
+          "images": [
+            "images/oduvanchik-3610.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Kulrang-jigarrang (yangi)",
+          "name_ru": "Серо-коричневый (новинка)",
+          "name_en": "Grey-brown (new)",
+          "images": [
+            "images/oduvanchik-3611.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
         {
           "name": "Kulrang — oduvanchik",
           "name_ru": "Серый — одуванчик",
@@ -4727,6 +5298,26 @@
       "ig_video": "https://www.instagram.com/reel/DgIArLcMxJD/",
       "sold_week": 59,
       "variants": [
+        {
+          "name": "Bordo, monogrammali (yangi)",
+          "name_ru": "Бордовый с монограммой (новинка)",
+          "name_en": "Burgundy monogram (new)",
+          "images": [
+            "images/kashemir90-3621.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Bej-qora, monogrammali (yangi)",
+          "name_ru": "Бежево-чёрный с монограммой (новинка)",
+          "name_en": "Beige-black monogram (new)",
+          "images": [
+            "images/kashemir90-3622.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
         {
           "name": "№1 Jigarrang, halqali monogramma",
           "name_ru": "№1 Коричневый, монограмма с кольцами",
