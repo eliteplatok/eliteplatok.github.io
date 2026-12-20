@@ -497,7 +497,7 @@
           ],
           "season": "qishki",
           "sold_out": false,
-          "card_hide": false
+          "card_hide": true
         },
         {
           "name": "To‘q jigarrang, mayda gulli, krem hoshiyali — kashemir",
@@ -508,7 +508,7 @@
           ],
           "season": "qishki",
           "sold_out": false,
-          "card_hide": false
+          "card_hide": true
         },
         {
           "name": "Xantal, mayda gulli, krem hoshiyali — kashemir",
@@ -519,7 +519,7 @@
           ],
           "season": "qishki",
           "sold_out": false,
-          "card_hide": false
+          "card_hide": true
         },
         {
           "name": "Jigarrang, qoqi gul naqshli, krem popukli — angora",
@@ -530,7 +530,7 @@
           ],
           "season": "qishki",
           "sold_out": false,
-          "card_hide": false
+          "card_hide": true
         },
         {
           "name": "Kulrang-jigarrang, qoqi gul naqshli, krem popukli — angora",
@@ -541,7 +541,7 @@
           ],
           "season": "qishki",
           "sold_out": false,
-          "card_hide": false
+          "card_hide": true
         },
         {
           "name": "Bej, mayda bodom naqshli, bej popukli — kashemir",
