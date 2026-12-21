@@ -1270,7 +1270,7 @@ function products(id, d, S, alt) {
   const link = d.link_label ? `<a href="${esc(S.instagram)}" ${ext} class="link">${txt(d.link_label)}</a>` : '';
   return `<section ${id ? `id="${id}"` : ''} class="${alt ? 'alt' : ''}"><div class="wrap">
     ${head(d, link)}
-    <div class="grid">${(d.products || []).map(p => card({ ...p, sec: id || 'katalog' }, S)).join('')}</div>
+    <div class="grid">${(d.products || []).filter(p => !p.faqat_bot).map(p => card({ ...p, sec: id || 'katalog' }, S)).join('')}</div>
   </div></section>`;
 }
 
