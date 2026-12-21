@@ -336,61 +336,6 @@
       "sold_week": 50,
       "variants": [
         {
-          "name": "To‘q kulrang, mayda gulli, krem hoshiyali — kashemir",
-          "name_ru": "Тёмно-серый, мелкие цветы, кремовая кайма — кашемир",
-          "name_en": "Charcoal, small flowers, cream border — cashmere",
-          "images": [
-            "images/pashmina-k3617.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": true
-        },
-        {
-          "name": "To‘q jigarrang, mayda gulli, krem hoshiyali — kashemir",
-          "name_ru": "Тёмно-коричневый, мелкие цветы, кремовая кайма — кашемир",
-          "name_en": "Dark brown, small flowers, cream border — cashmere",
-          "images": [
-            "images/pashmina-k3619.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": true
-        },
-        {
-          "name": "Xantal, mayda gulli, krem hoshiyali — kashemir",
-          "name_ru": "Горчичный, мелкие цветы, кремовая кайма — кашемир",
-          "name_en": "Mustard, small flowers, cream border — cashmere",
-          "images": [
-            "images/pashmina-k3620.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": true
-        },
-        {
-          "name": "Jigarrang, qoqi gul naqshli, krem popukli — angora",
-          "name_ru": "Коричневый с одуванчиками, кремовая бахрома — ангора",
-          "name_en": "Brown with dandelions, cream fringe — angora",
-          "images": [
-            "images/pashmina-a3610.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": true
-        },
-        {
-          "name": "Kulrang-jigarrang, qoqi gul naqshli, krem popukli — angora",
-          "name_ru": "Серо-коричневый с одуванчиками, кремовая бахрома — ангора",
-          "name_en": "Taupe with dandelions, cream fringe — angora",
-          "images": [
-            "images/pashmina-a3611.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": true
-        },
-        {
           "name": "Bej, mayda bodom naqshli, bej popukli — kashemir",
           "name_ru": "Бежевый, мелкий пейсли, бежевая бахрома — кашемир",
           "name_en": "Beige, small paisley, beige fringe — cashmere",
@@ -884,106 +829,11 @@
           "card_hide": false
         },
         {
-          "name": "Oq, qora katakli, oq popukli — kashemir",
-          "name_ru": "Белый в чёрную клетку, белая бахрома — кашемир",
-          "name_en": "White with black check, white fringe — cashmere",
-          "images": [
-            "images/pashmina-k3478.jpg",
-            "images/pashmina-k3573.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
-        },
-        {
           "name": "Malina-pushti, mayda halqa naqshli, krem popukli — kashemir",
           "name_ru": "Малиново-розовый с мелкими кольцами, кремовая бахрома — кашемир",
           "name_en": "Raspberry pink, small ring pattern, cream fringe — cashmere",
           "images": [
             "images/pashmina-k3479.jpg"
-          ],
-          "sold_out": true
-        },
-        {
-          "name": "Kulrang-ko‘k, oq katakli — kashemir",
-          "name_ru": "Серо-синий в белую клетку — кашемир",
-          "name_en": "Grey-blue with white check — cashmere",
-          "images": [
-            "images/pashmina-k3480.jpg",
-            "images/pashmina-k3574.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
-        },
-        {
-          "name": "Oq, qizil-yashil-ko‘k shotland katakli — kashemir",
-          "name_ru": "Белый, красно-зелёно-синяя шотландская клетка — кашемир",
-          "name_en": "White, red-green-blue tartan — cashmere",
-          "images": [
-            "images/pashmina-k3575.jpg"
-          ],
-          "sold_out": true
-        },
-        {
-          "name": "Kulrang, qizil-ko‘k shotland katakli — kashemir",
-          "name_ru": "Серый, красно-синяя шотландская клетка — кашемир",
-          "name_en": "Grey, red-blue tartan — cashmere",
-          "images": [
-            "images/pashmina-k3576.jpg"
-          ],
-          "sold_out": true
-        },
-        {
-          "name": "To‘q ko‘k, oq katakli — kashemir",
-          "name_ru": "Тёмно-синий в белую клетку — кашемир",
-          "name_en": "Navy with white check — cashmere",
-          "images": [
-            "images/pashmina-k3577.jpg"
-          ],
-          "sold_out": true
-        },
-        {
-          "name": "To‘q ko‘k, qizil-sariq-yashil shotland katakli — kashemir",
-          "name_ru": "Тёмно-синий, красно-жёлто-зелёная шотландская клетка — кашемир",
-          "name_en": "Navy, red-yellow-green tartan — cashmere",
-          "images": [
-            "images/pashmina-k3579.jpg"
-          ],
-          "sold_out": true
-        },
-        {
-          "name": "Oq-kulrang-qora katakli — kashemir",
-          "name_ru": "Бело-серо-чёрная клетка — кашемир",
-          "name_en": "White-grey-black check — cashmere",
-          "images": [
-            "images/pashmina-k3580.jpg"
-          ],
-          "sold_out": true
-        },
-        {
-          "name": "Qora, oq-kulrang katta katakli — kashemir",
-          "name_ru": "Чёрный, бело-серая крупная клетка — кашемир",
-          "name_en": "Black, white-grey large check — cashmere",
-          "images": [
-            "images/pashmina-k3581.jpg"
-          ],
-          "sold_out": true
-        },
-        {
-          "name": "Bej, qora-oq-qizil klassik katakli — kashemir",
-          "name_ru": "Бежевый, классическая чёрно-бело-красная клетка — кашемир",
-          "name_en": "Beige, classic black-white-red check — cashmere",
-          "images": [
-            "images/pashmina-k3583.jpg",
-            "images/pashmina-k3584.jpg"
-          ],
-          "sold_out": true
-        },
-        {
-          "name": "To‘q ko‘k, havorang-qizil katakli — kashemir",
-          "name_ru": "Тёмно-синий, голубо-красная клетка — кашемир",
-          "name_en": "Navy, light-blue and red check — cashmere",
-          "images": [
-            "images/pashmina-k3585.jpg"
           ],
           "sold_out": true
         },
@@ -1076,23 +926,6 @@
             "images/pashmina-k3457.jpg"
           ],
           "sold_out": true
-        },
-        {
-          "name": "Qizil, och katakli, rangli popukli — kashemir",
-          "name_ru": "Красный в светлую клетку, разноцветная бахрома — кашемир",
-          "name_en": "Red with subtle check, multicolour fringe — cashmere",
-          "images": [
-            "images/pashmina-k3481.jpg"
-          ],
-          "price": "200 000 so‘m",
-          "price_ru": "200 000 сум",
-          "price_en": "200,000 UZS",
-          "price_number": 200000,
-          "price_note": "Yangi yil chegirmasi: 300 000 → 200 000",
-          "price_note_ru": "Новогодняя скидка: 300 000 → 200 000",
-          "price_note_en": "New Year discount: 300,000 → 200,000",
-          "sold_out": true,
-          "card_hide": true
         },
         {
           "name": "Qora-jigarrang, zang rang bodom hoshiyali — kashemir",
@@ -12453,6 +12286,207 @@
       "variants": [
 
       ]
+    }
+  ],
+  "arxiv_variantlar": [
+    {
+      "name": "To‘q kulrang, mayda gulli, krem hoshiyali — kashemir",
+      "name_ru": "Тёмно-серый, мелкие цветы, кремовая кайма — кашемир",
+      "name_en": "Charcoal, small flowers, cream border — cashmere",
+      "images": [
+        "images/pashmina-k3617.jpg"
+      ],
+      "season": "qishki",
+      "sold_out": false,
+      "card_hide": true,
+      "kartochka": "Pashmina ro‘mollar",
+      "sabab": "pashmina emas (2026-12-21)"
+    },
+    {
+      "name": "To‘q jigarrang, mayda gulli, krem hoshiyali — kashemir",
+      "name_ru": "Тёмно-коричневый, мелкие цветы, кремовая кайма — кашемир",
+      "name_en": "Dark brown, small flowers, cream border — cashmere",
+      "images": [
+        "images/pashmina-k3619.jpg"
+      ],
+      "season": "qishki",
+      "sold_out": false,
+      "card_hide": true,
+      "kartochka": "Pashmina ro‘mollar",
+      "sabab": "pashmina emas (2026-12-21)"
+    },
+    {
+      "name": "Xantal, mayda gulli, krem hoshiyali — kashemir",
+      "name_ru": "Горчичный, мелкие цветы, кремовая кайма — кашемир",
+      "name_en": "Mustard, small flowers, cream border — cashmere",
+      "images": [
+        "images/pashmina-k3620.jpg"
+      ],
+      "season": "qishki",
+      "sold_out": false,
+      "card_hide": true,
+      "kartochka": "Pashmina ro‘mollar",
+      "sabab": "pashmina emas (2026-12-21)"
+    },
+    {
+      "name": "Jigarrang, qoqi gul naqshli, krem popukli — angora",
+      "name_ru": "Коричневый с одуванчиками, кремовая бахрома — ангора",
+      "name_en": "Brown with dandelions, cream fringe — angora",
+      "images": [
+        "images/pashmina-a3610.jpg"
+      ],
+      "season": "qishki",
+      "sold_out": false,
+      "card_hide": true,
+      "kartochka": "Pashmina ro‘mollar",
+      "sabab": "pashmina emas (2026-12-21)"
+    },
+    {
+      "name": "Kulrang-jigarrang, qoqi gul naqshli, krem popukli — angora",
+      "name_ru": "Серо-коричневый с одуванчиками, кремовая бахрома — ангора",
+      "name_en": "Taupe with dandelions, cream fringe — angora",
+      "images": [
+        "images/pashmina-a3611.jpg"
+      ],
+      "season": "qishki",
+      "sold_out": false,
+      "card_hide": true,
+      "kartochka": "Pashmina ro‘mollar",
+      "sabab": "pashmina emas (2026-12-21)"
+    },
+    {
+      "name": "Oq, qora katakli, oq popukli — kashemir",
+      "name_ru": "Белый в чёрную клетку, белая бахрома — кашемир",
+      "name_en": "White with black check, white fringe — cashmere",
+      "images": [
+        "images/pashmina-k3478.jpg",
+        "images/pashmina-k3573.jpg"
+      ],
+      "sold_out": true,
+      "card_hide": true,
+      "kartochka": "Pashmina ro‘mollar",
+      "sabab": "pashmina emas (2026-12-21)"
+    },
+    {
+      "name": "Kulrang-ko‘k, oq katakli — kashemir",
+      "name_ru": "Серо-синий в белую клетку — кашемир",
+      "name_en": "Grey-blue with white check — cashmere",
+      "images": [
+        "images/pashmina-k3480.jpg",
+        "images/pashmina-k3574.jpg"
+      ],
+      "sold_out": true,
+      "card_hide": true,
+      "kartochka": "Pashmina ro‘mollar",
+      "sabab": "pashmina emas (2026-12-21)"
+    },
+    {
+      "name": "Oq, qizil-yashil-ko‘k shotland katakli — kashemir",
+      "name_ru": "Белый, красно-зелёно-синяя шотландская клетка — кашемир",
+      "name_en": "White, red-green-blue tartan — cashmere",
+      "images": [
+        "images/pashmina-k3575.jpg"
+      ],
+      "sold_out": true,
+      "kartochka": "Pashmina ro‘mollar",
+      "sabab": "pashmina emas (2026-12-21)"
+    },
+    {
+      "name": "Kulrang, qizil-ko‘k shotland katakli — kashemir",
+      "name_ru": "Серый, красно-синяя шотландская клетка — кашемир",
+      "name_en": "Grey, red-blue tartan — cashmere",
+      "images": [
+        "images/pashmina-k3576.jpg"
+      ],
+      "sold_out": true,
+      "kartochka": "Pashmina ro‘mollar",
+      "sabab": "pashmina emas (2026-12-21)"
+    },
+    {
+      "name": "To‘q ko‘k, oq katakli — kashemir",
+      "name_ru": "Тёмно-синий в белую клетку — кашемир",
+      "name_en": "Navy with white check — cashmere",
+      "images": [
+        "images/pashmina-k3577.jpg"
+      ],
+      "sold_out": true,
+      "kartochka": "Pashmina ro‘mollar",
+      "sabab": "pashmina emas (2026-12-21)"
+    },
+    {
+      "name": "To‘q ko‘k, qizil-sariq-yashil shotland katakli — kashemir",
+      "name_ru": "Тёмно-синий, красно-жёлто-зелёная шотландская клетка — кашемир",
+      "name_en": "Navy, red-yellow-green tartan — cashmere",
+      "images": [
+        "images/pashmina-k3579.jpg"
+      ],
+      "sold_out": true,
+      "kartochka": "Pashmina ro‘mollar",
+      "sabab": "pashmina emas (2026-12-21)"
+    },
+    {
+      "name": "Oq-kulrang-qora katakli — kashemir",
+      "name_ru": "Бело-серо-чёрная клетка — кашемир",
+      "name_en": "White-grey-black check — cashmere",
+      "images": [
+        "images/pashmina-k3580.jpg"
+      ],
+      "sold_out": true,
+      "kartochka": "Pashmina ro‘mollar",
+      "sabab": "pashmina emas (2026-12-21)"
+    },
+    {
+      "name": "Qora, oq-kulrang katta katakli — kashemir",
+      "name_ru": "Чёрный, бело-серая крупная клетка — кашемир",
+      "name_en": "Black, white-grey large check — cashmere",
+      "images": [
+        "images/pashmina-k3581.jpg"
+      ],
+      "sold_out": true,
+      "kartochka": "Pashmina ro‘mollar",
+      "sabab": "pashmina emas (2026-12-21)"
+    },
+    {
+      "name": "Bej, qora-oq-qizil klassik katakli — kashemir",
+      "name_ru": "Бежевый, классическая чёрно-бело-красная клетка — кашемир",
+      "name_en": "Beige, classic black-white-red check — cashmere",
+      "images": [
+        "images/pashmina-k3583.jpg",
+        "images/pashmina-k3584.jpg"
+      ],
+      "sold_out": true,
+      "kartochka": "Pashmina ro‘mollar",
+      "sabab": "pashmina emas (2026-12-21)"
+    },
+    {
+      "name": "To‘q ko‘k, havorang-qizil katakli — kashemir",
+      "name_ru": "Тёмно-синий, голубо-красная клетка — кашемир",
+      "name_en": "Navy, light-blue and red check — cashmere",
+      "images": [
+        "images/pashmina-k3585.jpg"
+      ],
+      "sold_out": true,
+      "kartochka": "Pashmina ro‘mollar",
+      "sabab": "pashmina emas (2026-12-21)"
+    },
+    {
+      "name": "Qizil, och katakli, rangli popukli — kashemir",
+      "name_ru": "Красный в светлую клетку, разноцветная бахрома — кашемир",
+      "name_en": "Red with subtle check, multicolour fringe — cashmere",
+      "images": [
+        "images/pashmina-k3481.jpg"
+      ],
+      "price": "200 000 so‘m",
+      "price_ru": "200 000 сум",
+      "price_en": "200,000 UZS",
+      "price_number": 200000,
+      "price_note": "Yangi yil chegirmasi: 300 000 → 200 000",
+      "price_note_ru": "Новогодняя скидка: 300 000 → 200 000",
+      "price_note_en": "New Year discount: 300,000 → 200,000",
+      "sold_out": true,
+      "card_hide": true,
+      "kartochka": "Pashmina ro‘mollar",
+      "sabab": "pashmina emas (2026-12-21)"
     }
   ]
 }
