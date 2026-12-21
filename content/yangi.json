@@ -332,16 +332,24 @@
       "sold_week": 50,
       "variants": [
         {
-          "name": "Bej, mayda bodom naqshli, bej popukli — qalin kashemir",
-          "name_ru": "Бежевый, мелкий пейсли, бежевая бахрома — плотный кашемир",
-          "name_en": "Beige, small paisley, beige fringe — thick cashmere",
+          "name": "Bordo-qizil, bodom va gulli — kashemir",
+          "name_ru": "Бордово-красный, пейсли и цветы — кашемир",
+          "name_en": "Burgundy red, paisley and flowers — cashmere",
           "images": [
-            "images/pashmina-k3460-y.jpg",
-            "images/pashmina-k3460-yoyilgan.jpg"
+            "images/pashmina-f3312.jpg",
+            "images/pashmina-f8492.jpg",
+            "images/pashmina-f8463.jpg"
           ],
-          "season": "qishki",
+          "price": "200 000 so‘m",
+          "price_ru": "200 000 сум",
+          "price_en": "200,000 UZS",
+          "price_number": 200000,
+          "price_note": "Yangi yil chegirmasi: 300 000 → 200 000",
+          "price_note_ru": "Новогодняя скидка: 300 000 → 200 000",
+          "price_note_en": "New Year discount: 300,000 → 200,000",
           "sold_out": false,
-          "card_hide": false
+          "card_hide": false,
+          "season": "demi"
         },
         {
           "name": "To‘q ko‘k, rangli mayda bodom naqshli — qalin kashemir",
@@ -356,12 +364,31 @@
           "card_hide": false
         },
         {
-          "name": "Oq-havorang, mayda bodom naqshli, oq popukli — qalin kashemir",
-          "name_ru": "Бело-голубой, мелкий пейсли, белая бахрома — плотный кашемир",
-          "name_en": "White-sky blue, small paisley, white fringe — thick cashmere",
+          "name": "Qizil, mayda bodom naqshli — qalin kashemir",
+          "name_ru": "Красный, мелкий пейсли — плотный кашемир",
+          "name_en": "Red, small paisley — thick cashmere",
           "images": [
-            "images/pashmina-k3463-y.jpg",
-            "images/pashmina-k3463-yoyilgan.jpg"
+            "images/pashmina-k3462-y.jpg",
+            "images/pashmina-k3462-yoyilgan.jpg"
+          ],
+          "price": "200 000 so‘m",
+          "price_ru": "200 000 сум",
+          "price_en": "200,000 UZS",
+          "price_number": 200000,
+          "price_note": "Yangi yil chegirmasi: 300 000 → 200 000",
+          "price_note_ru": "Новогодняя скидка: 300 000 → 200 000",
+          "price_note_en": "New Year discount: 300,000 → 200,000",
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Firuza, krem bodom naqshli — qalin kashemir",
+          "name_ru": "Бирюзовый с кремовым пейсли — плотный кашемир",
+          "name_en": "Turquoise with cream paisley — thick cashmere",
+          "images": [
+            "images/pashmina-k3449-y.jpg",
+            "images/pashmina-k3449-yoyilgan.jpg"
           ],
           "season": "qishki",
           "sold_out": false,
@@ -374,6 +401,42 @@
           "images": [
             "images/pashmina-k3451-y.jpg",
             "images/pashmina-k3451-yoyilgan.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Ko‘k, oq bodom naqshli — qalin kashemir",
+          "name_ru": "Синий с белым пейсли — плотный кашемир",
+          "name_en": "Blue with white paisley — thick cashmere",
+          "images": [
+            "images/pashmina-k3455-y.jpg",
+            "images/pashmina-k3455-yoyilgan.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Bej, mayda bodom naqshli, bej popukli — qalin kashemir",
+          "name_ru": "Бежевый, мелкий пейсли, бежевая бахрома — плотный кашемир",
+          "name_en": "Beige, small paisley, beige fringe — thick cashmere",
+          "images": [
+            "images/pashmina-k3460-y.jpg",
+            "images/pashmina-k3460-yoyilgan.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Oq-havorang, mayda bodom naqshli, oq popukli — qalin kashemir",
+          "name_ru": "Бело-голубой, мелкий пейсли, белая бахрома — плотный кашемир",
+          "name_en": "White-sky blue, small paisley, white fringe — thick cashmere",
+          "images": [
+            "images/pashmina-k3463-y.jpg",
+            "images/pashmina-k3463-yoyilgan.jpg"
           ],
           "season": "qishki",
           "sold_out": false,
@@ -415,18 +478,6 @@
           "card_hide": false
         },
         {
-          "name": "Firuza, krem bodom naqshli — qalin kashemir",
-          "name_ru": "Бирюзовый с кремовым пейсли — плотный кашемир",
-          "name_en": "Turquoise with cream paisley — thick cashmere",
-          "images": [
-            "images/pashmina-k3449-y.jpg",
-            "images/pashmina-k3449-yoyilgan.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
           "name": "Malina-pushti, katta bodom naqshli — qalin kashemir",
           "name_ru": "Малиново-розовый, крупный пейсли — плотный кашемир",
           "name_en": "Raspberry pink, large paisley — thick cashmere",
@@ -444,18 +495,6 @@
           "name_en": "White-grey, large paisley, white fringe — thick cashmere",
           "images": [
             "images/pashmina-k3458-y.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Ko‘k, oq bodom naqshli — qalin kashemir",
-          "name_ru": "Синий с белым пейсли — плотный кашемир",
-          "name_en": "Blue with white paisley — thick cashmere",
-          "images": [
-            "images/pashmina-k3455-y.jpg",
-            "images/pashmina-k3455-yoyilgan.jpg"
           ],
           "season": "qishki",
           "sold_out": false,
@@ -828,25 +867,6 @@
           "card_hide": false
         },
         {
-          "name": "Qizil, mayda bodom naqshli — qalin kashemir",
-          "name_ru": "Красный, мелкий пейсли — плотный кашемир",
-          "name_en": "Red, small paisley — thick cashmere",
-          "images": [
-            "images/pashmina-k3462-y.jpg",
-            "images/pashmina-k3462-yoyilgan.jpg"
-          ],
-          "price": "200 000 so‘m",
-          "price_ru": "200 000 сум",
-          "price_en": "200,000 UZS",
-          "price_number": 200000,
-          "price_note": "Yangi yil chegirmasi: 300 000 → 200 000",
-          "price_note_ru": "Новогодняя скидка: 300 000 → 200 000",
-          "price_note_en": "New Year discount: 300,000 → 200,000",
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
           "name": "Qizil, rangli bodom naqshli — qalin kashemir",
           "name_ru": "Красный с разноцветным пейсли — плотный кашемир",
           "name_en": "Red with multicolour paisley — thick cashmere",
@@ -889,26 +909,6 @@
           "name_en": "Red-orange, golden fringe — new",
           "images": [
             "images/pashmina-n3256.jpg"
-          ],
-          "price": "200 000 so‘m",
-          "price_ru": "200 000 сум",
-          "price_en": "200,000 UZS",
-          "price_number": 200000,
-          "price_note": "Yangi yil chegirmasi: 300 000 → 200 000",
-          "price_note_ru": "Новогодняя скидка: 300 000 → 200 000",
-          "price_note_en": "New Year discount: 300,000 → 200,000",
-          "sold_out": false,
-          "card_hide": false,
-          "season": "demi"
-        },
-        {
-          "name": "Bordo-qizil, bodom va gulli — kashemir",
-          "name_ru": "Бордово-красный, пейсли и цветы — кашемир",
-          "name_en": "Burgundy red, paisley and flowers — cashmere",
-          "images": [
-            "images/pashmina-f3312.jpg",
-            "images/pashmina-f8492.jpg",
-            "images/pashmina-f8463.jpg"
           ],
           "price": "200 000 so‘m",
           "price_ru": "200 000 сум",
@@ -11811,17 +11811,6 @@
       "sold_week": 0,
       "variants": [
         {
-          "name": "Yoyilgan — Bej, mayda bodom naqshli, bej popukli — qalin kashemir",
-          "name_ru": "В развёрнутом виде — Бежевый, мелкий пейсли, бежевая бахрома — плотный кашемир",
-          "name_en": "Unfolded — Beige, small paisley, beige fringe — thick cashmere",
-          "images": [
-            "images/pashmina-k3460-yoyilgan.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
           "name": "Yoyilgan — To‘q ko‘k, rangli mayda bodom naqshli — qalin kashemir",
           "name_ru": "В развёрнутом виде — Тёмно-синий, разноцветный мелкий пейсли — плотный кашемир",
           "name_en": "Unfolded — Navy, multicolour small paisley — thick cashmere",
@@ -11833,11 +11822,29 @@
           "card_hide": false
         },
         {
-          "name": "Yoyilgan — Oq-havorang, mayda bodom naqshli, oq popukli — qalin kashemir",
-          "name_ru": "В развёрнутом виде — Бело-голубой, мелкий пейсли, белая бахрома — плотный кашемир",
-          "name_en": "Unfolded — White-sky blue, small paisley, white fringe — thick cashmere",
+          "name": "Yoyilgan — Qizil, mayda bodom naqshli — qalin kashemir",
+          "name_ru": "В развёрнутом виде — Красный, мелкий пейсли — плотный кашемир",
+          "name_en": "Unfolded — Red, small paisley — thick cashmere",
           "images": [
-            "images/pashmina-k3463-yoyilgan.jpg"
+            "images/pashmina-k3462-yoyilgan.jpg"
+          ],
+          "price": "200 000 so‘m",
+          "price_ru": "200 000 сум",
+          "price_en": "200,000 UZS",
+          "price_number": 200000,
+          "price_note": "Yangi yil chegirmasi: 300 000 → 200 000",
+          "price_note_ru": "Новогодняя скидка: 300 000 → 200 000",
+          "price_note_en": "New Year discount: 300,000 → 200,000",
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Yoyilgan — Firuza, krem bodom naqshli — qalin kashemir",
+          "name_ru": "В развёрнутом виде — Бирюзовый с кремовым пейсли — плотный кашемир",
+          "name_en": "Unfolded — Turquoise with cream paisley — thick cashmere",
+          "images": [
+            "images/pashmina-k3449-yoyilgan.jpg"
           ],
           "season": "qishki",
           "sold_out": false,
@@ -11849,6 +11856,39 @@
           "name_en": "Unfolded — White-beige paisley, white fringe — thick cashmere",
           "images": [
             "images/pashmina-k3451-yoyilgan.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Yoyilgan — Ko‘k, oq bodom naqshli — qalin kashemir",
+          "name_ru": "В развёрнутом виде — Синий с белым пейсли — плотный кашемир",
+          "name_en": "Unfolded — Blue with white paisley — thick cashmere",
+          "images": [
+            "images/pashmina-k3455-yoyilgan.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Yoyilgan — Bej, mayda bodom naqshli, bej popukli — qalin kashemir",
+          "name_ru": "В развёрнутом виде — Бежевый, мелкий пейсли, бежевая бахрома — плотный кашемир",
+          "name_en": "Unfolded — Beige, small paisley, beige fringe — thick cashmere",
+          "images": [
+            "images/pashmina-k3460-yoyilgan.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Yoyilgan — Oq-havorang, mayda bodom naqshli, oq popukli — qalin kashemir",
+          "name_ru": "В развёрнутом виде — Бело-голубой, мелкий пейсли, белая бахрома — плотный кашемир",
+          "name_en": "Unfolded — White-sky blue, small paisley, white fringe — thick cashmere",
+          "images": [
+            "images/pashmina-k3463-yoyilgan.jpg"
           ],
           "season": "qishki",
           "sold_out": false,
@@ -11877,33 +11917,11 @@
           "card_hide": false
         },
         {
-          "name": "Yoyilgan — Firuza, krem bodom naqshli — qalin kashemir",
-          "name_ru": "В развёрнутом виде — Бирюзовый с кремовым пейсли — плотный кашемир",
-          "name_en": "Unfolded — Turquoise with cream paisley — thick cashmere",
-          "images": [
-            "images/pashmina-k3449-yoyilgan.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
           "name": "Yoyilgan — Malina-pushti, katta bodom naqshli — qalin kashemir",
           "name_ru": "В развёрнутом виде — Малиново-розовый, крупный пейсли — плотный кашемир",
           "name_en": "Unfolded — Raspberry pink, large paisley — thick cashmere",
           "images": [
             "images/pashmina-k3452-yoyilgan.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Yoyilgan — Ko‘k, oq bodom naqshli — qalin kashemir",
-          "name_ru": "В развёрнутом виде — Синий с белым пейсли — плотный кашемир",
-          "name_en": "Unfolded — Blue with white paisley — thick cashmere",
-          "images": [
-            "images/pashmina-k3455-yoyilgan.jpg"
           ],
           "season": "qishki",
           "sold_out": false,
@@ -12092,24 +12110,6 @@
           "name_en": "Unfolded — Burgundy-red, small paisley — thick cashmere",
           "images": [
             "images/pashmina-k3459-yoyilgan.jpg"
-          ],
-          "price": "200 000 so‘m",
-          "price_ru": "200 000 сум",
-          "price_en": "200,000 UZS",
-          "price_number": 200000,
-          "price_note": "Yangi yil chegirmasi: 300 000 → 200 000",
-          "price_note_ru": "Новогодняя скидка: 300 000 → 200 000",
-          "price_note_en": "New Year discount: 300,000 → 200,000",
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Yoyilgan — Qizil, mayda bodom naqshli — qalin kashemir",
-          "name_ru": "В развёрнутом виде — Красный, мелкий пейсли — плотный кашемир",
-          "name_en": "Unfolded — Red, small paisley — thick cashmere",
-          "images": [
-            "images/pashmina-k3462-yoyilgan.jpg"
           ],
           "price": "200 000 so‘m",
           "price_ru": "200 000 сум",
