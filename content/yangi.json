@@ -6973,9 +6973,9 @@
       "description": "Tvil sholk, 90 × 90 sm — 75 000 so‘m, 3 tasi 100 000 so‘m.",
       "description_ru": "Твил-шёлк, 90 × 90 см — 75 000 сум, 3 шт. 100 000 сум.",
       "description_en": "Twill silk, 90 × 90 cm — 75,000 UZS, 3 for 100,000 UZS.",
-      "details": "Xitoy tvil sholk ro‘mollari — silliq, yengil jiloli mato, boshda chiroyli turadi va shaklini yaxshi ushlaydi. Chetlari mashinada toza bukib tikilgan. O‘lchami 90 × 90 sm.\n\nHozir sotuvda 84 xil print bor: gulli, atirgulli, monogrammali, manzarali, geometrik, nuqtali va shahar xaritasi naqshlari. Qolgan printlar tugagan — ular «tugadi» belgisi bilan ko‘rinadi. Har bir printni tanlab, rasmini ko‘ring.\n\nDonasi 75 000 so‘m, istalgan 3 tasi — 100 000 so‘m (maxsus narx savatda o‘zi hisoblanadi).",
-      "details_ru": "Китайские платки из твил-шёлка — гладкая ткань с лёгким блеском, красиво ложится и хорошо держит форму. Края аккуратно подшиты машинным швом. Размер 90 × 90 см.\n\nСейчас в наличии 84 принта: цветы, розы, монограммы, пейзажи, геометрия, горошек и карта города. Остальные принты закончились — они отмечены «продано». Выберите принт, чтобы посмотреть фото.\n\nЦена 75 000 сум, любые 3 — 100 000 сум (специальная цена считается в корзине автоматически).",
-      "details_en": "Chinese twill silk scarves — smooth fabric with a light sheen that drapes well and holds its shape. Neat machine-stitched hems. Size 90 × 90 cm.\n\n84 prints are in stock now: florals, roses, monograms, scenic, geometric, dots and city maps. The other prints are sold out and marked as such. Pick a print to see its photo.\n\n75,000 UZS each, any 3 for 100,000 UZS (the special price is applied in the cart automatically).",
+      "details": "Xitoy tvil sholk ro‘mollari — silliq, yengil jiloli mato, boshda chiroyli turadi va shaklini yaxshi ushlaydi. Chetlari mashinada toza bukib tikilgan. O‘lchami 90 × 90 sm.\n\nHozir sotuvda 54 xil print bor: gulli, atirgulli, monogrammali, manzarali, geometrik, nuqtali va shahar xaritasi naqshlari. Qolgan printlar tugagan — ular «tugadi» belgisi bilan ko‘rinadi. Har bir printni tanlab, rasmini ko‘ring.\n\nDonasi 75 000 so‘m, istalgan 3 tasi — 100 000 so‘m (maxsus narx savatda o‘zi hisoblanadi).",
+      "details_ru": "Китайские платки из твил-шёлка — гладкая ткань с лёгким блеском, красиво ложится и хорошо держит форму. Края аккуратно подшиты машинным швом. Размер 90 × 90 см.\n\nСейчас в наличии 54 принта: цветы, розы, монограммы, пейзажи, геометрия, горошек и карта города. Остальные принты закончились — они отмечены «продано». Выберите принт, чтобы посмотреть фото.\n\nЦена 75 000 сум, любые 3 — 100 000 сум (специальная цена считается в корзине автоматически).",
+      "details_en": "Chinese twill silk scarves — smooth fabric with a light sheen that drapes well and holds its shape. Neat machine-stitched hems. Size 90 × 90 cm.\n\n54 prints are in stock now: florals, roses, monograms, scenic, geometric, dots and city maps. The other prints are sold out and marked as such. Pick a print to see its photo.\n\n75,000 UZS each, any 3 for 100,000 UZS (the special price is applied in the cart automatically).",
       "care": "30°C da qo‘lda yuving. Siqmang, soyada quriting. Past haroratda teskari tomonidan dazmollang.",
       "care_ru": "Ручная стирка при 30°C. Не отжимать, сушить в тени. Гладить с изнанки при низкой температуре.",
       "care_en": "Hand wash at 30°C. Do not wring, dry in the shade. Iron inside out at low temperature.",
@@ -7378,39 +7378,6 @@
           ]
         },
         {
-          "name": "№97 Qora-kulrang, sariq katakli",
-          "name_ru": "№97 Чёрно-серый в жёлтую клетку",
-          "name_en": "No. 97 Black-grey, yellow check",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/katta-romol-2942.jpg"
-          ]
-        },
-        {
-          "name": "№98 Ko‘k, mayda oq gulli",
-          "name_ru": "№98 Синий, мелкие белые цветы",
-          "name_en": "No. 98 Blue, small white flowers",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/katta-romol-2943.jpg"
-          ]
-        },
-        {
-          "name": "№99 To‘q ko‘k, oq atirgulli",
-          "name_ru": "№99 Тёмно-синий, белые розы",
-          "name_en": "No. 99 Navy, white roses",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/katta-romol-2944.jpg"
-          ]
-        },
-        {
           "name": "№53 To‘q pushti, shahar xaritasi",
           "name_ru": "№53 Сливовый, карта города",
           "name_en": "No. 53 Plum, city map",
@@ -7450,18 +7417,6 @@
           "swatch": "images/xitoy-tvil-55-print.jpg"
         },
         {
-          "name": "№56 Pudra rang naqshli",
-          "name_ru": "№56 Пудровый узор",
-          "name_en": "No. 56 Powder pink pattern",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-56.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-56-print.jpg"
-        },
-        {
           "name": "№57 To‘q ko‘k naqshli",
           "name_ru": "№57 Тёмно-синий узор",
           "name_en": "No. 57 Navy pattern",
@@ -7488,30 +7443,6 @@
           "swatch": "images/xitoy-tvil-58-print.jpg"
         },
         {
-          "name": "№59 Havorang naqshli",
-          "name_ru": "№59 Голубой узор",
-          "name_en": "No. 59 Light blue pattern",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-59.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-59-print.jpg"
-        },
-        {
-          "name": "№60 Bordo-oq naqshli",
-          "name_ru": "№60 Бордово-белый узор",
-          "name_en": "No. 60 Burgundy & white pattern",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-60.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-60-print.jpg"
-        },
-        {
           "name": "№61 Jigarrang, oq gulli",
           "name_ru": "№61 Коричневый, белые цветы",
           "name_en": "No. 61 Brown, white flowers",
@@ -7536,66 +7467,6 @@
             "images/xitoy-tvil-flat-3775.jpg"
           ],
           "swatch": "images/xitoy-tvil-62-print.jpg"
-        },
-        {
-          "name": "№63 Oq-kulrang, sariq naqshli",
-          "name_ru": "№63 Бело-серый с жёлтым",
-          "name_en": "No. 63 White & grey with yellow",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-63.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-63-print.jpg"
-        },
-        {
-          "name": "№64 Kulrang monogramma",
-          "name_ru": "№64 Серая монограмма",
-          "name_en": "No. 64 Grey monogram",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-64.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-64-print.jpg"
-        },
-        {
-          "name": "№65 Havorang monogramma",
-          "name_ru": "№65 Голубая монограмма",
-          "name_en": "No. 65 Light blue monogram",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-65.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-65-print.jpg"
-        },
-        {
-          "name": "№66 Kulrang, shahar xaritasi",
-          "name_ru": "№66 Серый, карта города",
-          "name_en": "No. 66 Grey, city map",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-66.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-66-print.jpg"
-        },
-        {
-          "name": "№67 Oq, gul chizmasi, to‘q ko‘k hoshiya",
-          "name_ru": "№67 Белый, графичные цветы, синяя кайма",
-          "name_en": "No. 67 White line flowers, navy border",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-67.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-67-print.jpg"
         },
         {
           "name": "№68 Bej-jigarrang atirgulli",
@@ -7650,54 +7521,6 @@
           "swatch": "images/xitoy-tvil-71-print.jpg"
         },
         {
-          "name": "№74 Havorang, gulli",
-          "name_ru": "№74 Голубой, цветы",
-          "name_en": "No. 74 Light blue, flowers",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-74.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-74-print.jpg"
-        },
-        {
-          "name": "№75 Oq, qora gulli",
-          "name_ru": "№75 Белый, чёрные цветы",
-          "name_en": "No. 75 White, black flowers",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-75.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-75-print.jpg"
-        },
-        {
-          "name": "№76 Pushti-jigarrang, gulli",
-          "name_ru": "№76 Розово-коричневый, цветы",
-          "name_en": "No. 76 Rose brown, flowers",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-76.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-76-print.jpg"
-        },
-        {
-          "name": "№77 Bej, qora gulli",
-          "name_ru": "№77 Бежевый, чёрные цветы",
-          "name_en": "No. 77 Beige, black flowers",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-77.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-77-print.jpg"
-        },
-        {
           "name": "№78 Oq-bordo, manzarali",
           "name_ru": "№78 Бело-бордовый, пейзаж",
           "name_en": "No. 78 White & burgundy, scenic",
@@ -7724,18 +7547,6 @@
           "swatch": "images/xitoy-tvil-79-print.jpg"
         },
         {
-          "name": "№80 Qora-oq geometrik",
-          "name_ru": "№80 Чёрно-белая геометрия",
-          "name_en": "No. 80 Black & white geometric",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-80.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-80-print.jpg"
-        },
-        {
           "name": "№81 Qora, jigarrang barglar",
           "name_ru": "№81 Чёрный, коричневые листья",
           "name_en": "No. 81 Black, brown leaves",
@@ -7747,66 +7558,6 @@
             "images/xitoy-tvil-flat-3714.jpg"
           ],
           "swatch": "images/xitoy-tvil-81-print.jpg"
-        },
-        {
-          "name": "№82 To‘q ko‘k, yozuvli hoshiya",
-          "name_ru": "№82 Тёмно-синий, кайма с надписями",
-          "name_en": "No. 82 Navy, lettered border",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-82.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-82-print.jpg"
-        },
-        {
-          "name": "№83 To‘q ko‘k-oq romb",
-          "name_ru": "№83 Сине-белые ромбы",
-          "name_en": "No. 83 Navy & white diamonds",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-83.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-83-print.jpg"
-        },
-        {
-          "name": "№84 To‘q ko‘k, oq naqshli",
-          "name_ru": "№84 Тёмно-синий, белый узор",
-          "name_en": "No. 84 Navy, white pattern",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-84.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-84-print.jpg"
-        },
-        {
-          "name": "№85 Kulrang, oq gulli",
-          "name_ru": "№85 Серый, белые цветы",
-          "name_en": "No. 85 Grey, white flowers",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-85.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-85-print.jpg"
-        },
-        {
-          "name": "№86 Kulrang, oq nuqtali",
-          "name_ru": "№86 Серый, белый горошек",
-          "name_en": "No. 86 Grey, white dots",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-86.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-86-print.jpg"
         },
         {
           "name": "№87 Kulrang tangachali",
@@ -7861,116 +7612,6 @@
           "swatch": "images/xitoy-tvil-91-print.jpg"
         },
         {
-          "name": "№93 Qora, oq-oltin gulli",
-          "name_ru": "№93 Чёрный, бело-золотые цветы",
-          "name_en": "No. 93 Black, white & gold flowers",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-93.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-93-print.jpg"
-        },
-        {
-          "name": "№94 Oq, zanjir naqshli",
-          "name_ru": "№94 Белый, узор цепи",
-          "name_en": "No. 94 White chain pattern",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-94.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-94-print.jpg"
-        },
-        {
-          "name": "№1 Ko‘k-oq",
-          "name_ru": "№1 Сине-белый",
-          "name_en": "No. 1 Blue & white",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-1-v2.jpg",
-            "images/xitoy-tvil-1.jpg",
-            "images/tvil55-8-1.jpg",
-            "images/tvil55-8-2.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-1-print.jpg"
-        },
-        {
-          "name": "№2 Ko‘k gulli",
-          "name_ru": "№2 Синий с цветами",
-          "name_en": "No. 2 Blue floral",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-2-v2.jpg",
-            "images/xitoy-tvil-2.jpg",
-            "images/tvil55-1-1.jpg",
-            "images/tvil55-1-2.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-2-print.jpg"
-        },
-        {
-          "name": "№4 Oq, ko‘k nuqtali",
-          "name_ru": "№4 Белый в голубой горошек",
-          "name_en": "No. 4 White, blue dots",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-4-v2.jpg",
-            "images/xitoy-tvil-4.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-4-print.jpg"
-        },
-        {
-          "name": "№9 Havorang panjara",
-          "name_ru": "№9 Голубая решётка",
-          "name_en": "No. 9 Light blue lattice",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-9-v2.jpg",
-            "images/xitoy-tvil-9.jpg",
-            "images/tvil-qoshimcha-5.jpg",
-            "images/tvil-yoyma-9.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-9-print.jpg"
-        },
-        {
-          "name": "№14 Jigarrang monogramma",
-          "name_ru": "№14 Коричневая монограмма",
-          "name_en": "No. 14 Brown monogram",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-14-v2.jpg",
-            "images/tvil55-6-1.jpg",
-            "images/tvil55-6-2.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-14-v2-print.jpg"
-        },
-        {
-          "name": "№19 Qora-oq chiziqli",
-          "name_ru": "№19 Чёрно-белый в полоску",
-          "name_en": "No. 19 Black & white stripes",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/xitoy-tvil-19-v2.jpg",
-            "images/qora-toplam-2.jpg",
-            "images/tvil-yoyma-6.jpg"
-          ],
-          "swatch": "images/xitoy-tvil-19-v2-print.jpg"
-        },
-        {
           "name": "№22 Qora, oq gulli",
           "name_ru": "№22 Чёрный с белыми цветами",
           "name_en": "No. 22 Black, white florals",
@@ -8000,12 +7641,371 @@
           "swatch": "images/xitoy-tvil-30-v2-print.jpg"
         },
         {
+          "name": "№97 Qora-kulrang, sariq katakli",
+          "name_ru": "№97 Чёрно-серый в жёлтую клетку",
+          "name_en": "No. 97 Black-grey, yellow check",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/katta-romol-2942.jpg"
+          ]
+        },
+        {
+          "name": "№98 Ko‘k, mayda oq gulli",
+          "name_ru": "№98 Синий, мелкие белые цветы",
+          "name_en": "No. 98 Blue, small white flowers",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/katta-romol-2943.jpg"
+          ]
+        },
+        {
+          "name": "№99 To‘q ko‘k, oq atirgulli",
+          "name_ru": "№99 Тёмно-синий, белые розы",
+          "name_en": "No. 99 Navy, white roses",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/katta-romol-2944.jpg"
+          ]
+        },
+        {
+          "name": "№56 Pudra rang naqshli",
+          "name_ru": "№56 Пудровый узор",
+          "name_en": "No. 56 Powder pink pattern",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-56.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-56-print.jpg"
+        },
+        {
+          "name": "№59 Havorang naqshli",
+          "name_ru": "№59 Голубой узор",
+          "name_en": "No. 59 Light blue pattern",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-59.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-59-print.jpg"
+        },
+        {
+          "name": "№60 Bordo-oq naqshli",
+          "name_ru": "№60 Бордово-белый узор",
+          "name_en": "No. 60 Burgundy & white pattern",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-60.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-60-print.jpg"
+        },
+        {
+          "name": "№63 Oq-kulrang, sariq naqshli",
+          "name_ru": "№63 Бело-серый с жёлтым",
+          "name_en": "No. 63 White & grey with yellow",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-63.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-63-print.jpg"
+        },
+        {
+          "name": "№64 Kulrang monogramma",
+          "name_ru": "№64 Серая монограмма",
+          "name_en": "No. 64 Grey monogram",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-64.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-64-print.jpg"
+        },
+        {
+          "name": "№65 Havorang monogramma",
+          "name_ru": "№65 Голубая монограмма",
+          "name_en": "No. 65 Light blue monogram",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-65.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-65-print.jpg"
+        },
+        {
+          "name": "№66 Kulrang, shahar xaritasi",
+          "name_ru": "№66 Серый, карта города",
+          "name_en": "No. 66 Grey, city map",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-66.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-66-print.jpg"
+        },
+        {
+          "name": "№67 Oq, gul chizmasi, to‘q ko‘k hoshiya",
+          "name_ru": "№67 Белый, графичные цветы, синяя кайма",
+          "name_en": "No. 67 White line flowers, navy border",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-67.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-67-print.jpg"
+        },
+        {
+          "name": "№74 Havorang, gulli",
+          "name_ru": "№74 Голубой, цветы",
+          "name_en": "No. 74 Light blue, flowers",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-74.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-74-print.jpg"
+        },
+        {
+          "name": "№75 Oq, qora gulli",
+          "name_ru": "№75 Белый, чёрные цветы",
+          "name_en": "No. 75 White, black flowers",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-75.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-75-print.jpg"
+        },
+        {
+          "name": "№76 Pushti-jigarrang, gulli",
+          "name_ru": "№76 Розово-коричневый, цветы",
+          "name_en": "No. 76 Rose brown, flowers",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-76.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-76-print.jpg"
+        },
+        {
+          "name": "№77 Bej, qora gulli",
+          "name_ru": "№77 Бежевый, чёрные цветы",
+          "name_en": "No. 77 Beige, black flowers",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-77.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-77-print.jpg"
+        },
+        {
+          "name": "№80 Qora-oq geometrik",
+          "name_ru": "№80 Чёрно-белая геометрия",
+          "name_en": "No. 80 Black & white geometric",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-80.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-80-print.jpg"
+        },
+        {
+          "name": "№82 To‘q ko‘k, yozuvli hoshiya",
+          "name_ru": "№82 Тёмно-синий, кайма с надписями",
+          "name_en": "No. 82 Navy, lettered border",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-82.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-82-print.jpg"
+        },
+        {
+          "name": "№83 To‘q ko‘k-oq romb",
+          "name_ru": "№83 Сине-белые ромбы",
+          "name_en": "No. 83 Navy & white diamonds",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-83.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-83-print.jpg"
+        },
+        {
+          "name": "№84 To‘q ko‘k, oq naqshli",
+          "name_ru": "№84 Тёмно-синий, белый узор",
+          "name_en": "No. 84 Navy, white pattern",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-84.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-84-print.jpg"
+        },
+        {
+          "name": "№85 Kulrang, oq gulli",
+          "name_ru": "№85 Серый, белые цветы",
+          "name_en": "No. 85 Grey, white flowers",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-85.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-85-print.jpg"
+        },
+        {
+          "name": "№86 Kulrang, oq nuqtali",
+          "name_ru": "№86 Серый, белый горошек",
+          "name_en": "No. 86 Grey, white dots",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-86.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-86-print.jpg"
+        },
+        {
+          "name": "№93 Qora, oq-oltin gulli",
+          "name_ru": "№93 Чёрный, бело-золотые цветы",
+          "name_en": "No. 93 Black, white & gold flowers",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-93.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-93-print.jpg"
+        },
+        {
+          "name": "№94 Oq, zanjir naqshli",
+          "name_ru": "№94 Белый, узор цепи",
+          "name_en": "No. 94 White chain pattern",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-94.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-94-print.jpg"
+        },
+        {
+          "name": "№1 Ko‘k-oq",
+          "name_ru": "№1 Сине-белый",
+          "name_en": "No. 1 Blue & white",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-1-v2.jpg",
+            "images/xitoy-tvil-1.jpg",
+            "images/tvil55-8-1.jpg",
+            "images/tvil55-8-2.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-1-print.jpg"
+        },
+        {
+          "name": "№2 Ko‘k gulli",
+          "name_ru": "№2 Синий с цветами",
+          "name_en": "No. 2 Blue floral",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-2-v2.jpg",
+            "images/xitoy-tvil-2.jpg",
+            "images/tvil55-1-1.jpg",
+            "images/tvil55-1-2.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-2-print.jpg"
+        },
+        {
+          "name": "№4 Oq, ko‘k nuqtali",
+          "name_ru": "№4 Белый в голубой горошек",
+          "name_en": "No. 4 White, blue dots",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-4-v2.jpg",
+            "images/xitoy-tvil-4.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-4-print.jpg"
+        },
+        {
+          "name": "№9 Havorang panjara",
+          "name_ru": "№9 Голубая решётка",
+          "name_en": "No. 9 Light blue lattice",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-9-v2.jpg",
+            "images/xitoy-tvil-9.jpg",
+            "images/tvil-qoshimcha-5.jpg",
+            "images/tvil-yoyma-9.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-9-print.jpg"
+        },
+        {
+          "name": "№14 Jigarrang monogramma",
+          "name_ru": "№14 Коричневая монограмма",
+          "name_en": "No. 14 Brown monogram",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-14-v2.jpg",
+            "images/tvil55-6-1.jpg",
+            "images/tvil55-6-2.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-14-v2-print.jpg"
+        },
+        {
+          "name": "№19 Qora-oq chiziqli",
+          "name_ru": "№19 Чёрно-белый в полоску",
+          "name_en": "No. 19 Black & white stripes",
+          "hex": "",
+          "sold_out": true,
+          "card_hide": true,
+          "images": [
+            "images/xitoy-tvil-19-v2.jpg",
+            "images/qora-toplam-2.jpg",
+            "images/tvil-yoyma-6.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-19-v2-print.jpg"
+        },
+        {
           "name": "№50 Bej, oq gulli",
           "name_ru": "№50 Бежевый, белые цветы",
           "name_en": "No. 50 Beige, white florals",
           "hex": "",
-          "sold_out": false,
-          "card_hide": false,
+          "sold_out": true,
+          "card_hide": true,
           "images": [
             "images/xitoy-tvil-50-v2.jpg",
             "images/tvil-yoyma-13.jpg"
