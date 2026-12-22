@@ -12536,6 +12536,673 @@
         }
       ],
       "faqat_bot": true
+    },
+    {
+      "name": "Yurak boks uchun ro‘mollar (sotuvdagi tvil printlar)",
+      "name_ru": "Платки для бокса-сердца (твил в наличии)",
+      "name_en": "Heart box scarves (twill prints in stock)",
+      "images": [],
+      "cover": "",
+      "size": "90 × 90 sm",
+      "size_ru": "90 × 90 см",
+      "size_en": "90 × 90 cm",
+      "material": "Tvil sholk · chetlari mashinada bukilgan",
+      "material_ru": "Твил-шёлк · края подшиты машинным швом",
+      "material_en": "Twill silk · machine-stitched hems",
+      "color": "Hozir sotuvda 84 xil print: gulli, atirgulli, monogrammali, manzarali, geometrik, nuqtali va shahar xaritasi naqshlari — qora-oq, to‘q ko‘k, havorang, kulrang, bej, jigarrang, pushti, yashil va bordo tuslarda",
+      "color_ru": "Сейчас в наличии 84 принта: цветы, розы, монограммы, пейзажи, геометрия, горошек и карта города — чёрно-белые, тёмно-синие, голубые, серые, бежевые, коричневые, розовые, зелёные и бордовые",
+      "color_en": "84 prints in stock now: florals, roses, monograms, scenic, geometric, dots and city maps in black & white, navy, light blue, grey, beige, brown, pink, green and burgundy",
+      "description": "Yurak boks (200 000 so‘m) uchun ro‘mollar shu sotuvdagi Xitoy tvil printlaridan tanlanadi. Donasi alohida 75 000, 3 tasi 100 000.",
+      "description_ru": "Платки для бокса-сердца (200 000 сум) выбираются из этих твил-принтов в наличии. Отдельно 75 000, 3 шт — 100 000.",
+      "description_en": "Scarves for the heart box (200,000 UZS) are chosen from these twill prints in stock. Single 75,000, any 3 — 100,000.",
+      "details": "",
+      "details_ru": "",
+      "details_en": "",
+      "care": "30°C da qo‘lda yuving. Siqmang, soyada quriting. Past haroratda teskari tomonidan dazmollang.",
+      "care_ru": "Ручная стирка при 30°C. Не отжимать, сушить в тени. Гладить с изнанки при низкой температуре.",
+      "care_en": "Hand wash at 30°C. Do not wring, dry in the shade. Iron inside out at low temperature.",
+      "price": "200 000 so‘m",
+      "price_ru": "200 000 сум",
+      "price_en": "200,000 UZS",
+      "price_note": "",
+      "price_note_ru": "",
+      "price_note_en": "",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 200000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "xitoy-tvil",
+      "badge": "",
+      "badge_ru": "",
+      "badge_en": "",
+      "is_new": false,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "printli",
+      "variants": [
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №100 Oq, qora naqshli gulli",
+          "name_ru": "Платок для бокса-сердца 200 000 — №100 Белый, чёрные цветочные узоры",
+          "name_en": "Heart box 200,000 scarf — No. 100 White, black floral scrolls",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3718.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №101 Oq, qora o‘simlik chizmasi",
+          "name_ru": "Платок для бокса-сердца 200 000 — №101 Белый, чёрный рисунок растений",
+          "name_en": "Heart box 200,000 scarf — No. 101 White, black botanical sketch",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3719.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №102 Qora, oq gul chizmasi",
+          "name_ru": "Платок для бокса-сердца 200 000 — №102 Чёрный, белый цветочный рисунок",
+          "name_en": "Heart box 200,000 scarf — No. 102 Black, white floral sketch",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3720.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №103 Oq, qora gul chizmasi, nuqtali",
+          "name_ru": "Платок для бокса-сердца 200 000 — №103 Белый, чёрные цветы и точки",
+          "name_en": "Heart box 200,000 scarf — No. 103 White, black florals and dots",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3721.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №104 Qora, oq yirik gulli",
+          "name_ru": "Платок для бокса-сердца 200 000 — №104 Чёрный, крупные белые цветы",
+          "name_en": "Heart box 200,000 scarf — No. 104 Black, large white flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3722.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №105 Qora-oq tangachali",
+          "name_ru": "Платок для бокса-сердца 200 000 — №105 Чёрно-белый, чешуйки",
+          "name_en": "Heart box 200,000 scarf — No. 105 Black & white scales",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3724.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №106 Qora, krem gulli, chiziqli hoshiya",
+          "name_ru": "Платок для бокса-сердца 200 000 — №106 Чёрный, кремовые цветы, полоски",
+          "name_en": "Heart box 200,000 scarf — No. 106 Black, cream flowers, striped hem",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3746.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №107 Kulrang leopard",
+          "name_ru": "Платок для бокса-сердца 200 000 — №107 Серый леопард",
+          "name_en": "Heart box 200,000 scarf — No. 107 Grey leopard",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3747.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №108 Kulrang, nozik gulli novdalar",
+          "name_ru": "Платок для бокса-сердца 200 000 — №108 Серый, нежные цветущие ветви",
+          "name_en": "Heart box 200,000 scarf — No. 108 Grey, delicate flowering branches",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3749.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №109 To‘q jigarrang, to‘q sariq gulli",
+          "name_ru": "Платок для бокса-сердца 200 000 — №109 Тёмно-коричневый, оранжевые цветы",
+          "name_en": "Heart box 200,000 scarf — No. 109 Dark brown, orange flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3750.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №110 Pushti, gulli novdalar",
+          "name_ru": "Платок для бокса-сердца 200 000 — №110 Розовый, цветущие ветви",
+          "name_en": "Heart box 200,000 scarf — No. 110 Pink, flowering branches",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3751.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №111 Oq, pushti gulli novdalar",
+          "name_ru": "Платок для бокса-сердца 200 000 — №111 Белый, розовые цветущие ветви",
+          "name_en": "Heart box 200,000 scarf — No. 111 White, pink flowering branches",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3752.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №112 Oq, pushti gulli, pushti hoshiya",
+          "name_ru": "Платок для бокса-сердца 200 000 — №112 Белый, розовые цветы, розовый кант",
+          "name_en": "Heart box 200,000 scarf — No. 112 White, pink flowers, pink hem",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3755.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №113 Oq-malina, manzarali",
+          "name_ru": "Платок для бокса-сердца 200 000 — №113 Бело-малиновый, пейзаж",
+          "name_en": "Heart box 200,000 scarf — No. 113 White & raspberry scenic",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3759.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №114 Oq-havorang, manzarali",
+          "name_ru": "Платок для бокса-сердца 200 000 — №114 Бело-голубой, пейзаж",
+          "name_en": "Heart box 200,000 scarf — No. 114 White & light blue scenic",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3762.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №115 Krem, yashil-sariq katakli",
+          "name_ru": "Платок для бокса-сердца 200 000 — №115 Кремовый, зелёно-жёлтая клетка",
+          "name_en": "Heart box 200,000 scarf — No. 115 Cream, green & yellow check",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3764.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №116 Jigarrang, oq yirik gulli",
+          "name_ru": "Платок для бокса-сердца 200 000 — №116 Коричневый, крупные белые цветы",
+          "name_en": "Heart box 200,000 scarf — No. 116 Brown, large white flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3765.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №117 Jigarrang-siyohrang, manzarali",
+          "name_ru": "Платок для бокса-сердца 200 000 — №117 Коричнево-лиловый, пейзаж",
+          "name_en": "Heart box 200,000 scarf — No. 117 Brown-mauve scenic",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3772.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №118 Krem, jigarrang-kulrang lolalar",
+          "name_ru": "Платок для бокса-сердца 200 000 — №118 Кремовый, коричнево-серые тюльпаны",
+          "name_en": "Heart box 200,000 scarf — No. 118 Cream, brown & grey tulips",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3773.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №119 Bej-oq zebra naqshli",
+          "name_ru": "Платок для бокса-сердца 200 000 — №119 Бежево-белая зебра",
+          "name_en": "Heart box 200,000 scarf — No. 119 Beige & white zebra",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3778.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №120 Kulrang-bej geometrik",
+          "name_ru": "Платок для бокса-сердца 200 000 — №120 Серо-бежевая геометрия",
+          "name_en": "Heart box 200,000 scarf — No. 120 Grey-beige geometric",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3779.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №121 Havorang zebra-leopard",
+          "name_ru": "Платок для бокса-сердца 200 000 — №121 Голубой, зебра и леопард",
+          "name_en": "Heart box 200,000 scarf — No. 121 Light blue zebra & leopard",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3783.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №122 Qora, krem atirgullar",
+          "name_ru": "Платок для бокса-сердца 200 000 — №122 Чёрный, кремовые розы",
+          "name_en": "Heart box 200,000 scarf — No. 122 Black, cream roses",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3787.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №123 To‘q ko‘k, krem atirgullar",
+          "name_ru": "Платок для бокса-сердца 200 000 — №123 Тёмно-синий, кремовые розы",
+          "name_en": "Heart box 200,000 scarf — No. 123 Navy, cream roses",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3792.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №124 To‘q ko‘k leopard",
+          "name_ru": "Платок для бокса-сердца 200 000 — №124 Тёмно-синий леопард",
+          "name_en": "Heart box 200,000 scarf — No. 124 Navy leopard",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3794.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №125 To‘q ko‘k, oq to‘rli naqsh",
+          "name_ru": "Платок для бокса-сердца 200 000 — №125 Тёмно-синий, белая сетка",
+          "name_en": "Heart box 200,000 scarf — No. 125 Navy, white web pattern",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3795.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №126 Jigarrang, ot jabdug‘i naqshli",
+          "name_ru": "Платок для бокса-сердца 200 000 — №126 Коричневый, конская упряжь",
+          "name_en": "Heart box 200,000 scarf — No. 126 Brown, equestrian print",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3796.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №127 Kulrang-bej, ot jabdug‘i naqshli",
+          "name_ru": "Платок для бокса-сердца 200 000 — №127 Серо-бежевый, конская упряжь",
+          "name_en": "Heart box 200,000 scarf — No. 127 Grey-beige, equestrian print",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3797.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №128 Pushti, jigarrang gulchalar",
+          "name_ru": "Платок для бокса-сердца 200 000 — №128 Розовый, коричневые цветочки",
+          "name_en": "Heart box 200,000 scarf — No. 128 Pink, brown blossoms",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3798.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №129 Bej, oq gulchalar",
+          "name_ru": "Платок для бокса-сердца 200 000 — №129 Бежевый, белые цветочки",
+          "name_en": "Heart box 200,000 scarf — No. 129 Beige, white blossoms",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3799.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №130 Bordo, krem lolalar",
+          "name_ru": "Платок для бокса-сердца 200 000 — №130 Бордовый, кремовые тюльпаны",
+          "name_en": "Heart box 200,000 scarf — No. 130 Burgundy, cream tulips",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3800.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №131 Oq, qizil lolalar",
+          "name_ru": "Платок для бокса-сердца 200 000 — №131 Белый, красные тюльпаны",
+          "name_en": "Heart box 200,000 scarf — No. 131 White, red tulips",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3801.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №132 Oq, oltinrang lolalar",
+          "name_ru": "Платок для бокса-сердца 200 000 — №132 Белый, золотистые тюльпаны",
+          "name_en": "Heart box 200,000 scarf — No. 132 White, golden tulips",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3802.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №133 Oq, ko‘k gulli",
+          "name_ru": "Платок для бокса-сердца 200 000 — №133 Белый, синие цветы",
+          "name_en": "Heart box 200,000 scarf — No. 133 White, blue flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3803.jpg"
+          ]
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №53 To‘q pushti, shahar xaritasi",
+          "name_ru": "Платок для бокса-сердца 200 000 — №53 Сливовый, карта города",
+          "name_en": "Heart box 200,000 scarf — No. 53 Plum, city map",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-53.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-53-print.jpg"
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №54 Oq-jigarrang, shahar xaritasi",
+          "name_ru": "Платок для бокса-сердца 200 000 — №54 Бело-коричневый, карта города",
+          "name_en": "Heart box 200,000 scarf — No. 54 White & brown, city map",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-54.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-54-print.jpg"
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №55 Qora-oq naqshli",
+          "name_ru": "Платок для бокса-сердца 200 000 — №55 Чёрно-белый узор",
+          "name_en": "Heart box 200,000 scarf — No. 55 Black & white pattern",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-55.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-55-print.jpg"
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №57 To‘q ko‘k naqshli",
+          "name_ru": "Платок для бокса-сердца 200 000 — №57 Тёмно-синий узор",
+          "name_en": "Heart box 200,000 scarf — No. 57 Navy pattern",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-57.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-57-print.jpg"
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №58 Bej-jigarrang naqshli",
+          "name_ru": "Платок для бокса-сердца 200 000 — №58 Бежево-коричневый узор",
+          "name_en": "Heart box 200,000 scarf — No. 58 Beige & brown pattern",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-58.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-58-print.jpg"
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №61 Jigarrang, oq gulli",
+          "name_ru": "Платок для бокса-сердца 200 000 — №61 Коричневый, белые цветы",
+          "name_en": "Heart box 200,000 scarf — No. 61 Brown, white flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-61-v2.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-61-print.jpg"
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №62 Kulrang-jigarrang, oq gulli",
+          "name_ru": "Платок для бокса-сердца 200 000 — №62 Серо-коричневый, белые цветы",
+          "name_en": "Heart box 200,000 scarf — No. 62 Taupe, white flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-62.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-62-print.jpg"
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №68 Bej-jigarrang atirgulli",
+          "name_ru": "Платок для бокса-сердца 200 000 — №68 Бежево-коричневые розы",
+          "name_en": "Heart box 200,000 scarf — No. 68 Beige & brown roses",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-68.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-68-print.jpg"
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №69 Bej-jigarrang, katta gulli",
+          "name_ru": "Платок для бокса-сердца 200 000 — №69 Бежево-коричневый, крупные цветы",
+          "name_en": "Heart box 200,000 scarf — No. 69 Beige & brown, large flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-69.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-69-print.jpg"
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №70 Oq, kulrang gulli",
+          "name_ru": "Платок для бокса-сердца 200 000 — №70 Белый, серые цветы",
+          "name_en": "Heart box 200,000 scarf — No. 70 White, grey flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-70.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-70-print.jpg"
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №71 Qora, oq gulli",
+          "name_ru": "Платок для бокса-сердца 200 000 — №71 Чёрный, белые цветы",
+          "name_en": "Heart box 200,000 scarf — No. 71 Black, white flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-71.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-71-print.jpg"
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №78 Oq-bordo, manzarali",
+          "name_ru": "Платок для бокса-сердца 200 000 — №78 Бело-бордовый, пейзаж",
+          "name_en": "Heart box 200,000 scarf — No. 78 White & burgundy, scenic",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-78.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-78-print.jpg"
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №79 Qora-oq uchburchakli",
+          "name_ru": "Платок для бокса-сердца 200 000 — №79 Чёрно-белые треугольники",
+          "name_en": "Heart box 200,000 scarf — No. 79 Black & white triangles",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-79.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-79-print.jpg"
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №81 Qora, jigarrang barglar",
+          "name_ru": "Платок для бокса-сердца 200 000 — №81 Чёрный, коричневые листья",
+          "name_en": "Heart box 200,000 scarf — No. 81 Black, brown leaves",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-81.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-81-print.jpg"
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №87 Kulrang tangachali",
+          "name_ru": "Платок для бокса-сердца 200 000 — №87 Серый, чешуйчатый узор",
+          "name_en": "Heart box 200,000 scarf — No. 87 Grey scale pattern",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-87.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-87-print.jpg"
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №88 To‘q ko‘k manzarali",
+          "name_ru": "Платок для бокса-сердца 200 000 — №88 Тёмно-синий пейзаж",
+          "name_en": "Heart box 200,000 scarf — No. 88 Navy scenic",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-88.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-88-print.jpg"
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №90 Bej-havorang abstrakt",
+          "name_ru": "Платок для бокса-сердца 200 000 — №90 Бежево-голубая абстракция",
+          "name_en": "Heart box 200,000 scarf — No. 90 Beige & blue abstract",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-90.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-90-print.jpg"
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №91 Bej, gul chizmasi",
+          "name_ru": "Платок для бокса-сердца 200 000 — №91 Бежевый, графичные цветы",
+          "name_en": "Heart box 200,000 scarf — No. 91 Beige line flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-91.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-91-print.jpg"
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №22 Qora, oq gulli",
+          "name_ru": "Платок для бокса-сердца 200 000 — №22 Чёрный с белыми цветами",
+          "name_en": "Heart box 200,000 scarf — No. 22 Black, white florals",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-22-v2.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-22-v2-print.jpg"
+        },
+        {
+          "name": "Yurak boks 200 000 uchun ro‘mol — №30 Oq-qora manzara",
+          "name_ru": "Платок для бокса-сердца 200 000 — №30 Чёрно-белый пейзаж",
+          "name_en": "Heart box 200,000 scarf — No. 30 Black & white scenic",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-30-v2.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-30-v2-print.jpg"
+        }
+      ],
+      "sold_week": 0,
+      "ig_video": "https://www.instagram.com/reel/Df9oEoCsedR/",
+      "faqat_bot": true
     }
   ],
   "arxiv_products": [
