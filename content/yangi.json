@@ -5856,6 +5856,7 @@
           "card_hide": false,
           "images": [
             "images/organza-n1.jpg",
+            "images/organza-flat-3890.jpg",
             "images/organza-n8.jpg"
           ],
           "swatch": "images/organza-n1-print.jpg"
@@ -5881,6 +5882,7 @@
           "card_hide": false,
           "images": [
             "images/organza-n3.jpg",
+            "images/organza-flat-3889.jpg",
             "images/organza-yangi-1.jpg",
             "images/organza-yangi-3.jpg"
           ],
@@ -5894,7 +5896,8 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
-            "images/organza-n4.jpg"
+            "images/organza-n4.jpg",
+            "images/organza-flat-3891.jpg"
           ],
           "swatch": "images/organza-n4-print.jpg"
         },
@@ -5990,7 +5993,8 @@
           "name_en": "Purple",
           "hex": "#7a4a94",
           "images": [
-            "images/atlas-n1.jpg"
+            "images/atlas-n1.jpg",
+            "images/monoton-tvil-flat-3882.jpg"
           ],
           "sold_out": false,
           "card_hide": false
@@ -6012,7 +6016,8 @@
           "name_en": "Dark grey",
           "hex": "#6d6f7b",
           "images": [
-            "images/atlas-n3.jpg"
+            "images/atlas-n3.jpg",
+            "images/monoton-tvil-flat-3884.jpg"
           ],
           "sold_out": false,
           "card_hide": false
@@ -6023,7 +6028,8 @@
           "name_en": "Light grey",
           "hex": "#c0bfcb",
           "images": [
-            "images/atlas-n4.jpg"
+            "images/atlas-n4.jpg",
+            "images/monoton-tvil-flat-3883.jpg"
           ],
           "sold_out": false,
           "card_hide": false
@@ -6034,7 +6040,8 @@
           "name_en": "Light grey-pink",
           "hex": "#bdb1b4",
           "images": [
-            "images/atlas-n5.jpg"
+            "images/atlas-n5.jpg",
+            "images/monoton-tvil-flat-3885.jpg"
           ],
           "sold_out": false,
           "card_hide": false
@@ -6600,6 +6607,7 @@
           "card_hide": false,
           "images": [
             "images/turkiya-jatka-1.jpg",
+            "images/turkiya-jatka-flat-3872.jpg",
             "images/jatka-bordo-mato.jpg"
           ],
           "swatch": "images/turkiya-jatka-1-print.jpg"
@@ -6613,6 +6621,7 @@
           "card_hide": false,
           "images": [
             "images/turkiya-jatka-2.jpg",
+            "images/turkiya-jatka-flat-3866.jpg",
             "images/birrang-11.jpg"
           ],
           "swatch": "images/turkiya-jatka-2-print.jpg"
@@ -6626,6 +6635,7 @@
           "card_hide": false,
           "images": [
             "images/turkiya-jatka-3.jpg",
+            "images/turkiya-jatka-flat-3871.jpg",
             "images/jatka-fuksiya.jpg",
             "images/birrang-2.jpg"
           ],
@@ -6639,7 +6649,8 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
-            "images/turkiya-jatka-4.jpg"
+            "images/turkiya-jatka-4.jpg",
+            "images/turkiya-jatka-flat-3867.jpg"
           ],
           "swatch": "images/turkiya-jatka-4-print.jpg"
         },
@@ -6651,7 +6662,8 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
-            "images/turkiya-jatka-5.jpg"
+            "images/turkiya-jatka-5.jpg",
+            "images/turkiya-jatka-flat-3873.jpg"
           ],
           "swatch": "images/turkiya-jatka-5-print.jpg"
         },
@@ -6663,7 +6675,8 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
-            "images/turkiya-jatka-6.jpg"
+            "images/turkiya-jatka-6.jpg",
+            "images/turkiya-jatka-flat-3879.jpg"
           ],
           "swatch": "images/turkiya-jatka-6-print.jpg"
         },
@@ -6675,7 +6688,8 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
-            "images/turkiya-jatka-7.jpg"
+            "images/turkiya-jatka-7.jpg",
+            "images/turkiya-jatka-flat-3878.jpg"
           ],
           "swatch": "images/turkiya-jatka-7-print.jpg"
         },
@@ -6688,6 +6702,7 @@
           "card_hide": false,
           "images": [
             "images/turkiya-jatka-8.jpg",
+            "images/turkiya-jatka-flat-3877.jpg",
             "images/jatka-oq.jpg",
             "images/birrang-7.jpg"
           ],
@@ -6715,7 +6730,8 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
-            "images/turkiya-jatka-10.jpg"
+            "images/turkiya-jatka-10.jpg",
+            "images/turkiya-jatka-flat-3876.jpg"
           ],
           "swatch": "images/turkiya-jatka-10-print.jpg"
         },
@@ -6727,7 +6743,8 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
-            "images/turkiya-jatka-11.jpg"
+            "images/turkiya-jatka-11.jpg",
+            "images/turkiya-jatka-flat-3874.jpg"
           ],
           "swatch": "images/turkiya-jatka-11-print.jpg"
         },
