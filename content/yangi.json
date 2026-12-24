@@ -5909,7 +5909,8 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
-            "images/organza-n5.jpg"
+            "images/organza-n5.jpg",
+            "images/organza-flat-3895.jpg"
           ],
           "swatch": "images/organza-n5-print.jpg"
         },
@@ -5922,6 +5923,7 @@
           "card_hide": false,
           "images": [
             "images/organza-n6.jpg",
+            "images/organza-flat-3899.jpg",
             "images/organza-yangi-2.jpg",
             "images/organza-yangi-4.jpg"
           ],
@@ -5935,7 +5937,8 @@
           "sold_out": false,
           "card_hide": false,
           "images": [
-            "images/organza-n7.jpg"
+            "images/organza-n7.jpg",
+            "images/organza-flat-3897.jpg"
           ],
           "swatch": "images/organza-n7-print.jpg"
         }
