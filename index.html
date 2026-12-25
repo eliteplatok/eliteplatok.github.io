@@ -234,6 +234,18 @@
   .pm-thumbs button{flex:0 0 64px;height:84px;border:1px solid transparent;padding:0;cursor:pointer;opacity:.55;transition:.2s;background:none}
   .pm-thumbs button.on{opacity:1;border-color:var(--ink)}
   .pm-thumbs img{width:100%;height:100%;object-fit:cover}
+  .pm-thumbs{scrollbar-width:none;overscroll-behavior-x:contain}.pm-thumbs::-webkit-scrollbar{display:none}
+  .pm-slides{overscroll-behavior-x:contain}
+  .pm-stage{position:relative}
+  .pm-gal .pm-stage .count{bottom:14px;right:14px}
+  .pm-low{position:absolute;left:14px;bottom:14px;z-index:2;max-width:calc(100% - 110px);display:flex;flex-direction:column;align-items:flex-start;gap:8px;pointer-events:none}
+  .pm-cap{background:rgba(20,16,13,.55);color:#fff;font-size:12px;line-height:1.35;padding:5px 10px}
+  .pm-share{position:absolute;right:14px;top:14px;z-index:4;width:44px;height:44px;border:0;border-radius:50%;background:rgba(233,226,217,.92);color:var(--ink);display:grid;place-items:center;cursor:pointer;padding:0}
+  .pm-share svg{width:21px;height:21px}
+  .pm-alt{display:flex;gap:6px;pointer-events:auto}
+  .pm-alt button{width:48px;height:64px;padding:0;border:2px solid rgba(255,255,255,.75);background:none;cursor:pointer;opacity:.85}
+  .pm-alt button.on{border-color:var(--ink);opacity:1}
+  .pm-alt img{display:block;width:100%;height:100%;object-fit:cover}
   .pm-info{padding:56px 56px 80px;position:sticky;top:64px;align-self:start}
   .newb{position:absolute;top:12px;right:12px;z-index:2;font-size:9px;font-weight:500;letter-spacing:.22em;color:#fff;background:rgba(43,38,34,.55);padding:5px 8px 4px 10px;border-radius:2px;backdrop-filter:blur(3px);animation:newBlink 2.6s ease-in-out infinite;pointer-events:none}
   @keyframes newBlink{0%,100%{opacity:.95}50%{opacity:.5}}
@@ -633,7 +645,7 @@ img.so{filter:grayscale(.55) opacity(.5)}
     .acc li b{font-size:22px}
     .pm-top{padding:0 16px}
     .pm-info{padding:28px 16px 50px}
-    .pm-gal .arr{display:none}
+    .pm-gal .arr{width:38px;height:38px;font-size:18px}.pm-gal .arr.prev{left:10px}.pm-gal .arr.next{right:10px}
     .spec div{grid-template-columns:100px 1fr}
     .pm-btns{grid-template-columns:1fr}
   }
@@ -747,15 +759,19 @@ function card(p, S) {
 }
 
 /* --- slider helpers --- */
-function bindSlider(track, root) {
+function bindSlider(track, root, loop) {
   const ds = root.querySelectorAll('.dots i');
-  const go = d => track.scrollBy({ left: d * track.clientWidth, behavior: 'smooth' });
+  const go = d => {
+    const n = track.children.length, k = Math.round(track.scrollLeft / track.clientWidth);
+    if (loop && (k + d < 0 || k + d === loop || k + d >= n)) return track.scrollTo({ left: (k + d < 0 ? loop - 1 : 0) * track.clientWidth, behavior: 'instant' });
+    track.scrollBy({ left: d * track.clientWidth, behavior: 'smooth' });
+  };
   root.querySelector('.arr.prev')?.addEventListener('click', e => { e.stopPropagation(); go(-1); });
   root.querySelector('.arr.next')?.addEventListener('click', e => { e.stopPropagation(); go(1); });
   track.addEventListener('scroll', () => {
     const k = Math.round(track.scrollLeft / track.clientWidth);
     ds.forEach((d, j) => d.classList.toggle('on', j === k));
-    const cnt = root.querySelector('.count'); if (cnt) cnt.textContent = `${k + 1} / ${track.children.length}`;
+    const cnt = root.querySelector('.count'); if (cnt) { cnt.textContent = `${k + 1} / ${loop || track.children.length}`; cnt.hidden = !!loop && k >= loop; }
     root.querySelectorAll('.pm-thumbs button').forEach((b, j) => b.classList.toggle('on', j === k));
     root.querySelectorAll('.sw-mini button').forEach(b => b.classList.toggle('on', +b.dataset.s === k));
     const tag = root.querySelector('.so-tag'); if (tag) tag.hidden = !(track.children[k] && track.children[k].classList.contains('so'));
@@ -764,24 +780,25 @@ function bindSlider(track, root) {
 }
 
 /* --- product window --- */
+// ulashiladigan havola rangning rasm nomi bilan: tartib o‘zgarsa ham o‘sha rangni ochadi
+const vKey = v => String((v && v.ims && v.ims[0]) || '').split('/').pop().replace(/\.\w+$/, '');
 let S_ = {}, pushed = false;
 function openProduct(i, push = true, vi = 0) {
   const p = PRODUCTS[i]; if (!p) return;
   vi = p.vars.length ? Math.max(0, Math.min(p.vars.length - 1, vi | 0)) : 0;
-  const v = p.vars[vi], ims = v ? v.ims : p.ims, sold = !!(p.sold_out || (v && v.sold_out) || stockOf(p, v) === 0), sp = v ? new Set() : soldPhotos(p), soldK = k => sold || sp.has(k + 1), hash = p.slug + (v && vi ? '/' + (vi + 1) : '');
+  // galereya — bitta karusel: hamma ranglarning rasmlari ketma-ket (sotilganlari oxirida); surilganda rang, narx va tugmalar o‘zi almashadi
+  let v, ims, sold, hash;
+  const setV = k => { vi = k; v = p.vars[vi]; ims = v ? v.ims : p.ims; sold = !!(p.sold_out || (v && v.sold_out) || stockOf(p, v) === 0); hash = p.slug + (v && vi ? '/' + (vi + 1) : ''); };
+  setV(vi);
+  const sp = p.vars.length ? new Set() : soldPhotos(p), offV = x => !!(p.sold_out || (x && x.sold_out) || stockOf(p, x) === 0);
+  const order = p.vars.map((x, k) => k).sort((a, b) => offV(p.vars[a]) - offV(p.vars[b]) || a - b);
+  const one = p.vars.length > 1; // bitta surish = bitta rang; rangning qolgan rasmlari — burchakdagi kichik tugmalarda (.pm-alt)
+  const G = p.vars.length ? order.flatMap(k => (one ? p.vars[k].ims.slice(0, 1) : p.vars[k].ims).map(s => ({ s, k, so: offV(p.vars[k]), alt: p.name + ' — ' + p.vars[k].name }))) : ims.map((s, j) => ({ s, k: 0, so: sold || sp.has(j + 1), alt: p.name }));
+  const start = Math.max(0, G.findIndex(x => x.k === vi)), avail = (p.vars.length && G.filter(x => !x.so).length) || G.length; // avail — sotuvdagi rasmlar soni: strelka shu yerda boshiga qaytadi
   const S = S_, pm = document.getElementById('pm');
   const row = (l, v) => v ? `<div><dt>${txt(l)}</dt><dd>${txt(v)}</dd></div>` : '';
   const acc = (t, v, open) => v ? `<details class="acc-item"${open ? ' open' : ''}><summary>${txt(t)}</summary><p>${txt(v)}</p></details>` : '';
-  pm.innerHTML = `
-    ${document.documentElement.classList.contains('min') && S.top_bar ? `<div class="bar pm-bar"><span>${txt(S.top_bar)}${S.flash_to ? ` <b class="ft" data-ft="${esc(S.flash_to)}"></b>` : ''}</span></div>` : ''}
-    <div class="pm-top"><a href="#" class="logo" data-close>${txt(S.logo)}</a><div class="pm-acts"><button class="pm-ic pm-fav${isFav(p.slug) ? ' on' : ''}" data-pfav aria-label="${esc(S.fav_label || 'Saralanganlar')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M18.5 21 12 15.6 5.5 21V4.2c0-.7.5-1.2 1.2-1.2h10.6c.7 0 1.2.5 1.2 1.2z"/></svg></button><button class="pm-ic" data-pcart aria-label="${esc(S.product_add_button)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="n" hidden></span></button><button class="pm-x" data-close>${txt(S.close_label)} <b>×</b></button></div></div>
-    <div class="pm-body">
-      <div class="pm-gal"><span class="so-tag"${soldK(0) ? '' : ' hidden'}>${txt(S.sold_out_label)}</span>
-        <div class="pm-slides">${ims.map((s, k) => `<img class="${soldK(k) ? 'so' : ''}" ${rImg(s, '(max-width:1000px) 100vw, 55vw')} loading="${k ? 'lazy' : 'eager'}" decoding="async" alt="${esc(p.name + (v ? ' — ' + v.name : ''))}" draggable="false">`).join('')}</div>
-        ${ims.length > 1 ? `<button class="arr prev" aria-label="${esc(S_.prev_label)}">‹</button><button class="arr next" aria-label="${esc(S_.next_label)}">›</button>${dots(ims.length)}` : ''}
-        ${ims.length > 1 ? `<div class="pm-thumbs">${ims.map((s, k) => `<button class="${k ? '' : 'on'}" data-k="${k}"><img ${smImg(s, 'alt="" loading="lazy" decoding="async"')}></button>`).join('')}</div>` : ''}
-      </div>
-      <div class="pm-info">
+  const infoHtml = () => `
         ${vP(p, v).badge ? `<span class="badge${p.old_price ? ' dark' : ''}">${txt(p.badge)}${p.flash_to ? ` <b class="ft" data-ft="${esc(p.flash_to)}"></b>` : ''}</span>` : ''}
         <h2>${txt(p.name)}</h2>
         ${priceHtml(vP(p, v))}${stockHtml(p, v)}${soldWeekHtml(p)}
@@ -795,27 +812,63 @@ function openProduct(i, push = true, vi = 0) {
           <button class="btn" data-share>${txt(S.product_share_button)}</button>
         </div>
         ${!p.vars.length && p.ims.length > 4 ? `<div class="allc"><div class="allc-h">${txt(S.product_all_colors)} <span>${p.ims.length}</span></div><div class="allc-g">${p.ims.map((s, k) => `<button data-k="${k}" aria-label="${k + 1}"><img ${smImg(s, 'alt="" loading="lazy" decoding="async"')}></button>`).join('')}</div></div>` : ''}
-        ${acc(S.product_tab_details, p.details, true)}${acc(S.product_tab_care, p.care)}${acc(S.product_tab_delivery, S.delivery_text)}
+        ${acc(S.product_tab_details, p.details, true)}${acc(S.product_tab_care, p.care)}${acc(S.product_tab_delivery, S.delivery_text)}`;
+  pm.innerHTML = `
+    ${document.documentElement.classList.contains('min') && S.top_bar ? `<div class="bar pm-bar"><span>${txt(S.top_bar)}${S.flash_to ? ` <b class="ft" data-ft="${esc(S.flash_to)}"></b>` : ''}</span></div>` : ''}
+    <div class="pm-top"><a href="#" class="logo" data-close>${txt(S.logo)}</a><div class="pm-acts"><button class="pm-ic pm-fav${isFav(p.slug) ? ' on' : ''}" data-pfav aria-label="${esc(S.fav_label || 'Saralanganlar')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M18.5 21 12 15.6 5.5 21V4.2c0-.7.5-1.2 1.2-1.2h10.6c.7 0 1.2.5 1.2 1.2z"/></svg></button><button class="pm-ic" data-pcart aria-label="${esc(S.product_add_button)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="n" hidden></span></button><button class="pm-x" data-close>${txt(S.close_label)} <b>×</b></button></div></div>
+    <div class="pm-body">
+      <div class="pm-gal"><div class="pm-stage"><button class="pm-share" data-pshare aria-label="${esc(S.product_share_button)}" title="${esc(S.product_share_button)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7.5 7.5 12 3l4.5 4.5"/><path d="M5 12v7.5c0 .8.7 1.5 1.5 1.5h11c.8 0 1.5-.7 1.5-1.5V12"/></svg></button><span class="so-tag"${G[start] && G[start].so ? '' : ' hidden'}>${txt(S.sold_out_label)}</span>
+        <div class="pm-slides">${G.map((g, k) => `<img class="${g.so ? 'so' : ''}" ${rImg(g.s, '(max-width:1000px) 100vw, 55vw')} loading="${Math.abs(k - start) < 2 ? 'eager' : 'lazy'}" decoding="async" alt="${esc(g.alt)}" draggable="false">`).join('')}</div>
+        ${G.length > 1 ? `<button class="arr prev" aria-label="${esc(S_.prev_label)}">‹</button><button class="arr next" aria-label="${esc(S_.next_label)}">›</button>${dots(avail)}` : ''}
+        ${one ? `<div class="pm-low"><div class="pm-alt"></div><div class="pm-cap">${txt(v.name)}</div></div>` : ''}</div>
+        ${G.length > 1 ? `<div class="pm-thumbs">${G.map((g, k) => `<button class="${k === start ? 'on' : ''}" data-k="${k}" aria-label="${esc(g.alt)}"><img ${smImg(g.s, 'alt="" loading="lazy" decoding="async"')}></button>`).join('')}</div>` : ''}
       </div>
+      <div class="pm-info">${infoHtml()}</div>
     </div>`;
   const track = pm.querySelector('.pm-slides');
-  bindSlider(track, pm.querySelector('.pm-gal'));
-  pm.querySelectorAll('.pm-thumbs button').forEach(b => b.onclick = () => track.scrollTo({ left: b.dataset.k * track.clientWidth, behavior: 'smooth' }));
-  pm.querySelectorAll('.allc-g button').forEach(b => b.onclick = () => {
-    if (getComputedStyle(track).display === 'block') { const im = track.children[b.dataset.k]; pm.scrollTo({ top: im.getBoundingClientRect().top - pm.getBoundingClientRect().top + pm.scrollTop - 64, behavior: 'smooth' }); return; }
-    track.scrollTo({ left: b.dataset.k * track.clientWidth });
-    pm.scrollTo({ top: 0, behavior: 'smooth' });
-  });
-  pm.querySelectorAll('.sw-g button').forEach(b => b.onclick = () => { const st = pm.scrollTop; openProduct(i, true, +b.dataset.v); pm.scrollTop = st;
-    const g = pm.querySelector(".pm-gal").getBoundingClientRect(); if (g.bottom < 120) pm.scrollTo({ top: 0, behavior: "smooth" }); });
+  bindSlider(track, pm.querySelector('.pm-gal'), avail);
+  const strip = pm.querySelector('.pm-thumbs'), cap = pm.querySelector('.pm-cap');
+  const goTo = k => track.scrollTo({ left: k * track.clientWidth, behavior: Math.abs(k - Math.round(track.scrollLeft / track.clientWidth)) > 2 ? 'instant' : 'smooth' });
+  const centre = (k, behavior) => { const b = strip && strip.children[k]; if (b) strip.scrollTo({ left: b.offsetLeft - (strip.clientWidth - b.offsetWidth) / 2, behavior }); };
+  if (strip) strip.querySelectorAll('button').forEach(b => b.onclick = () => goTo(+b.dataset.k));
+  const shareV = () => shareLink(v ? p.name + ' — ' + v.name : p.name, '#' + p.slug + (p.vars.length > 1 && vKey(v) ? '/' + vKey(v) : ''));
+  const bindInfo = () => {
+    pm.querySelectorAll('.allc-g button').forEach(b => b.onclick = () => { track.scrollTo({ left: b.dataset.k * track.clientWidth }); pm.scrollTo({ top: 0, behavior: 'smooth' }); });
+    pm.querySelectorAll('.sw-g button').forEach(b => b.onclick = () => { goTo(G.findIndex(x => x.k === +b.dataset.v));
+      const g = pm.querySelector('.pm-gal').getBoundingClientRect(); if (g.bottom < 120) pm.scrollTo({ top: 0, behavior: 'smooth' }); });
+    pm.querySelector('[data-add]').onclick = () => { if (sold) return; cartAdd(p.slug, vi); toast(S.cart_added); openCart(); };
+    pm.querySelector('[data-share]').onclick = () => shareV();
+  };
+  bindInfo();
+  pm.querySelector('[data-pshare]').onclick = () => shareV(); // aynan ko‘rinib turgan rang havolasi
+  const altBox = pm.querySelector('.pm-alt');
+  const drawAlt = () => { if (!altBox) return;
+    altBox.innerHTML = ims.length > 1 ? ims.map((s, j) => `<button class="${j ? '' : 'on'}" aria-label="${esc(v.name)} ${j + 1}"><img ${smImg(s, 'alt="" decoding="async"')}></button>`).join('') : '';
+    altBox.querySelectorAll('button').forEach((b, j) => b.onclick = () => { const im = track.children[cur]; if (!im) return; im.srcset = `${mdP(ims[j])} 900w, ${ims[j]} 1400w`; im.src = ims[j]; im.dataset.alt = j ? 1 : ''; if (!j) delete im.dataset.alt;
+      altBox.querySelectorAll('button').forEach((x, y) => x.classList.toggle('on', y === j)); }); };
+  let cur = start, urlT;
+  drawAlt();
+  track.addEventListener('scroll', () => {
+    const k = Math.round(track.scrollLeft / track.clientWidth), g = G[k];
+    if (!g || k === cur) return;
+    centre(k, Math.abs(k - cur) > 2 ? 'instant' : 'smooth'); cur = k;
+    [k - 1, k + 1].forEach(j => { if (track.children[j]) track.children[j].loading = 'eager'; });
+    if (g.k === vi) return;
+    setV(g.k);
+    const box = pm.querySelector('.pm-info'), op = [...box.querySelectorAll('details')].map(d => d.open);
+    box.innerHTML = infoHtml(); box.querySelectorAll('details').forEach((d, j) => d.open = !!op[j]); bindInfo();
+    if (cap) cap.textContent = v.name;
+    const im0 = track.children[k]; if (im0.dataset.alt) { delete im0.dataset.alt; im0.srcset = `${mdP(ims[0])} 900w, ${ims[0]} 1400w`; im0.src = ims[0]; }
+    drawAlt();
+    clearTimeout(urlT); urlT = setTimeout(() => { if (pm.classList.contains('open') && pm.contains(track)) try { history.replaceState(history.state, '', '#' + hash); } catch (e) {} }, 350);
+  }, { passive: true });
   pm.querySelectorAll('[data-close]').forEach(b => b.onclick = e => { e.preventDefault(); closeProduct(); });
   pm.querySelector('[data-pfav]').onclick = e => { const on = toggleFav(p.slug); e.currentTarget.classList.toggle('on', on); toast(on ? (S.fav_added || 'Saralanganlarga qo‘shildi') : (S.fav_removed || 'Saralanganlardan olib tashlandi')); };
   pm.querySelector('[data-pcart]').onclick = () => { if (sold) return toast(S.sold_out_label); cartAdd(p.slug, vi); toast(S.cart_added); updatePmCart(); };
   updatePmCart();
-  pm.querySelector('[data-add]').onclick = () => { if (sold) return; cartAdd(p.slug, vi); toast(S.cart_added); openCart(); };
-  pm.querySelector('[data-share]').onclick = () => shareLink(p.name, '#' + hash);
   pm.scrollTop = 0;
   pm.classList.add('open'); document.body.classList.add('lock');
+  if (start) { track.scrollTo({ left: start * track.clientWidth, behavior: 'instant' }); centre(start, 'instant'); }
   if (statSeen !== p.slug) { statSeen = p.slug; stat('view_item', [statItem(p, v)]); }
   document.title = `${p.name} — ${S.logo}`;
   if (push && location.hash !== '#' + hash) {
@@ -836,7 +889,9 @@ function closeProduct(fromPop) {
 }
 function fromHash() {
   const [h, n] = location.hash.split('/'), i = PRODUCTS.findIndex(p => '#' + p.slug === h);
-  i >= 0 ? openProduct(i, false, (+n || 1) - 1) : closeProduct(true);
+  if (i < 0) return closeProduct(true);
+  const byKey = n && isNaN(n) ? PRODUCTS[i].vars.findIndex(v => vKey(v) === decodeURIComponent(n)) : -1;
+  openProduct(i, false, byKey >= 0 ? byKey : (+n || 1) - 1);
 }
 async function shareLink(name, h) {
   const url = location.origin + location.pathname + (LANG !== 'uz' ? '?lang=' + LANG : '') + h, S = S_, p = { name };
