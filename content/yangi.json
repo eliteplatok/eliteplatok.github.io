@@ -2534,7 +2534,7 @@
       "name_ru": "Двусторонний шарф в клетку",
       "name_en": "Double-sided Check Scarf",
       "images": [],
-      "cover": "images/ikki-tomonlama-sharf-1.jpg",
+      "cover": "images/ikki-katak-02.jpg",
       "size": "Qalin, 420 g",
       "size_ru": "Плотный, 420 г",
       "size_en": "Thick, 420 g",
@@ -2580,92 +2580,92 @@
       "sold_week": 0,
       "variants": [
         {
-          "name": "Kulrang-qora — ikki tomonlama",
-          "name_ru": "Серо-чёрный — двусторонний",
-          "name_en": "Grey-black — double-sided",
-          "images": [
-            "images/ikki-tomonlama-sharf-1.jpg",
-            "images/ikki-tomonlama-sharf-4.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Tuya rang-qora — ikki tomonlama",
+          "name": "Tuya rang-qora katak — ikki tomonlama",
           "name_ru": "Кэмел-чёрный — двусторонний",
           "name_en": "Camel-black — double-sided",
           "images": [
-            "images/ikki-tomonlama-sharf-2.jpg"
+            "images/ikki-katak-02.jpg"
           ],
           "sold_out": false,
           "card_hide": false
         },
         {
-          "name": "To‘q kulrang — ikki tomonlama",
+          "name": "To‘q kulrang katak — ikki tomonlama",
           "name_ru": "Тёмно-серый — двусторонний",
           "name_en": "Dark grey — double-sided",
           "images": [
-            "images/ikki-tomonlama-sharf-3.jpg"
+            "images/ikki-katak-03.jpg"
           ],
           "sold_out": false,
           "card_hide": false
         },
         {
-          "name": "Bej-jigarrang — ikki tomonlama",
-          "name_ru": "Бежево-коричневый — двусторонний",
-          "name_en": "Beige-brown — double-sided",
-          "images": [
-            "images/ikki-tomonlama-sharf-5.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Kulrang-to‘q ko‘k, chiziqli — ikki tomonlama",
-          "name_ru": "Серо-тёмно-синий, с полосой — двусторонний",
-          "name_en": "Grey-navy, striped — double-sided",
-          "images": [
-            "images/ikki-tomonlama-sharf-6.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Och bej — ikki tomonlama",
+          "name": "Och bej katak — ikki tomonlama",
           "name_ru": "Светло-бежевый — двусторонний",
           "name_en": "Light beige — double-sided",
           "images": [
-            "images/ikki-tomonlama-sharf-7.jpg"
+            "images/ikki-katak-07.jpg"
           ],
           "sold_out": false,
           "card_hide": false
         },
         {
-          "name": "Tuya rang-qora, chiziqli — ikki tomonlama",
+          "name": "Kulrang-qora katak — ikki tomonlama",
+          "name_ru": "Серо-чёрный — двусторонний",
+          "name_en": "Grey-black — double-sided",
+          "images": [
+            "images/ikki-katak-04.jpg",
+            "images/ikki-katak-01.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Bej-jigarrang katak — ikki tomonlama",
+          "name_ru": "Бежево-коричневый — двусторонний",
+          "name_en": "Beige-brown — double-sided",
+          "images": [
+            "images/ikki-katak-05.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Kulrang-to‘q ko‘k, chiziqli katak — ikki tomonlama",
+          "name_ru": "Серо-тёмно-синий, с полосой — двусторонний",
+          "name_en": "Grey-navy, striped — double-sided",
+          "images": [
+            "images/ikki-katak-06.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Tuya rang-qora, chiziqli katak — ikki tomonlama",
           "name_ru": "Кэмел-чёрный, с полосой — двусторонний",
           "name_en": "Camel-black, striped — double-sided",
           "images": [
-            "images/ikki-tomonlama-sharf-8.jpg"
+            "images/ikki-katak-08.jpg"
           ],
           "sold_out": false,
           "card_hide": false
         },
         {
-          "name": "Och tuya rang — ikki tomonlama",
+          "name": "Och tuya rang katak — ikki tomonlama",
           "name_ru": "Светлый кэмел — двусторонний",
           "name_en": "Light camel — double-sided",
           "images": [
-            "images/ikki-tomonlama-sharf-9.jpg"
+            "images/ikki-katak-09.jpg"
           ],
           "sold_out": false,
           "card_hide": false
         },
         {
-          "name": "Qora-tuya rang, jigarrang katakli — ikki tomonlama",
+          "name": "Qora-tuya rang, jigarrang katak — ikki tomonlama",
           "name_ru": "Чёрно-кэмел, коричневая клетка — двусторонний",
           "name_en": "Black-camel, brown check — double-sided",
           "images": [
-            "images/ikki-tomonlama-sharf-10.jpg"
+            "images/ikki-katak-10.jpg"
           ],
           "sold_out": false,
           "card_hide": false
