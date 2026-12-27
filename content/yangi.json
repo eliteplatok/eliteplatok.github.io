@@ -2413,6 +2413,201 @@
       ]
     },
     {
+      "name": "Erkaklar uchun katakli sharf",
+      "name_ru": "Мужской шарф в клетку",
+      "name_en": "Men’s Check Scarf",
+      "images": [],
+      "cover": "images/erkak-sharf-4043.jpg",
+      "size": "",
+      "size_ru": "",
+      "size_en": "",
+      "material": "",
+      "material_ru": "",
+      "material_en": "",
+      "color": "13 xil katak: to‘q ko‘k, kulrang, qora, bej, qizil, oq",
+      "color_ru": "13 видов клетки: синий, серый, чёрный, бежевый, красный, белый",
+      "color_en": "13 checks: navy, grey, black, beige, red, white",
+      "description": "Erkaklar uchun katakli sharf (mujskoy to‘plam) — qalin, yumshoq, popukli. Palto va kurtkaga yarashadi, otangizga, akangizga yoki turmush o‘rtog‘ingizga sovg‘a. −50%: 300 000 emas, 150 000 so‘m.",
+      "description_ru": "Мужской шарф в клетку — плотный, мягкий, с бахромой. Подходит к пальто и куртке, хороший подарок отцу, брату или мужу. −50%: 150 000 вместо 300 000 сум.",
+      "description_en": "Men’s check scarf — thick, soft, with fringe. Goes with a coat or a jacket; a good gift for a father, brother or husband. −50%: 150,000 instead of 300,000 UZS.",
+      "details": "🧣 Erkaklar uchun katakli sharf\n\nQalin va yumshoq mato, uchlari popukli. Klassik va shotland katak — 13 xil.\n\nErkaklar uchun tanlangan to‘plam, ayollarga ham yarashadi.\n\nNarxi 300 000 emas, 150 000 so‘m.\n\nXilini tanlab, rasmini ko‘ring.",
+      "details_ru": "🧣 Мужской шарф в клетку\n\nПлотная мягкая ткань, концы с бахромой. Классическая клетка и шотландка — 13 видов.\n\nМужская коллекция, подойдёт и женщинам.\n\nЦена 150 000 вместо 300 000 сум.\n\nВыберите вариант, чтобы увидеть фото.",
+      "details_en": "🧣 Men’s Check Scarf\n\nThick soft fabric with fringed ends. Classic checks and tartans — 13 kinds.\n\nA men’s collection that suits women too.\n\nPrice 150,000 instead of 300,000 UZS.\n\nPick one to see its photo.",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "150 000 so‘m",
+      "price_ru": "150 000 сум",
+      "price_en": "150,000 UZS",
+      "price_note": "Erkaklar uchun",
+      "price_note_ru": "Для мужчин",
+      "price_note_en": "For men",
+      "old_price": "300 000 so‘m",
+      "old_price_ru": "300 000 сум",
+      "old_price_en": "300,000 UZS",
+      "price_number": 150000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "−50%",
+      "badge_ru": "−50%",
+      "badge_en": "−50%",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sharf erkak uniseks",
+      "ig_video": "",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "To‘q ko‘k, oq ingichka katak — erkaklar sharfi",
+          "name_ru": "Тёмно-синий в тонкую белую клетку",
+          "name_en": "Navy, thin white check",
+          "hex": "",
+          "images": [
+            "images/erkak-sharf-4043.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "To‘q kulrang, oq ingichka katak — erkaklar sharfi",
+          "name_ru": "Тёмно-серый в тонкую белую клетку",
+          "name_en": "Dark grey, thin white check",
+          "hex": "",
+          "images": [
+            "images/erkak-sharf-4040.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qora-kulrang-oq katak — erkaklar sharfi",
+          "name_ru": "Чёрно-серо-белая клетка",
+          "name_en": "Black, grey and white check",
+          "hex": "",
+          "images": [
+            "images/erkak-sharf-4047.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "To‘q ko‘k-qizil, shotland katak — erkaklar sharfi",
+          "name_ru": "Тёмно-синий с красным, шотландка",
+          "name_en": "Navy and red tartan",
+          "hex": "",
+          "images": [
+            "images/erkak-sharf-4045.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "To‘q ko‘k-havorang katak — erkaklar sharfi",
+          "name_ru": "Тёмно-синий с голубым, клетка",
+          "name_en": "Navy and light blue check",
+          "hex": "",
+          "images": [
+            "images/erkak-sharf-4051.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Tilla-bej, qora-oq katak — erkaklar sharfi",
+          "name_ru": "Золотисто-бежевый, чёрно-белая клетка",
+          "name_en": "Golden beige, black and white check",
+          "hex": "",
+          "images": [
+            "images/erkak-sharf-4049.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Bej, qora-oq-qizil katak — erkaklar sharfi",
+          "name_ru": "Бежевый, чёрно-бело-красная клетка",
+          "name_en": "Beige, black, white and red check",
+          "hex": "",
+          "images": [
+            "images/erkak-sharf-4050.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qizil, qora-oq katak — erkaklar sharfi",
+          "name_ru": "Красный, чёрно-белая клетка",
+          "name_en": "Red, black and white check",
+          "hex": "",
+          "images": [
+            "images/erkak-sharf-4048.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qizil-yashil-ko‘k, shotland katak — erkaklar sharfi",
+          "name_ru": "Красно-зелёно-синяя шотландка",
+          "name_en": "Red, green and navy tartan",
+          "hex": "",
+          "images": [
+            "images/erkak-sharf-4044.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Kulrang-qizil, shotland katak — erkaklar sharfi",
+          "name_ru": "Серый с красным, шотландка",
+          "name_en": "Grey and red tartan",
+          "hex": "",
+          "images": [
+            "images/erkak-sharf-4042.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Kulrang-oq katak — erkaklar sharfi",
+          "name_ru": "Серо-белая клетка",
+          "name_en": "Grey and white check",
+          "hex": "",
+          "images": [
+            "images/erkak-sharf-4046.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Oq-qizil, shotland katak — erkaklar sharfi",
+          "name_ru": "Белый с красным, шотландка",
+          "name_en": "White and red tartan",
+          "hex": "",
+          "images": [
+            "images/erkak-sharf-4041.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Oq, qora ingichka katak — erkaklar sharfi",
+          "name_ru": "Белый в тонкую чёрную клетку",
+          "name_en": "White, thin black check",
+          "hex": "",
+          "images": [
+            "images/erkak-sharf-4039.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
+    },
+    {
       "name": "Katta katakli angora sharf",
       "name_ru": "Шарф из ангоры в крупную клетку",
       "name_en": "Angora Scarf, Large Check",
