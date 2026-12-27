@@ -350,6 +350,30 @@
           "price_note_en": "New Year discount: 300,000 → 200,000"
         },
         {
+          "name": "Firuza, bodom naqshli",
+          "name_ru": "Бирюзовый, пейсли",
+          "name_en": "Turquoise, paisley",
+          "images": [
+            "images/pashmina-t3119.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "season": "qishki"
+        },
+        {
+          "name": "Kulrang-havorang, xantal katta bodom naqshli",
+          "name_ru": "Серо-голубой, крупный горчичный пейсли",
+          "name_en": "Grey-blue, large mustard paisley",
+          "images": [
+            "images/pashmina-t3122.jpg",
+            "images/pashmina-f8452.jpg"
+          ],
+          "stock": 7,
+          "sold_out": false,
+          "card_hide": false,
+          "season": "qishki"
+        },
+        {
           "name": "Bordo-qizil, bodom va gulli — kashemir",
           "name_ru": "Бордово-красный, пейсли и цветы — кашемир",
           "name_en": "Burgundy red, paisley and flowers — cashmere",
@@ -671,30 +695,6 @@
             "images/pashmina-p1764.jpg"
           ],
           "stock": 7,
-          "sold_out": false,
-          "card_hide": false,
-          "season": "qishki"
-        },
-        {
-          "name": "Kulrang-havorang, xantal katta bodom naqshli",
-          "name_ru": "Серо-голубой, крупный горчичный пейсли",
-          "name_en": "Grey-blue, large mustard paisley",
-          "images": [
-            "images/pashmina-t3122.jpg",
-            "images/pashmina-f8452.jpg"
-          ],
-          "stock": 7,
-          "sold_out": false,
-          "card_hide": false,
-          "season": "qishki"
-        },
-        {
-          "name": "Firuza, bodom naqshli",
-          "name_ru": "Бирюзовый, пейсли",
-          "name_en": "Turquoise, paisley",
-          "images": [
-            "images/pashmina-t3119.jpg"
-          ],
           "sold_out": false,
           "card_hide": false,
           "season": "qishki"
