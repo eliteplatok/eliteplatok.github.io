@@ -4276,6 +4276,48 @@
       "sold_week": 0,
       "variants": [
         {
+          "name": "Oq, qizil gulli sumka va konvert — 50 000",
+          "name_ru": "Белый с красными цветами: пакет и конверт — 50 000",
+          "name_en": "White with red flowers: bag and envelope — 50,000",
+          "images": [
+            "images/qadoq-konvert-oq-qizil-gulli-50000.jpg"
+          ],
+          "price": "50 000 so‘m",
+          "price_ru": "50 000 сум",
+          "price_en": "50,000 UZS",
+          "price_number": 50000,
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Ko‘k gulli katta sumka — 80 000",
+          "name_ru": "Синий большой пакет с цветами — 80 000",
+          "name_en": "Blue floral large bag — 80,000",
+          "images": [
+            "images/qadoq-katta-sumka-kok-gulli-100000.jpg"
+          ],
+          "price": "80 000 so‘m",
+          "price_ru": "80 000 сум",
+          "price_en": "80,000 UZS",
+          "price_number": 80000,
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Oq-oltinrang, kapalakli sumka va quti — 100 000",
+          "name_ru": "Бело-золотой, с бабочками: пакет и коробка — 100 000",
+          "name_en": "White and gold, butterflies: bag and box — 100,000",
+          "images": [
+            "images/qadoq-dok-oq-oltin-kapalak-100000.jpg"
+          ],
+          "price": "100 000 so‘m",
+          "price_ru": "100 000 сум",
+          "price_en": "100,000 UZS",
+          "price_number": 100000,
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
           "sold_out": false,
           "card_hide": false,
           "price": "50 000 so‘m",
@@ -4365,20 +4407,6 @@
           "name_en": "White with turquoise butterflies: bag and envelope — 50,000",
           "images": [
             "images/qadoq-konvert-oq-kapalak-50000.jpg"
-          ],
-          "price": "50 000 so‘m",
-          "price_ru": "50 000 сум",
-          "price_en": "50,000 UZS",
-          "price_number": 50000,
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Oq, qizil gulli sumka va konvert — 50 000",
-          "name_ru": "Белый с красными цветами: пакет и конверт — 50 000",
-          "name_en": "White with red flowers: bag and envelope — 50,000",
-          "images": [
-            "images/qadoq-konvert-oq-qizil-gulli-50000.jpg"
           ],
           "price": "50 000 so‘m",
           "price_ru": "50 000 сум",
@@ -4528,20 +4556,6 @@
           "card_hide": false
         },
         {
-          "name": "Oq-oltinrang, kapalakli sumka va quti — 100 000",
-          "name_ru": "Бело-золотой, с бабочками: пакет и коробка — 100 000",
-          "name_en": "White and gold, butterflies: bag and box — 100,000",
-          "images": [
-            "images/qadoq-dok-oq-oltin-kapalak-100000.jpg"
-          ],
-          "price": "100 000 so‘m",
-          "price_ru": "100 000 сум",
-          "price_en": "100,000 UZS",
-          "price_number": 100000,
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
           "name": "Sariq-oltinrang gulli sumka va quti — 100 000",
           "name_ru": "Жёлто-золотой, цветочный: пакет и коробка — 100 000",
           "name_en": "Yellow and gold, floral: bag and box — 100,000",
@@ -4659,20 +4673,6 @@
           "name_en": "Red large envelope — 80,000",
           "images": [
             "images/qadoq-katta-sumka-bordo-100000.jpg"
-          ],
-          "price": "80 000 so‘m",
-          "price_ru": "80 000 сум",
-          "price_en": "80,000 UZS",
-          "price_number": 80000,
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Ko‘k gulli katta sumka — 80 000",
-          "name_ru": "Синий большой пакет с цветами — 80 000",
-          "name_en": "Blue floral large bag — 80,000",
-          "images": [
-            "images/qadoq-katta-sumka-kok-gulli-100000.jpg"
           ],
           "price": "80 000 so‘m",
           "price_ru": "80 000 сум",
