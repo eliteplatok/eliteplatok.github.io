@@ -4696,6 +4696,16 @@
           "card_hide": false
         },
         {
+          "name": "Kraft qadoq, lenta bilan — bepul",
+          "name_ru": "Крафт-упаковка с лентой — бесплатно",
+          "name_en": "Kraft wrap with ribbon — free",
+          "images": [
+            "images/qadoq-kraft-lentali-bepul.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
           "name": "Elite Platok paketi — bepul",
           "name_ru": "Пакет Elite Platok — бесплатно",
           "name_en": "Elite Platok bag — free",
