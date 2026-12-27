@@ -1883,6 +1883,126 @@
       ]
     },
     {
+      "name": "Ikki tomonlama gulli sharf",
+      "name_ru": "Двусторонний цветочный шарф",
+      "name_en": "Double-sided floral scarf",
+      "images": [
+        "images/ikki-tomonlama-gulli-sharf-4008.jpg"
+      ],
+      "cover": "images/ikki-tomonlama-gulli-sharf-4008.jpg",
+      "size": "",
+      "size_ru": "",
+      "size_en": "",
+      "material": "Kashemir",
+      "material_ru": "Кашемир",
+      "material_en": "Cashmere",
+      "color": "6 xil gul",
+      "color_ru": "6 расцветок",
+      "color_en": "6 designs",
+      "description": "Ikki tomonlama kashemir sharf: bir tomoni yorqin gulli print, teskarisi mayda naqshli. Chetlari baxromali.",
+      "description_ru": "Двусторонний кашемировый шарф: с одной стороны яркий цветочный принт, с другой — мелкий узор. Края с бахромой.",
+      "description_en": "Double-sided cashmere scarf: bright floral print on one side, small pattern on the other. Fringed edges.",
+      "details": "Ikki tomonlama kashemir sharf: bir tomoni yorqin gulli print, teskarisi mayda naqshli. Chetlari baxromali.\n\nIshlab chiqarilgan: Xitoy.\n6 xil rang va gul.\n\nNarxi: 200 000 so‘m.\n\nBuyurtma uchun Telegram’da menejerimizga yozing: https://t.me/shahnoza_nodirovna",
+      "details_ru": "Двусторонний кашемировый шарф: с одной стороны яркий цветочный принт, с другой — мелкий узор. Края с бахромой.\n\nПроизводство: Китай.\n6 расцветок.\n\nЦена: 200 000 сум.\n\nДля заказа напишите нашему менеджеру в Telegram: https://t.me/shahnoza_nodirovna",
+      "details_en": "Double-sided cashmere scarf: bright floral print on one side, small pattern on the other. Fringed edges.\n\nMade in China.\n6 designs.\n\nPrice: 200,000 UZS.\n\nTo order, message our manager on Telegram: https://t.me/shahnoza_nodirovna",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "200 000 so‘m",
+      "price_ru": "200 000 сум",
+      "price_en": "200,000 UZS",
+      "price_note": "",
+      "price_note_ru": "",
+      "price_note_en": "",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 200000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "Yangi",
+      "badge_ru": "Новинка",
+      "badge_en": "New",
+      "is_new": true,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sharf",
+      "ig_video": "",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Qora, rangli gulli — ikki tomonlama",
+          "name_ru": "Чёрный, с яркими цветами",
+          "name_en": "Black, bright florals",
+          "images": [
+            "images/ikki-tomonlama-gulli-sharf-4008.jpg",
+            "images/ikki-tomonlama-gulli-sharf-3995.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Havorang, rangli gulli — ikki tomonlama",
+          "name_ru": "Голубой, с яркими цветами",
+          "name_en": "Light blue, bright florals",
+          "images": [
+            "images/ikki-tomonlama-gulli-sharf-4003.jpg",
+            "images/ikki-tomonlama-gulli-sharf-4002.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Bej, yirik liliyali — ikki tomonlama",
+          "name_ru": "Бежевый, с крупными лилиями",
+          "name_en": "Beige, large lilies",
+          "images": [
+            "images/ikki-tomonlama-gulli-sharf-4004.jpg",
+            "images/ikki-tomonlama-gulli-sharf-4001.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Krem, qushli va gulli — ikki tomonlama",
+          "name_ru": "Кремовый, с птицами и цветами",
+          "name_en": "Cream, birds and blossoms",
+          "images": [
+            "images/ikki-tomonlama-gulli-sharf-4007.jpg",
+            "images/ikki-tomonlama-gulli-sharf-3997.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Oq-krem, gulli — ikki tomonlama",
+          "name_ru": "Молочный, с цветами",
+          "name_en": "Off-white, florals",
+          "images": [
+            "images/ikki-tomonlama-gulli-sharf-4005.jpg",
+            "images/ikki-tomonlama-gulli-sharf-3998.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Oq, binafshagul va bargli — ikki tomonlama",
+          "name_ru": "Белый, с фиалками и листьями",
+          "name_en": "White, violets and leaves",
+          "images": [
+            "images/ikki-tomonlama-gulli-sharf-4006.jpg",
+            "images/ikki-tomonlama-gulli-sharf-3996.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ]
+    },
+    {
       "name": "Monogramma naqshli popukli sharf",
       "name_ru": "Шарф с монограммой и бахромой",
       "name_en": "Monogram scarf with fringe",
