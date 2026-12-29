@@ -15807,6 +15807,380 @@
         }
       ],
       "faqat_bot": true
+    },
+    {
+      "name": "2 tasi 100 000 ro‘mollar",
+      "name_ru": "Платки 2 за 100 000",
+      "name_en": "Scarves 2 for 100,000",
+      "images": [],
+      "cover": "",
+      "size": "",
+      "size_ru": "",
+      "size_en": "",
+      "material": "",
+      "material_ru": "",
+      "material_en": "",
+      "color": "",
+      "color_ru": "",
+      "color_en": "",
+      "description": "2 tasi 100 000 so‘mlik barcha ro‘mollar. Donasi 90 000 so‘m.",
+      "description_ru": "Все платки 2 шт за 100 000 сум. Один — 90 000 сум.",
+      "description_en": "All scarves 2 for 100,000 UZS. Single 90,000 UZS.",
+      "details": "",
+      "details_ru": "",
+      "details_en": "",
+      "care": "Sovuq suvda qo‘lda yuving. Siqmang. Past haroratda, mato orqali dazmollang.",
+      "care_ru": "Стирать вручную в холодной воде. Не отжимать. Гладить через ткань при низкой температуре.",
+      "care_en": "Hand wash in cold water. Do not wring. Iron through a cloth at low temperature.",
+      "price": "90 000 so‘m",
+      "price_note": "2 tasi — 100 000 so‘m (ikkinchisiga 90% chegirma)",
+      "old_price": "",
+      "price_number": 90000,
+      "price_usd": 0,
+      "promo3": true,
+      "promo_qty": 2,
+      "promo_total": 100000,
+      "badge": "",
+      "badge_ru": "",
+      "badge_en": "",
+      "is_new": false,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "bir rangli",
+      "promo_group": "organza",
+      "variants": [
+        {
+          "name": "2 tasi 100 — Pushti-jigarrang, qora zebra naqshli",
+          "name_ru": "2 за 100 — Розово-коричневый, чёрная зебра",
+          "name_en": "2 for 100 — Dusty pink, black zebra",
+          "images": [
+            "images/zebra-pushti.jpg"
+          ]
+        },
+        {
+          "name": "2 tasi 100 — Yashil, oq zebra naqshli",
+          "name_ru": "2 за 100 — Зелёный, белая зебра",
+          "name_en": "2 for 100 — Green, white zebra",
+          "images": [
+            "images/zebra-yashil.jpg"
+          ]
+        },
+        {
+          "name": "2 tasi 100 — Turkiya jatka: №1 Bordo",
+          "name_ru": "2 за 100 — №1 Бордовый",
+          "name_en": "2 for 100 — No.1 Burgundy",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-1.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-1-print.jpg"
+        },
+        {
+          "name": "2 tasi 100 — Organza: To‘q ko‘k",
+          "name_ru": "2 за 100 — Тёмно-синий",
+          "name_en": "2 for 100 — Navy",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/organza-n1.jpg"
+          ],
+          "swatch": "images/organza-n1-print.jpg"
+        },
+        {
+          "name": "2 tasi 100 — Monoton tvil: Binafsha",
+          "name_ru": "2 за 100 — Фиолетовый",
+          "name_en": "2 for 100 — Purple",
+          "hex": "#7a4a94",
+          "images": [
+            "images/atlas-n1.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "2 tasi 100 — Turkiya jatka: №2 Qizil",
+          "name_ru": "2 за 100 — №2 Красный",
+          "name_en": "2 for 100 — No.2 Red",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-2.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-2-print.jpg"
+        },
+        {
+          "name": "2 tasi 100 — Organza: Qora",
+          "name_ru": "2 за 100 — Чёрный",
+          "name_en": "2 for 100 — Black",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/organza-n2.jpg"
+          ],
+          "swatch": "images/organza-n2-print.jpg"
+        },
+        {
+          "name": "2 tasi 100 — Monoton tvil: Sutrang",
+          "name_ru": "2 за 100 — Молочный",
+          "name_en": "2 for 100 — Milky white",
+          "hex": "#e3dbd1",
+          "images": [
+            "images/atlas-n2.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "2 tasi 100 — Turkiya jatka: №3 Fuksiya",
+          "name_ru": "2 за 100 — №3 Фуксия",
+          "name_en": "2 for 100 — №3 Fuchsia",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-3.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-3-print.jpg"
+        },
+        {
+          "name": "2 tasi 100 — Organza: Oq",
+          "name_ru": "2 за 100 — Белый",
+          "name_en": "2 for 100 — White",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/organza-n3.jpg"
+          ],
+          "swatch": "images/organza-n3-print.jpg"
+        },
+        {
+          "name": "2 tasi 100 — Monoton tvil: To‘q kulrang",
+          "name_ru": "2 за 100 — Тёмно-серый",
+          "name_en": "2 for 100 — Dark grey",
+          "hex": "#6d6f7b",
+          "images": [
+            "images/atlas-n3.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "2 tasi 100 — Turkiya jatka: №4 To‘q binafsha",
+          "name_ru": "2 за 100 — №4 Тёмно-фиолетовый",
+          "name_en": "2 for 100 — №4 Dark purple",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-4.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-4-print.jpg"
+        },
+        {
+          "name": "2 tasi 100 — Organza: Oltin rang",
+          "name_ru": "2 за 100 — Золотистый",
+          "name_en": "2 for 100 — Gold",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/organza-n4.jpg"
+          ],
+          "swatch": "images/organza-n4-print.jpg"
+        },
+        {
+          "name": "2 tasi 100 — Monoton tvil: Och kulrang",
+          "name_ru": "2 за 100 — Светло-серый",
+          "name_en": "2 for 100 — Light grey",
+          "hex": "#c0bfcb",
+          "images": [
+            "images/atlas-n4.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "2 tasi 100 — Turkiya jatka: №5 Xantal rang",
+          "name_ru": "2 за 100 — №5 Горчичный",
+          "name_en": "2 for 100 — No.5 Mustard",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-5.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-5-print.jpg"
+        },
+        {
+          "name": "2 tasi 100 — Organza: Bordo",
+          "name_ru": "2 за 100 — Бордовый",
+          "name_en": "2 for 100 — Burgundy",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/organza-n5.jpg"
+          ],
+          "swatch": "images/organza-n5-print.jpg"
+        },
+        {
+          "name": "2 tasi 100 — Monoton tvil: Och kulrang-pushti",
+          "name_ru": "2 за 100 — Светлый серо-розовый",
+          "name_en": "2 for 100 — Light grey-pink",
+          "hex": "#bdb1b4",
+          "images": [
+            "images/atlas-n5.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "2 tasi 100 — Turkiya jatka: №6 Karamel",
+          "name_ru": "2 за 100 — №6 Карамельный",
+          "name_en": "2 for 100 — No.6 Caramel",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-6.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-6-print.jpg"
+        },
+        {
+          "name": "2 tasi 100 — Organza: To‘q jigarrang",
+          "name_ru": "2 за 100 — Тёмно-коричневый",
+          "name_en": "2 for 100 — Dark brown",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/organza-n6.jpg"
+          ],
+          "swatch": "images/organza-n6-print.jpg"
+        },
+        {
+          "name": "2 tasi 100 — Monoton tvil: Oq",
+          "name_ru": "2 за 100 — Белый",
+          "name_en": "2 for 100 — White",
+          "hex": "#e0e4e5",
+          "images": [
+            "images/atlas-n6.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "2 tasi 100 — Turkiya jatka: №7 Kakao",
+          "name_ru": "2 за 100 — №7 Какао",
+          "name_en": "2 for 100 — No.7 Cocoa",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-7.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-7-print.jpg"
+        },
+        {
+          "name": "2 tasi 100 — Organza: Bej",
+          "name_ru": "2 за 100 — Бежевый",
+          "name_en": "2 for 100 — Beige",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/organza-n7.jpg"
+          ],
+          "swatch": "images/organza-n7-print.jpg"
+        },
+        {
+          "name": "2 tasi 100 — Turkiya jatka: №8 Oq",
+          "name_ru": "2 за 100 — №8 Белый",
+          "name_en": "2 for 100 — No.8 White",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-8.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-8-print.jpg"
+        },
+        {
+          "name": "2 tasi 100 — Turkiya jatka: №9 Sutrang",
+          "name_ru": "2 за 100 — №9 Молочный",
+          "name_en": "2 for 100 — No.9 Ivory",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-9.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-9-print.jpg"
+        },
+        {
+          "name": "2 tasi 100 — Turkiya jatka: №10 Pudra",
+          "name_ru": "2 за 100 — №10 Пудровый",
+          "name_en": "2 for 100 — No.10 Powder",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-10.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-10-print.jpg"
+        },
+        {
+          "name": "2 tasi 100 — Turkiya jatka: №11 Och kulrang-pushti",
+          "name_ru": "2 за 100 — №11 Светлый серо-розовый",
+          "name_en": "2 for 100 — No.11 Light grey-pink",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-11.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-11-print.jpg"
+        },
+        {
+          "name": "2 tasi 100 — Turkiya jatka: №12 Kulrang-lilak",
+          "name_ru": "2 за 100 — №12 Серо-сиреневый",
+          "name_en": "2 for 100 — No.12 Grey-lilac",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-12.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-12-print.jpg"
+        },
+        {
+          "name": "2 tasi 100 — Turkiya jatka: №13 Lilak-pushti",
+          "name_ru": "2 за 100 — №13 Сиренево-розовый",
+          "name_en": "2 for 100 — No.13 Lilac-pink",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/turkiya-jatka-13.jpg"
+          ],
+          "swatch": "images/turkiya-jatka-13-print.jpg"
+        }
+      ],
+      "price_ru": "90 000 сум",
+      "price_en": "90,000 UZS",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_note_ru": "2 шт. — 100 000 сум (на второй скидка 90%)",
+      "price_note_en": "2 for 100,000 UZS (90% off the second)",
+      "promo_second_pct": 90,
+      "faqat_bot": true,
+      "sold_week": 0
     }
   ],
   "arxiv_products": [
