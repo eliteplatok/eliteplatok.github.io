@@ -13711,6 +13711,367 @@
       "sold_week": 0,
       "ig_video": "https://www.instagram.com/reel/Df9oEoCsedR/",
       "faqat_bot": true
+    },
+    {
+      "name": "Reels pashmina to‘plami (DhdDrvjRo9h)",
+      "name_ru": "Пашмина из рилс (DhdDrvjRo9h)",
+      "name_en": "Reel pashminas (DhdDrvjRo9h)",
+      "images": [],
+      "cover": "",
+      "size": "Uzunligi 180 sm; angora — 320 g, kashemir — 300 g",
+      "size_ru": "Длина 180 см; ангора — 320 г, кашемир — 300 г",
+      "size_en": "Length 180 cm; angora — 320 g, cashmere — 300 g",
+      "material": "Angora va kashemir (Hindiston, Kashmir)",
+      "material_ru": "Ангора и кашемир (Индия, Кашмир)",
+      "material_en": "Angora and cashmere (Kashmir, India)",
+      "color": "",
+      "color_ru": "",
+      "color_en": "",
+      "description": "instagram.com/reel/DhdDrvjRo9h videosidagi pashminalar. Hammasi 150 000 so‘m.",
+      "description_ru": "Пашмины из видео instagram.com/reel/DhdDrvjRo9h. Все по 150 000 сум.",
+      "description_en": "Pashminas from the video instagram.com/reel/DhdDrvjRo9h. All 150,000 UZS.",
+      "details": "",
+      "details_ru": "",
+      "details_en": "",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "150 000 so‘m",
+      "price_ru": "150 000 сум",
+      "price_en": "150,000 UZS",
+      "price_note": "−50% chegirma",
+      "price_note_ru": "Скидка −50%",
+      "price_note_en": "−50% off",
+      "old_price": "300 000 so‘m",
+      "old_price_ru": "300 000 сум",
+      "old_price_en": "300,000 UZS",
+      "price_number": 150000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "pashmina",
+      "badge": "",
+      "badge_ru": "",
+      "badge_en": "",
+      "is_new": false,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "printli",
+      "ig_video": "https://www.instagram.com/reel/DhK_1JRMRh7/",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Reels pashmina — Och kulrang-havorang, xantal katta bodom naqshli, oq popukli — qalin kashemir",
+          "name_ru": "Пашмина из рилс — Светлый серо-голубой, крупный горчичный пейсли, белая бахрома — плотный кашемир",
+          "name_en": "Reel pashmina — Light grey-blue, large mustard paisley, white fringe — thick cashmere",
+          "images": [
+            "images/pashmina-k4020.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Reels pashmina — Firuza, krem bodom naqshli — qalin kashemir",
+          "name_ru": "Пашмина из рилс — Бирюзовый с кремовым пейсли — плотный кашемир",
+          "name_en": "Reel pashmina — Turquoise with cream paisley — thick cashmere",
+          "images": [
+            "images/pashmina-k3449-y.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Reels pashmina — To‘q ko‘k, malina-xantal katta bodom naqshli — qalin kashemir",
+          "name_ru": "Пашмина из рилс — Тёмно-синий, крупный малиново-горчичный пейсли — плотный кашемир",
+          "name_en": "Reel pashmina — Navy, large raspberry-mustard paisley — thick cashmere",
+          "images": [
+            "images/pashmina-k4015.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Reels pashmina — Oq-havorang, rangli bodom naqshli, oq popukli — kashemir",
+          "name_ru": "Пашмина из рилс — Бело-голубой с разноцветным пейсли, белая бахрома — кашемир",
+          "name_en": "Reel pashmina — White-sky blue, multicolour paisley, white fringe — cashmere",
+          "images": [
+            "images/pashmina-k3453-b.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "season": "qishki"
+        },
+        {
+          "name": "Reels pashmina — Firuza-kulrang, rangli medalyon naqshli — yangi",
+          "name_ru": "Пашмина из рилс — Бирюзово-серый, цветные медальоны — новинка",
+          "name_en": "Reel pashmina — Teal grey, coloured medallions — new",
+          "images": [
+            "images/pashmina-n3249.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Reels pashmina — Ko‘k-malina, katta bodom naqshli, malina popukli — yangi",
+          "name_ru": "Пашмина из рилс — Сине-малиновый, крупный пейсли, малиновая бахрома — новинка",
+          "name_en": "Reel pashmina — Blue-raspberry, large paisley, raspberry fringe — new",
+          "images": [
+            "images/pashmina-p3941.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Reels pashmina — Bej, rang-barang katta bodom naqshli, bej popukli — qalin kashemir",
+          "name_ru": "Пашмина из рилс — Бежевый, крупный разноцветный пейсли, бежевая бахрома — плотный кашемир",
+          "name_en": "Reel pashmina — Beige, large multicolour paisley, beige fringe — thick cashmere",
+          "images": [
+            "images/pashmina-k4016.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Reels pashmina — Qora, kulrang-oq katta bodom naqshli — qalin kashemir",
+          "name_ru": "Пашмина из рилс — Чёрный, крупный серо-белый пейсли — плотный кашемир",
+          "name_en": "Reel pashmina — Black, large grey-white paisley — thick cashmere",
+          "images": [
+            "images/pashmina-k4018.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Reels pashmina — Malina-pushti, katta bodom naqshli — qalin kashemir",
+          "name_ru": "Пашмина из рилс — Малиново-розовый, крупный пейсли — плотный кашемир",
+          "name_en": "Reel pashmina — Raspberry pink, large paisley — thick cashmere",
+          "images": [
+            "images/pashmina-k3452-y.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Reels pashmina — Havorang, rangli medalyon naqshli — yangi",
+          "name_ru": "Пашмина из рилс — Голубой, цветные медальоны — новинка",
+          "name_en": "Reel pashmina — Light blue, coloured medallions — new",
+          "images": [
+            "images/pashmina-n3247.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Reels pashmina — Qora, qizil-yashil katta bodom naqshli — qalin kashemir",
+          "name_ru": "Пашмина из рилс — Чёрный, крупный красно-зелёный пейсли — плотный кашемир",
+          "name_en": "Reel pashmina — Black, large red-green paisley — thick cashmere",
+          "images": [
+            "images/pashmina-k4014.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Reels pashmina — Och bej-shaftoli, katta bodom naqshli — yangi",
+          "name_ru": "Пашмина из рилс — Светлый бежево-персиковый, крупный пейсли — новинка",
+          "name_en": "Reel pashmina — Light beige-peach, large paisley — new",
+          "images": [
+            "images/pashmina-p3942.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Reels pashmina — Xantal-jigarrang, katta bodom hoshiyali",
+          "name_ru": "Пашмина из рилс — Горчично-коричневый, крупный пейсли по краям",
+          "name_en": "Reel pashmina — Mustard-brown, large paisley border",
+          "images": [
+            "images/pashmina-f8439.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "season": "qishki"
+        },
+        {
+          "name": "Reels pashmina — Pushti-kulrang, rangli bodom naqshli, kulrang popukli — yangi",
+          "name_ru": "Пашмина из рилс — Розово-серый, цветной пейсли, серая бахрома — новинка",
+          "name_en": "Reel pashmina — Pink grey, coloured paisley, grey fringe — new",
+          "images": [
+            "images/pashmina-n3259.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Reels pashmina — Kulrang, rangli bodom naqshli, kulrang popukli — qalin kashemir",
+          "name_ru": "Пашмина из рилс — Серый с разноцветным пейсли, серая бахрома — плотный кашемир",
+          "name_en": "Reel pashmina — Grey with multicolour paisley, grey fringe — thick cashmere",
+          "images": [
+            "images/pashmina-k3446-y.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Reels pashmina — Qora, qizil-ko‘k katta bodom naqshli — qalin kashemir",
+          "name_ru": "Пашмина из рилс — Чёрный, крупный красно-синий пейсли — плотный кашемир",
+          "name_en": "Reel pashmina — Black, large red-blue paisley — thick cashmere",
+          "images": [
+            "images/pashmina-k4017.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Reels pashmina — Zaytun-malina, katta bodom naqshli, malina popukli — yangi",
+          "name_ru": "Пашмина из рилс — Оливково-малиновый, крупный пейсли, малиновая бахрома — новинка",
+          "name_en": "Reel pashmina — Olive-raspberry, large paisley, raspberry fringe — new",
+          "images": [
+            "images/pashmina-p3943.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Reels pashmina — To‘q ko‘k-lila, rangli medalyon naqshli — yangi",
+          "name_ru": "Пашмина из рилс — Тёмно-синий с лиловым, цветные медальоны — новинка",
+          "name_en": "Reel pashmina — Navy lilac, coloured medallions — new",
+          "images": [
+            "images/pashmina-n3248.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Reels pashmina — Oq-havorang, mayda bodom naqshli, oq popukli — qalin kashemir",
+          "name_ru": "Пашмина из рилс — Бело-голубой, мелкий пейсли, белая бахрома — плотный кашемир",
+          "name_en": "Reel pashmina — White-sky blue, small paisley, white fringe — thick cashmere",
+          "images": [
+            "images/pashmina-k3463-y.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Reels pashmina — Ko‘k-binafsha, rangli naqshli — yangi",
+          "name_ru": "Пашмина из рилс — Сине-фиолетовый, цветной узор — новинка",
+          "name_en": "Reel pashmina — Blue violet, coloured pattern — new",
+          "images": [
+            "images/pashmina-n3260.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Reels pashmina — Jigarrang, oq-kulrang bodom naqshli — kashemir",
+          "name_ru": "Пашмина из рилс — Коричневый, бело-серый пейсли — кашемир",
+          "name_en": "Reel pashmina — Brown, white-grey paisley — cashmere",
+          "images": [
+            "images/pashmina-f8491.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "season": "demi"
+        },
+        {
+          "name": "Reels pashmina — Och pushti, rangli naqshli, krem popukli — yangi",
+          "name_ru": "Пашмина из рилс — Светло-розовый, цветной узор, кремовая бахрома — новинка",
+          "name_en": "Reel pashmina — Light pink, coloured pattern, cream fringe — new",
+          "images": [
+            "images/pashmina-n3251.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Reels pashmina — Firuza-ko‘k, oltinrang bodom naqshli — kashemir",
+          "name_ru": "Пашмина из рилс — Бирюзово-синий, золотистый пейсли — кашемир",
+          "name_en": "Reel pashmina — Teal, golden paisley — cashmere",
+          "images": [
+            "images/pashmina-f8415.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "season": "demi"
+        },
+        {
+          "name": "Reels pashmina — Pushti-lila, atirgul va bodom naqshli, jigarrang popukli — kashemir",
+          "name_ru": "Пашмина из рилс — Розово-лиловый, розы и пейсли, коричневая бахрома — кашемир",
+          "name_en": "Reel pashmina — Pink-lilac, roses and paisley, brown fringe — cashmere",
+          "images": [
+            "images/pashmina-p3940.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Reels pashmina — Xantal-kulrang, mayda gulli, yo‘l-yo‘l hoshiyali",
+          "name_ru": "Пашмина из рилс — Горчично-серый, мелкие цветы, полосатая кайма",
+          "name_en": "Reel pashmina — Mustard-grey, small flowers, striped border",
+          "images": [
+            "images/pashmina-f8440.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "season": "qishki"
+        },
+        {
+          "name": "Reels pashmina — Bej-zaytun, bodom naqshli, oltinrang popukli — yangi",
+          "name_ru": "Пашмина из рилс — Беж-оливковый, пейсли, золотистая бахрома — новинка",
+          "name_en": "Reel pashmina — Beige olive, paisley, golden fringe — new",
+          "images": [
+            "images/pashmina-n3257.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Reels pashmina — Pushti-lila, mayda bodom naqshli — kashemir",
+          "name_ru": "Пашмина из рилс — Розово-лиловый, мелкий пейсли — кашемир",
+          "name_en": "Reel pashmina — Dusty pink-lilac, small paisley — cashmere",
+          "images": [
+            "images/pashmina-f8408.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "season": "demi"
+        },
+        {
+          "name": "Reels pashmina — Qora-oq, mayda naqshli, kulrang hoshiyali — yangi",
+          "name_ru": "Пашмина из рилс — Чёрно-белый, мелкий узор, серая кайма — новинка",
+          "name_en": "Reel pashmina — Black white, small pattern, grey border — new",
+          "images": [
+            "images/pashmina-n3245.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        }
+      ],
+      "faqat_bot": true
     }
   ],
   "arxiv_products": [
