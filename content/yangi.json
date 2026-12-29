@@ -15667,6 +15667,146 @@
       "sold_week": 0,
       "ig_video": "https://www.instagram.com/reel/Df9oEoCsedR/",
       "faqat_bot": true
+    },
+    {
+      "name": "Pashminali yurak bokslar",
+      "name_ru": "Боксы-сердца с пашминой",
+      "name_en": "Heart boxes with pashmina",
+      "images": [],
+      "cover": "",
+      "size": "",
+      "size_ru": "",
+      "size_en": "",
+      "material": "",
+      "material_ru": "",
+      "material_en": "",
+      "color": "",
+      "color_ru": "",
+      "color_en": "",
+      "description": "Ichida pashminasi bor yurak bokslar, 180 000 so‘mdan 500 000 so‘mgacha. Narxi har birining nomida.",
+      "description_ru": "Боксы-сердца с пашминой, от 180 000 до 500 000 сум. Цена указана в названии.",
+      "description_en": "Heart boxes with a pashmina, 180,000–500,000 UZS. The price is in each name.",
+      "details": "",
+      "details_ru": "",
+      "details_en": "",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "180 000 so‘mdan",
+      "price_ru": "от 180 000 сум",
+      "price_en": "from 180,000 UZS",
+      "price_note": "",
+      "price_note_ru": "",
+      "price_note_en": "",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 180000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "",
+      "badge": "",
+      "badge_ru": "",
+      "badge_en": "",
+      "is_new": false,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "sovg‘a",
+      "ig_video": "https://www.instagram.com/p/DhLTe6MjPXi/",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Pashminali yurak boks — Qalin qishki angora pashmina + katta Kinder syurpriz — 180 000",
+          "name_ru": "Бокс-сердце с пашминой — Тёплая зимняя пашмина-ангора + большой Kinder Сюрприз — 180 000",
+          "name_en": "Heart box with pashmina — Warm winter angora pashmina + big Kinder Surprise — 180,000",
+          "images": [
+            "images/yurak-boks-angora-kinder-3680.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "price": "180 000 so‘m",
+          "price_ru": "180 000 сум",
+          "price_en": "180,000 UZS",
+          "price_number": 180000
+        },
+        {
+          "name": "Pashminali yurak boks — 1 ta pashmina + 3 ta premium tvil shoyi ro‘mol (1×1) — 250 000",
+          "name_ru": "Бокс-сердце с пашминой — 1 пашмина + 3 премиальных платка из твила-шёлка (1×1) — 250 000",
+          "name_en": "Heart box with pashmina — 1 pashmina + 3 premium silk twill scarves (1×1) — 250,000",
+          "images": [
+            "images/yurak-boks-pashmina-3-romol-3679.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "price": "250 000 so‘m",
+          "price_ru": "250 000 сум",
+          "price_en": "250,000 UZS",
+          "price_number": 250000
+        },
+        {
+          "name": "Pashminali yurak boks — 2 ta pashmina — 300 000",
+          "name_ru": "Бокс-сердце с пашминой — 2 пашмины — 300 000",
+          "name_en": "Heart box with pashmina — 2 pashminas — 300,000",
+          "images": [
+            "images/yurak-boks-2-pashmina-3678.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "price": "300 000 so‘m",
+          "price_ru": "300 000 сум",
+          "price_en": "300,000 UZS",
+          "price_number": 300000,
+          "price_note": "Chegirma: 330 000 → 300 000",
+          "price_note_ru": "Скидка: 330 000 → 300 000",
+          "price_note_en": "Sale: 330,000 → 300,000"
+        },
+        {
+          "name": "Pashminali yurak boks — 1 ta pashmina + 3 ta premium tvil shoyi ro‘mol + katta Kinder syurpriz — 350 000",
+          "name_ru": "Бокс-сердце с пашминой — 1 пашмина + 3 премиальных платка + большой Kinder Сюрприз — 350 000",
+          "name_en": "Heart box with pashmina — 1 pashmina + 3 premium scarves + big Kinder Surprise — 350,000",
+          "images": [
+            "images/yurak-boks-pashmina-3-romol-kinder-3675.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "price": "350 000 so‘m",
+          "price_ru": "350 000 сум",
+          "price_en": "350,000 UZS",
+          "price_number": 350000
+        },
+        {
+          "name": "Pashminali yurak boks — 2 ta qizil pashmina — 400 000",
+          "name_ru": "Бокс-сердце с пашминой — 2 красные пашмины — 400 000",
+          "name_en": "Heart box with pashmina — 2 red pashminas — 400,000",
+          "images": [
+            "images/yurak-boks-2-pashmina-qizil-3677.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "price": "400 000 so‘m",
+          "price_ru": "400 000 сум",
+          "price_en": "400,000 UZS",
+          "price_number": 400000
+        },
+        {
+          "name": "Pashminali yurak boks — 2 ta qizil pashmina + katta Kinder syurpriz — 500 000",
+          "name_ru": "Бокс-сердце с пашминой — 2 красные пашмины + большой Kinder Сюрприз — 500 000",
+          "name_en": "Heart box with pashmina — 2 red pashminas + big Kinder Surprise — 500,000",
+          "images": [
+            "images/yurak-boks-2-qizil-pashmina-kinder-3676.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "price": "500 000 so‘m",
+          "price_ru": "500 000 сум",
+          "price_en": "500,000 UZS",
+          "price_number": 500000
+        }
+      ],
+      "faqat_bot": true
     }
   ],
   "arxiv_products": [
