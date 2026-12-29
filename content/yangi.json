@@ -13713,9 +13713,9 @@
       "faqat_bot": true
     },
     {
-      "name": "Reels pashmina to‘plami (DhdDrvjRo9h)",
-      "name_ru": "Пашмина из рилс (DhdDrvjRo9h)",
-      "name_en": "Reel pashminas (DhdDrvjRo9h)",
+      "name": "Reels pashmina to‘plami (DhdDrvjRo9h, DgfCEpJRQ6U)",
+      "name_ru": "Пашмина из рилс (DhdDrvjRo9h, DgfCEpJRQ6U)",
+      "name_en": "Reel pashminas (DhdDrvjRo9h, DgfCEpJRQ6U)",
       "images": [],
       "cover": "",
       "size": "Uzunligi 180 sm; angora — 320 g, kashemir — 300 g",
@@ -13727,9 +13727,9 @@
       "color": "",
       "color_ru": "",
       "color_en": "",
-      "description": "instagram.com/reel/DhdDrvjRo9h videosidagi pashminalar. Har biri 150 000 so‘m, qizil va bordo ranglari 200 000 so‘m.",
-      "description_ru": "Пашмины из видео instagram.com/reel/DhdDrvjRo9h. По 150 000 сум, красные и бордовые — 200 000 сум.",
-      "description_en": "Pashminas from the video instagram.com/reel/DhdDrvjRo9h. 150,000 UZS each, red and burgundy 200,000 UZS.",
+      "description": "instagram.com/reel/DhdDrvjRo9h va instagram.com/reel/DgfCEpJRQ6U videolaridagi pashminalar. Har biri 150 000 so‘m, qizil va bordo ranglari 200 000 so‘m.",
+      "description_ru": "Пашмины из видео instagram.com/reel/DhdDrvjRo9h и instagram.com/reel/DgfCEpJRQ6U. По 150 000 сум, красные и бордовые — 200 000 сум.",
+      "description_en": "Pashminas from the videos instagram.com/reel/DhdDrvjRo9h and instagram.com/reel/DgfCEpJRQ6U. 150,000 UZS each, red and burgundy 200,000 UZS.",
       "details": "",
       "details_ru": "",
       "details_en": "",
@@ -14143,6 +14143,1529 @@
           "card_hide": false
         }
       ],
+      "faqat_bot": true
+    },
+    {
+      "name": "2 tasi 180 000 — Dog‘iston tvil (reels DgZte30MsTm)",
+      "name_ru": "2 за 180 000 — дагестанский твил (рилс DgZte30MsTm)",
+      "name_en": "2 for 180,000 — Dagestan twill (reel DgZte30MsTm)",
+      "images": [],
+      "cover": "",
+      "size": "90 × 90 sm",
+      "size_ru": "90 × 90 см",
+      "size_en": "90 × 90 cm",
+      "material": "Tvil sholk",
+      "material_ru": "Твил-шёлк",
+      "material_en": "Twill silk",
+      "color": "25 xil print: mashhur brendlar uslubi va yevro stil",
+      "color_ru": "25 принтов: в стиле известных брендов и евростиль",
+      "color_en": "25 prints: famous-brand style and Euro style",
+      "description": "instagram.com/reel/DgZte30MsTm videosi: Dog‘iston tvil sholk ro‘mollar, 90 × 90 sm. Donasi 115 000 so‘m, 2 tasi 180 000 so‘m.",
+      "description_ru": "Видео instagram.com/reel/DgZte30MsTm: платки из дагестанского твила, 90 × 90 см. 115 000 сум, 2 шт — 180 000 сум.",
+      "description_en": "Video instagram.com/reel/DgZte30MsTm: Dagestan twill scarves, 90 × 90 cm. 115,000 UZS, 2 for 180,000 UZS.",
+      "details": "",
+      "details_ru": "",
+      "details_en": "",
+      "care": "30°C da qo‘lda yuving. Siqmang, soyada quriting. Past haroratda teskari tomonidan dazmollang.",
+      "care_ru": "Ручная стирка при 30°C. Не отжимать, сушить в тени. Гладить с изнанки при низкой температуре.",
+      "care_en": "Hand wash at 30°C. Do not wring, dry in the shade. Iron inside out at low temperature.",
+      "price": "115 000 so‘m",
+      "price_ru": "115 000 сум",
+      "price_en": "115,000 UZS",
+      "price_note": "2 tasi — 180 000 so‘m (2026-yil oxirigacha)",
+      "price_note_ru": "2 шт. — 180 000 сум (до конца 2026 года)",
+      "price_note_en": "2 for 180,000 UZS (until end of 2026)",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 115000,
+      "price_usd": 0,
+      "promo3": true,
+      "promo_qty": 2,
+      "promo_total": 180000,
+      "promo_usd": 0,
+      "promo_group": "dagiston-tvil",
+      "badge": "",
+      "badge_ru": "",
+      "badge_en": "",
+      "is_new": false,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "printli",
+      "variants": [
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №1 Yashil zanjirli",
+          "name_ru": "2 за 180 — дагестанский твил №1 Зелёный с цепями",
+          "name_en": "2 for 180 — Dagestan twill No. 1 Green chain print",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/dagiston-p2560.jpg"
+          ],
+          "swatch": "images/dagiston-tvil-1.jpg"
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №2 Bej-jigarrang",
+          "name_ru": "2 за 180 — дагестанский твил №2 Бежево-коричневый",
+          "name_en": "2 for 180 — Dagestan twill No. 2 Beige & brown",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/dagiston-p2558.jpg"
+          ],
+          "swatch": "images/dagiston-tvil-2.jpg"
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №3 Kulrang-moviy gulli",
+          "name_ru": "2 за 180 — дагестанский твил №3 Серо-голубой с цветами",
+          "name_en": "2 for 180 — Dagestan twill No. 3 Grey-blue floral",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/dagiston-p2543.jpg"
+          ],
+          "swatch": "images/dagiston-tvil-3.jpg"
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №4 Kulrang-bej gulli",
+          "name_ru": "2 за 180 — дагестанский твил №4 Серо-бежевый с цветами",
+          "name_en": "2 for 180 — Dagestan twill No. 4 Grey-beige floral",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/dagiston-p2551.jpg"
+          ],
+          "swatch": "images/dagiston-tvil-4.jpg"
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №5 Oq-moviy yirik gulli",
+          "name_ru": "2 за 180 — дагестанский твил №5 Бело-голубой с крупными цветами",
+          "name_en": "2 for 180 — Dagestan twill No. 5 White & blue large floral",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/dagiston-p2544.jpg"
+          ],
+          "swatch": "images/dagiston-tvil-5.jpg"
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №6 Havorang geometrik",
+          "name_ru": "2 за 180 — дагестанский твил №6 Голубой геометрический",
+          "name_en": "2 for 180 — Dagestan twill No. 6 Sky-blue geometric",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/dagiston-p2547.jpg"
+          ],
+          "swatch": "images/dagiston-tvil-6.jpg"
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №7 Ko‘k, gulli hoshiyali",
+          "name_ru": "2 за 180 — дагестанский твил №7 Синий с цветочной каймой",
+          "name_en": "2 for 180 — Dagestan twill No. 7 Blue with floral border",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/dagiston-p2545.jpg"
+          ],
+          "swatch": "images/dagiston-tvil-7.jpg"
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №8 Havorang halqali",
+          "name_ru": "2 за 180 — дагестанский твил №8 Голубой с кольцами",
+          "name_en": "2 for 180 — Dagestan twill No. 8 Sky-blue rings",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/dagiston-p2548.jpg"
+          ],
+          "swatch": "images/dagiston-tvil-8.jpg"
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №9 To‘q ko‘k halqali",
+          "name_ru": "2 за 180 — дагестанский твил №9 Тёмно-синий с кольцами",
+          "name_en": "2 for 180 — Dagestan twill No. 9 Navy rings",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/dagiston-p2546.jpg"
+          ],
+          "swatch": "images/dagiston-tvil-9.jpg"
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №10 Oq-qizil gulli",
+          "name_ru": "2 за 180 — дагестанский твил №10 Бело-красный с цветами",
+          "name_en": "2 for 180 — Dagestan twill No. 10 White & red floral",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/dagiston-p2561.jpg"
+          ],
+          "swatch": "images/dagiston-tvil-10.jpg"
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №11 Jigarrang-shaftoli gulli",
+          "name_ru": "2 за 180 — дагестанский твил №11 Коричнево-персиковый с цветами",
+          "name_en": "2 for 180 — Dagestan twill No. 11 Brown & peach floral",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/dagiston-p2541.jpg"
+          ],
+          "swatch": "images/dagiston-tvil-11.jpg"
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №12 Bej rombli",
+          "name_ru": "2 за 180 — дагестанский твил №12 Бежевый с ромбами",
+          "name_en": "2 for 180 — Dagestan twill No. 12 Beige diamonds",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/dagiston-p2540.jpg"
+          ],
+          "swatch": "images/dagiston-tvil-12.jpg"
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №13 Kulrang-jigarrang halqali",
+          "name_ru": "2 за 180 — дагестанский твил №13 Серо-коричневый с кольцами",
+          "name_en": "2 for 180 — Dagestan twill No. 13 Taupe rings",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/dagiston-p2559.jpg"
+          ],
+          "swatch": "images/dagiston-tvil-13.jpg"
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №14 Jigarrang, oq no‘xatli",
+          "name_ru": "2 за 180 — дагестанский твил №14 Коричневый в белый горошек",
+          "name_en": "2 for 180 — Dagestan twill №14 Brown, white polka dots",
+          "images": [
+            "images/dagiston-p2539.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №15 Bordo-oq gulli",
+          "name_ru": "2 за 180 — дагестанский твил №15 Бордово-белый цветочный",
+          "name_en": "2 for 180 — Dagestan twill №15 Burgundy-white floral",
+          "images": [
+            "images/dagiston-p2542.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №16 To‘q ko‘k gulli",
+          "name_ru": "2 за 180 — дагестанский твил №16 Тёмно-синий цветочный",
+          "name_en": "2 for 180 — Dagestan twill №16 Navy floral",
+          "images": [
+            "images/dagiston-p2549.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №17 Kulrang-oq yirik gulli",
+          "name_ru": "2 за 180 — дагестанский твил №17 Серо-белый с крупными цветами",
+          "name_en": "2 for 180 — Dagestan twill №17 Grey-white large floral",
+          "images": [
+            "images/dagiston-p2550.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №18 Qora bodom naqshli",
+          "name_ru": "2 за 180 — дагестанский твил №18 Чёрный пейсли",
+          "name_en": "2 for 180 — Dagestan twill №18 Black paisley",
+          "images": [
+            "images/dagiston-p2552.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №19 Oq-kulrang bodom naqshli",
+          "name_ru": "2 за 180 — дагестанский твил №19 Бело-серый пейсли",
+          "name_en": "2 for 180 — Dagestan twill №19 White-grey paisley",
+          "images": [
+            "images/dagiston-p2553.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №20 Qora, oq no‘xatli",
+          "name_ru": "2 за 180 — дагестанский твил №20 Чёрный в белый горошек",
+          "name_en": "2 for 180 — Dagestan twill №20 Black, white polka dots",
+          "images": [
+            "images/dagiston-p2554.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №21 Oq-ko‘k to‘lqinli",
+          "name_ru": "2 за 180 — дагестанский твил №21 Бело-синий с волнами",
+          "name_en": "2 for 180 — Dagestan twill №21 White-blue waves",
+          "images": [
+            "images/dagiston-p2555.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №22 Oq, qora no‘xatli",
+          "name_ru": "2 за 180 — дагестанский твил №22 Белый в чёрный горошек",
+          "name_en": "2 for 180 — Dagestan twill №22 White, black polka dots",
+          "images": [
+            "images/dagiston-p2556.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №23 Yashil bodom naqshli",
+          "name_ru": "2 за 180 — дагестанский твил №23 Зелёный пейсли",
+          "name_en": "2 for 180 — Dagestan twill №23 Green paisley",
+          "images": [
+            "images/dagiston-p2557.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №24 To‘q ko‘k bodom naqshli",
+          "name_ru": "2 за 180 — дагестанский твил №24 Тёмно-синий пейсли",
+          "name_en": "2 for 180 — Dagestan twill №24 Navy paisley",
+          "images": [
+            "images/dagiston-flat-3858.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "2 tasi 180 — Dog‘iston tvil №25 Bej, qora bodom naqshli",
+          "name_ru": "2 за 180 — дагестанский твил №25 Бежевый с чёрным пейсли",
+          "name_en": "2 for 180 — Dagestan twill №25 Beige, black paisley",
+          "images": [
+            "images/dagiston-flat-3859.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        }
+      ],
+      "sold_week": 0,
+      "ig_video": "https://www.instagram.com/eliteplatok/reel/DfeiZ4bszzi/",
+      "faqat_bot": true
+    },
+    {
+      "name": "3 tasi 100 000 ro‘mollar (reels DgZcWA4MT7h)",
+      "name_ru": "Платки 3 за 100 000 (рилс DgZcWA4MT7h)",
+      "name_en": "Scarves 3 for 100,000 (reel DgZcWA4MT7h)",
+      "images": [],
+      "cover": "",
+      "size": "90 × 90 sm",
+      "size_ru": "90 × 90 см",
+      "size_en": "90 × 90 cm",
+      "material": "Tvil sholk · chetlari mashinada bukilgan",
+      "material_ru": "Твил-шёлк · края подшиты машинным швом",
+      "material_en": "Twill silk · machine-stitched hems",
+      "color": "Hozir sotuvda 84 xil print: gulli, atirgulli, monogrammali, manzarali, geometrik, nuqtali va shahar xaritasi naqshlari — qora-oq, to‘q ko‘k, havorang, kulrang, bej, jigarrang, pushti, yashil va bordo tuslarda",
+      "color_ru": "Сейчас в наличии 84 принта: цветы, розы, монограммы, пейзажи, геометрия, горошек и карта города — чёрно-белые, тёмно-синие, голубые, серые, бежевые, коричневые, розовые, зелёные и бордовые",
+      "color_en": "84 prints in stock now: florals, roses, monograms, scenic, geometric, dots and city maps in black & white, navy, light blue, grey, beige, brown, pink, green and burgundy",
+      "description": "instagram.com/reel/DgZcWA4MT7h videosi: saytdagi 3 tasi 100 000 so‘mlik barcha ro‘mollar. Donasi 75 000 so‘m.",
+      "description_ru": "Видео instagram.com/reel/DgZcWA4MT7h: все платки 3 шт за 100 000 сум. Один — 75 000 сум.",
+      "description_en": "Video instagram.com/reel/DgZcWA4MT7h: all scarves 3 for 100,000 UZS. Single 75,000 UZS.",
+      "details": "",
+      "details_ru": "",
+      "details_en": "",
+      "care": "30°C da qo‘lda yuving. Siqmang, soyada quriting. Past haroratda teskari tomonidan dazmollang.",
+      "care_ru": "Ручная стирка при 30°C. Не отжимать, сушить в тени. Гладить с изнанки при низкой температуре.",
+      "care_en": "Hand wash at 30°C. Do not wring, dry in the shade. Iron inside out at low temperature.",
+      "price": "75 000 so‘m",
+      "price_ru": "75 000 сум",
+      "price_en": "75,000 UZS",
+      "price_note": "3 tasi — 100 000 so‘m",
+      "price_note_ru": "3 шт. — 100 000 сум",
+      "price_note_en": "3 for 100,000 UZS",
+      "old_price": "",
+      "old_price_ru": "",
+      "old_price_en": "",
+      "price_number": 75000,
+      "price_usd": 0,
+      "promo3": true,
+      "promo_qty": 3,
+      "promo_total": 100000,
+      "promo_usd": 0,
+      "promo_group": "xitoy-tvil",
+      "badge": "",
+      "badge_ru": "",
+      "badge_en": "",
+      "is_new": false,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "printli",
+      "variants": [
+        {
+          "name": "3 tasi 100 — Tvil: №100 Oq, qora naqshli gulli",
+          "name_ru": "3 за 100 — №100 Белый, чёрные цветочные узоры",
+          "name_en": "3 for 100 — No. 100 White, black floral scrolls",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3718.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №101 Oq, qora o‘simlik chizmasi",
+          "name_ru": "3 за 100 — №101 Белый, чёрный рисунок растений",
+          "name_en": "3 for 100 — No. 101 White, black botanical sketch",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3719.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — O‘zbek ipagi: Jigarrang-pushti bodom",
+          "name_ru": "3 за 100 — Коричнево-розовый пейсли",
+          "name_en": "3 for 100 — Brown & pink paisley",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/paxta-ipak-1.jpg"
+          ],
+          "swatch": "images/paxta-ipak-1-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №102 Qora, oq gul chizmasi",
+          "name_ru": "3 за 100 — №102 Чёрный, белый цветочный рисунок",
+          "name_en": "3 for 100 — No. 102 Black, white floral sketch",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3720.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №103 Oq, qora gul chizmasi, nuqtali",
+          "name_ru": "3 за 100 — №103 Белый, чёрные цветы и точки",
+          "name_en": "3 for 100 — No. 103 White, black florals and dots",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3721.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Pion print tvil: Oq, oltin rang pionlar",
+          "name_ru": "3 за 100 — Белый, золотистые пионы",
+          "name_en": "3 for 100 — White, golden peonies",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-72.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-72-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №104 Qora, oq yirik gulli",
+          "name_ru": "3 за 100 — №104 Чёрный, крупные белые цветы",
+          "name_en": "3 for 100 — No. 104 Black, large white flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3722.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №105 Qora-oq tangachali",
+          "name_ru": "3 за 100 — №105 Чёрно-белый, чешуйки",
+          "name_en": "3 for 100 — No. 105 Black & white scales",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3724.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Bodom: Ko‘k bodom, to‘q ko‘k hoshiya",
+          "name_ru": "3 за 100 — Синий пейсли, тёмно-синяя кайма",
+          "name_en": "3 for 100 — Blue paisley, navy border",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/bodom-sholk-n2.jpg"
+          ],
+          "swatch": "images/bodom-sholk-n2-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №106 Qora, krem gulli, chiziqli hoshiya",
+          "name_ru": "3 за 100 — №106 Чёрный, кремовые цветы, полоски",
+          "name_en": "3 for 100 — No. 106 Black, cream flowers, striped hem",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3746.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №107 Kulrang leopard",
+          "name_ru": "3 за 100 — №107 Серый леопард",
+          "name_en": "3 for 100 — No. 107 Grey leopard",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3747.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Bahor: Bordo, mayda gulli",
+          "name_ru": "3 за 100 — Бордовый, мелкие цветы",
+          "name_en": "3 for 100 — Burgundy, small flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/ozbek-ipagi-1.jpg"
+          ],
+          "swatch": "images/ozbek-ipagi-1-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №108 Kulrang, nozik gulli novdalar",
+          "name_ru": "3 за 100 — №108 Серый, нежные цветущие ветви",
+          "name_en": "3 for 100 — No. 108 Grey, delicate flowering branches",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3749.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №109 To‘q jigarrang, to‘q sariq gulli",
+          "name_ru": "3 за 100 — №109 Тёмно-коричневый, оранжевые цветы",
+          "name_en": "3 for 100 — No. 109 Dark brown, orange flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3750.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — «Arabica»: Bordo kalligrafiya",
+          "name_ru": "3 за 100 — Бордовая каллиграфия",
+          "name_en": "3 for 100 — Burgundy calligraphy",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/ozbek-ipagi-8.jpg"
+          ],
+          "swatch": "images/ozbek-ipagi-8-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №110 Pushti, gulli novdalar",
+          "name_ru": "3 за 100 — №110 Розовый, цветущие ветви",
+          "name_en": "3 for 100 — No. 110 Pink, flowering branches",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3751.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №111 Oq, pushti gulli novdalar",
+          "name_ru": "3 за 100 — №111 Белый, розовые цветущие ветви",
+          "name_en": "3 for 100 — No. 111 White, pink flowering branches",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3752.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — O‘zbek ipagi: Oq, jigarrang lolali, bej hoshiya",
+          "name_ru": "3 за 100 — Белый, коричневые тюльпаны, бежевая кайма",
+          "name_en": "3 for 100 — White, brown tulips, beige border",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/ozbek-ipagi-16.jpg"
+          ],
+          "swatch": "images/ozbek-ipagi-16-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №112 Oq, pushti gulli, pushti hoshiya",
+          "name_ru": "3 за 100 — №112 Белый, розовые цветы, розовый кант",
+          "name_en": "3 for 100 — No. 112 White, pink flowers, pink hem",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3755.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №113 Oq-malina, manzarali",
+          "name_ru": "3 за 100 — №113 Бело-малиновый, пейзаж",
+          "name_en": "3 for 100 — No. 113 White & raspberry scenic",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3759.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Pion print tvil: Oq, bordo pionlar",
+          "name_ru": "3 за 100 — Белый, бордовые пионы",
+          "name_en": "3 for 100 — White, burgundy peonies",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-73.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-73-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №114 Oq-havorang, manzarali",
+          "name_ru": "3 за 100 — №114 Бело-голубой, пейзаж",
+          "name_en": "3 for 100 — No. 114 White & light blue scenic",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3762.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №115 Krem, yashil-sariq katakli",
+          "name_ru": "3 за 100 — №115 Кремовый, зелёно-жёлтая клетка",
+          "name_en": "3 for 100 — No. 115 Cream, green & yellow check",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3764.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Bodom: Pushti-jigarrang bodom, jigarrang hoshiya",
+          "name_ru": "3 за 100 — Розово-коричневый пейсли, коричневая кайма",
+          "name_en": "3 for 100 — Pink-brown paisley, brown border",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/bodom-sholk-1.jpg"
+          ],
+          "swatch": "images/bodom-sholk-1-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №116 Jigarrang, oq yirik gulli",
+          "name_ru": "3 за 100 — №116 Коричневый, крупные белые цветы",
+          "name_en": "3 for 100 — No. 116 Brown, large white flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3765.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №117 Jigarrang-siyohrang, manzarali",
+          "name_ru": "3 за 100 — №117 Коричнево-лиловый, пейзаж",
+          "name_en": "3 for 100 — No. 117 Brown-mauve scenic",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3772.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Bahor: Qora, zarg‘aldoq gulli",
+          "name_ru": "3 за 100 — Чёрный, оранжевые цветы",
+          "name_en": "3 for 100 — Black, orange flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/ozbek-ipagi-2.jpg"
+          ],
+          "swatch": "images/ozbek-ipagi-2-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №118 Krem, jigarrang-kulrang lolalar",
+          "name_ru": "3 за 100 — №118 Кремовый, коричнево-серые тюльпаны",
+          "name_en": "3 for 100 — No. 118 Cream, brown & grey tulips",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3773.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №119 Bej-oq zebra naqshli",
+          "name_ru": "3 за 100 — №119 Бежево-белая зебра",
+          "name_en": "3 for 100 — No. 119 Beige & white zebra",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3778.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — «Arabica»: Kulrang kalligrafiya",
+          "name_ru": "3 за 100 — Серая каллиграфия",
+          "name_en": "3 for 100 — Grey calligraphy",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/ozbek-ipagi-9.jpg"
+          ],
+          "swatch": "images/ozbek-ipagi-9-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №120 Kulrang-bej geometrik",
+          "name_ru": "3 за 100 — №120 Серо-бежевая геометрия",
+          "name_en": "3 for 100 — No. 120 Grey-beige geometric",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3779.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №121 Havorang zebra-leopard",
+          "name_ru": "3 за 100 — №121 Голубой, зебра и леопард",
+          "name_en": "3 for 100 — No. 121 Light blue zebra & leopard",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3783.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — O‘zbek ipagi: Oq, yashil bargli",
+          "name_ru": "3 за 100 — Белый, зелёные листья",
+          "name_en": "3 for 100 — White, green leaves",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/ozbek-ipagi-17.jpg"
+          ],
+          "swatch": "images/ozbek-ipagi-17-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №122 Qora, krem atirgullar",
+          "name_ru": "3 за 100 — №122 Чёрный, кремовые розы",
+          "name_en": "3 for 100 — No. 122 Black, cream roses",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3787.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №123 To‘q ko‘k, krem atirgullar",
+          "name_ru": "3 за 100 — №123 Тёмно-синий, кремовые розы",
+          "name_en": "3 for 100 — No. 123 Navy, cream roses",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3792.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Pion print tvil: Oq, havorang pionlar",
+          "name_ru": "3 за 100 — Белый, голубые пионы",
+          "name_en": "3 for 100 — White, light blue peonies",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-92.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-92-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №124 To‘q ko‘k leopard",
+          "name_ru": "3 за 100 — №124 Тёмно-синий леопард",
+          "name_en": "3 for 100 — No. 124 Navy leopard",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3794.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №125 To‘q ko‘k, oq to‘rli naqsh",
+          "name_ru": "3 за 100 — №125 Тёмно-синий, белая сетка",
+          "name_en": "3 for 100 — No. 125 Navy, white web pattern",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3795.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Bodom: Jigarrang-bej bodom, zaytun hoshiya",
+          "name_ru": "3 за 100 — Коричнево-бежевый пейсли, оливковая кайма",
+          "name_en": "3 for 100 — Brown-beige paisley, olive border",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/bodom-sholk-2.jpg"
+          ],
+          "swatch": "images/bodom-sholk-2-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №126 Jigarrang, ot jabdug‘i naqshli",
+          "name_ru": "3 за 100 — №126 Коричневый, конская упряжь",
+          "name_en": "3 for 100 — No. 126 Brown, equestrian print",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3796.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №127 Kulrang-bej, ot jabdug‘i naqshli",
+          "name_ru": "3 за 100 — №127 Серо-бежевый, конская упряжь",
+          "name_en": "3 for 100 — No. 127 Grey-beige, equestrian print",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3797.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Bahor: Sutrang, jigarrang gulli",
+          "name_ru": "3 за 100 — Молочный, коричневые цветы",
+          "name_en": "3 for 100 — Milky, brown flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/ozbek-ipagi-3.jpg"
+          ],
+          "swatch": "images/ozbek-ipagi-3-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №128 Pushti, jigarrang gulchalar",
+          "name_ru": "3 за 100 — №128 Розовый, коричневые цветочки",
+          "name_en": "3 for 100 — No. 128 Pink, brown blossoms",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3798.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №129 Bej, oq gulchalar",
+          "name_ru": "3 за 100 — №129 Бежевый, белые цветочки",
+          "name_en": "3 for 100 — No. 129 Beige, white blossoms",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3799.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — «Arabica»: Oq-kulrang kalligrafiya, to‘q ko‘k hoshiya",
+          "name_ru": "3 за 100 — Бело-серая каллиграфия, тёмно-синяя кайма",
+          "name_en": "3 for 100 — White-grey calligraphy, navy border",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/ozbek-ipagi-10.jpg"
+          ],
+          "swatch": "images/ozbek-ipagi-10-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №130 Bordo, krem lolalar",
+          "name_ru": "3 за 100 — №130 Бордовый, кремовые тюльпаны",
+          "name_en": "3 for 100 — No. 130 Burgundy, cream tulips",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3800.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №131 Oq, qizil lolalar",
+          "name_ru": "3 за 100 — №131 Белый, красные тюльпаны",
+          "name_en": "3 for 100 — No. 131 White, red tulips",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3801.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — O‘zbek ipagi: Oq, ko‘k lolali",
+          "name_ru": "3 за 100 — Белый, синие тюльпаны",
+          "name_en": "3 for 100 — White, blue tulips",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/ozbek-ipagi-18.jpg"
+          ],
+          "swatch": "images/ozbek-ipagi-18-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №132 Oq, oltinrang lolalar",
+          "name_ru": "3 за 100 — №132 Белый, золотистые тюльпаны",
+          "name_en": "3 for 100 — No. 132 White, golden tulips",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3802.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №133 Oq, ko‘k gulli",
+          "name_ru": "3 за 100 — №133 Белый, синие цветы",
+          "name_en": "3 for 100 — No. 133 White, blue flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-flat-3803.jpg"
+          ]
+        },
+        {
+          "name": "3 tasi 100 — Pion print tvil: Yashil, pushti pionlar",
+          "name_ru": "3 за 100 — Зелёный, розовые пионы",
+          "name_en": "3 for 100 — Green, pink peonies",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-41-v2.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-41-v2-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №53 To‘q pushti, shahar xaritasi",
+          "name_ru": "3 за 100 — №53 Сливовый, карта города",
+          "name_en": "3 for 100 — No. 53 Plum, city map",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-53.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-53-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №54 Oq-jigarrang, shahar xaritasi",
+          "name_ru": "3 за 100 — №54 Бело-коричневый, карта города",
+          "name_en": "3 for 100 — No. 54 White & brown, city map",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-54.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-54-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Bodom: Kulrang-jigarrang bodom, zaytun hoshiya",
+          "name_ru": "3 за 100 — Серо-коричневый пейсли, оливковая кайма",
+          "name_en": "3 for 100 — Grey-brown paisley, olive border",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/bodom-sholk-3.jpg"
+          ],
+          "swatch": "images/bodom-sholk-3-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №55 Qora-oq naqshli",
+          "name_ru": "3 за 100 — №55 Чёрно-белый узор",
+          "name_en": "3 for 100 — No. 55 Black & white pattern",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-55.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-55-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №57 To‘q ko‘k naqshli",
+          "name_ru": "3 за 100 — №57 Тёмно-синий узор",
+          "name_en": "3 for 100 — No. 57 Navy pattern",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-57.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-57-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Bahor: To‘q bordo, kurtakli",
+          "name_ru": "3 за 100 — Тёмно-бордовый, бутоны",
+          "name_en": "3 for 100 — Dark burgundy, buds",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/ozbek-ipagi-4.jpg"
+          ],
+          "swatch": "images/ozbek-ipagi-4-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №58 Bej-jigarrang naqshli",
+          "name_ru": "3 за 100 — №58 Бежево-коричневый узор",
+          "name_en": "3 for 100 — No. 58 Beige & brown pattern",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-58.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-58-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №61 Jigarrang, oq gulli",
+          "name_ru": "3 за 100 — №61 Коричневый, белые цветы",
+          "name_en": "3 for 100 — No. 61 Brown, white flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-61-v2.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-61-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — «Arabica»: Oq kalligrafiya, qora hoshiya",
+          "name_ru": "3 за 100 — Белая каллиграфия, чёрная кайма",
+          "name_en": "3 for 100 — White calligraphy, black border",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/ozbek-ipagi-11.jpg"
+          ],
+          "swatch": "images/ozbek-ipagi-11-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №62 Kulrang-jigarrang, oq gulli",
+          "name_ru": "3 за 100 — №62 Серо-коричневый, белые цветы",
+          "name_en": "3 for 100 — No. 62 Taupe, white flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-62.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-62-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №68 Bej-jigarrang atirgulli",
+          "name_ru": "3 за 100 — №68 Бежево-коричневые розы",
+          "name_en": "3 for 100 — No. 68 Beige & brown roses",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-68.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-68-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — O‘zbek ipagi: Lavanda, binafsha gulli",
+          "name_ru": "3 за 100 — Лавандовый, сиреневые цветы",
+          "name_en": "3 for 100 — Lavender, lilac flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/ozbek-ipagi-19.jpg"
+          ],
+          "swatch": "images/ozbek-ipagi-19-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №69 Bej-jigarrang, katta gulli",
+          "name_ru": "3 за 100 — №69 Бежево-коричневый, крупные цветы",
+          "name_en": "3 for 100 — No. 69 Beige & brown, large flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-69.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-69-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №70 Oq, kulrang gulli",
+          "name_ru": "3 за 100 — №70 Белый, серые цветы",
+          "name_en": "3 for 100 — No. 70 White, grey flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-70.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-70-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Pion print tvil: Qora, oq pionlar",
+          "name_ru": "3 за 100 — Чёрный, белые пионы",
+          "name_en": "3 for 100 — Black, white peonies",
+          "hex": "",
+          "images": [
+            "images/pion-tvil-qora.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №71 Qora, oq gulli",
+          "name_ru": "3 за 100 — №71 Чёрный, белые цветы",
+          "name_en": "3 for 100 — No. 71 Black, white flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-71.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-71-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №78 Oq-bordo, manzarali",
+          "name_ru": "3 за 100 — №78 Бело-бордовый, пейзаж",
+          "name_en": "3 for 100 — No. 78 White & burgundy, scenic",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-78.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-78-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Bodom: Terrakota bodom, qora hoshiya",
+          "name_ru": "3 за 100 — Терракотовый пейсли, чёрная кайма",
+          "name_en": "3 for 100 — Terracotta paisley, black border",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/bodom-sholk-4.jpg"
+          ],
+          "swatch": "images/bodom-sholk-4-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №79 Qora-oq uchburchakli",
+          "name_ru": "3 за 100 — №79 Чёрно-белые треугольники",
+          "name_en": "3 for 100 — No. 79 Black & white triangles",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-79.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-79-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №81 Qora, jigarrang barglar",
+          "name_ru": "3 за 100 — №81 Чёрный, коричневые листья",
+          "name_en": "3 for 100 — No. 81 Black, brown leaves",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-81.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-81-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Bahor: Kulrang, oq gulli",
+          "name_ru": "3 за 100 — Серый, белые цветы",
+          "name_en": "3 for 100 — Grey, white flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/ozbek-ipagi-5.jpg"
+          ],
+          "swatch": "images/ozbek-ipagi-5-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №87 Kulrang tangachali",
+          "name_ru": "3 за 100 — №87 Серый, чешуйчатый узор",
+          "name_en": "3 for 100 — No. 87 Grey scale pattern",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-87.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-87-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №88 To‘q ko‘k manzarali",
+          "name_ru": "3 за 100 — №88 Тёмно-синий пейзаж",
+          "name_en": "3 for 100 — No. 88 Navy scenic",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-88.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-88-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — «Arabica»: Bej kalligrafiya, qora hoshiya",
+          "name_ru": "3 за 100 — Бежевая каллиграфия, чёрная кайма",
+          "name_en": "3 for 100 — Beige calligraphy, black border",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/ozbek-ipagi-12.jpg"
+          ],
+          "swatch": "images/ozbek-ipagi-12-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №90 Bej-havorang abstrakt",
+          "name_ru": "3 за 100 — №90 Бежево-голубая абстракция",
+          "name_en": "3 for 100 — No. 90 Beige & blue abstract",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-90.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-90-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №91 Bej, gul chizmasi",
+          "name_ru": "3 за 100 — №91 Бежевый, графичные цветы",
+          "name_en": "3 for 100 — No. 91 Beige line flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-91.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-91-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — O‘zbek ipagi: Binafsha-lavanda bodom",
+          "name_ru": "3 за 100 — Фиолетово-лавандовый пейсли",
+          "name_en": "3 for 100 — Purple & lavender paisley",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/paxta-ipak-2.jpg"
+          ],
+          "swatch": "images/paxta-ipak-2-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №22 Qora, oq gulli",
+          "name_ru": "3 за 100 — №22 Чёрный с белыми цветами",
+          "name_en": "3 for 100 — No. 22 Black, white florals",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-22-v2.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-22-v2-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Tvil: №30 Oq-qora manzara",
+          "name_ru": "3 за 100 — №30 Чёрно-белый пейзаж",
+          "name_en": "3 for 100 — No. 30 Black & white scenic",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/xitoy-tvil-30-v2.jpg"
+          ],
+          "swatch": "images/xitoy-tvil-30-v2-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Bodom: Zaytun-jigarrang bodom, yashil hoshiya",
+          "name_ru": "3 за 100 — Оливково-коричневый пейсли, зелёная кайма",
+          "name_en": "3 for 100 — Olive-brown paisley, green border",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/bodom-sholk-5.jpg"
+          ],
+          "swatch": "images/bodom-sholk-5-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Bahor: Jigarrang-pushti, mayda gulli",
+          "name_ru": "3 за 100 — Коричнево-розовый, мелкие цветы",
+          "name_en": "3 for 100 — Brown-pink, small flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/ozbek-ipagi-6.jpg"
+          ],
+          "swatch": "images/ozbek-ipagi-6-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — «Arabica»: Oq kalligrafiya, oltin-jigarrang hoshiya",
+          "name_ru": "3 за 100 — Белая каллиграфия, золотисто-коричневая кайма",
+          "name_en": "3 for 100 — White calligraphy, golden-brown border",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/ozbek-ipagi-13.jpg"
+          ],
+          "swatch": "images/ozbek-ipagi-13-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — O‘zbek ipagi: Qora, oq pion gulli",
+          "name_ru": "3 за 100 — Чёрный с белыми пионами",
+          "name_en": "3 for 100 — Black with white peonies",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/bodom-sholk-n1.jpg"
+          ],
+          "swatch": "images/bodom-sholk-n1-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Bahor: Zaytun, mayda gulli",
+          "name_ru": "3 за 100 — Оливковый, мелкие цветы",
+          "name_en": "3 for 100 — Olive, small flowers",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/ozbek-ipagi-7.jpg"
+          ],
+          "swatch": "images/ozbek-ipagi-7-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — «Arabica»: Kulrang-jigarrang kalligrafiya",
+          "name_ru": "3 за 100 — Серо-коричневая каллиграфия",
+          "name_en": "3 for 100 — Grey-brown calligraphy",
+          "hex": "",
+          "sold_out": false,
+          "card_hide": false,
+          "images": [
+            "images/ozbek-ipagi-14.jpg"
+          ],
+          "swatch": "images/ozbek-ipagi-14-print.jpg"
+        },
+        {
+          "name": "3 tasi 100 — Kashka sharflar: Olcha, toshli yozuvli",
+          "name_ru": "3 за 100 — Вишнёвый, с надписью из страз",
+          "name_en": "3 for 100 — Cherry, rhinestone lettering",
+          "images": [
+            "images/kashka-3314.jpg"
+          ],
+          "price": "45 000 so‘m",
+          "price_ru": "45 000 сум",
+          "price_en": "45,000 UZS",
+          "price_number": 45000
+        },
+        {
+          "name": "3 tasi 100 — Kashka sharflar: Ko‘k, toshli yozuvli",
+          "name_ru": "3 за 100 — Синий, с надписью из страз",
+          "name_en": "3 for 100 — Blue, rhinestone lettering",
+          "images": [
+            "images/kashka-3324.jpg"
+          ],
+          "price": "45 000 so‘m",
+          "price_ru": "45 000 сум",
+          "price_en": "45,000 UZS",
+          "price_number": 45000
+        },
+        {
+          "name": "3 tasi 100 — Kashka sharflar: Qizil-to‘q sariq, toshli yozuvli",
+          "name_ru": "3 за 100 — Красно-оранжевый, с надписью из страз",
+          "name_en": "3 for 100 — Red orange, rhinestone lettering",
+          "images": [
+            "images/kashka-3322.jpg"
+          ],
+          "price": "45 000 so‘m",
+          "price_ru": "45 000 сум",
+          "price_en": "45,000 UZS",
+          "price_number": 45000
+        },
+        {
+          "name": "3 tasi 100 — Kashka sharflar: Havorang, toshli yozuvli",
+          "name_ru": "3 за 100 — Голубой, с надписью из страз",
+          "name_en": "3 for 100 — Light blue, rhinestone lettering",
+          "images": [
+            "images/kashka-3318.jpg"
+          ],
+          "price": "45 000 so‘m",
+          "price_ru": "45 000 сум",
+          "price_en": "45,000 UZS",
+          "price_number": 45000
+        },
+        {
+          "name": "3 tasi 100 — Kashka sharflar: Terrakota, toshli yozuvli",
+          "name_ru": "3 за 100 — Терракотовый, с надписью из страз",
+          "name_en": "3 for 100 — Terracotta, rhinestone lettering",
+          "images": [
+            "images/kashka-3317.jpg"
+          ],
+          "price": "45 000 so‘m",
+          "price_ru": "45 000 сум",
+          "price_en": "45,000 UZS",
+          "price_number": 45000
+        },
+        {
+          "name": "3 tasi 100 — Kashka sharflar: To‘q terrakota, toshli yozuvli",
+          "name_ru": "3 за 100 — Тёмно-терракотовый, с надписью из страз",
+          "name_en": "3 for 100 — Dark terracotta, rhinestone lettering",
+          "images": [
+            "images/kashka-3315.jpg"
+          ],
+          "price": "45 000 so‘m",
+          "price_ru": "45 000 сум",
+          "price_en": "45,000 UZS",
+          "price_number": 45000
+        },
+        {
+          "name": "3 tasi 100 — Kashka sharflar: Mis rang, toshli yozuvli",
+          "name_ru": "3 за 100 — Медный, с надписью из страз",
+          "name_en": "3 for 100 — Copper, rhinestone lettering",
+          "images": [
+            "images/kashka-3321.jpg"
+          ],
+          "price": "45 000 so‘m",
+          "price_ru": "45 000 сум",
+          "price_en": "45,000 UZS",
+          "price_number": 45000
+        },
+        {
+          "name": "3 tasi 100 — Kashka sharflar: Jigarrang, toshli yozuvli",
+          "name_ru": "3 за 100 — Коричневый, с надписью из страз",
+          "name_en": "3 for 100 — Brown, rhinestone lettering",
+          "images": [
+            "images/kashka-3320.jpg"
+          ],
+          "price": "45 000 so‘m",
+          "price_ru": "45 000 сум",
+          "price_en": "45,000 UZS",
+          "price_number": 45000
+        },
+        {
+          "name": "3 tasi 100 — Kashka sharflar: Karamel, toshli yozuvli",
+          "name_ru": "3 за 100 — Карамельный, с надписью из страз",
+          "name_en": "3 for 100 — Caramel, rhinestone lettering",
+          "images": [
+            "images/kashka-3319.jpg"
+          ],
+          "price": "45 000 so‘m",
+          "price_ru": "45 000 сум",
+          "price_en": "45,000 UZS",
+          "price_number": 45000
+        },
+        {
+          "name": "3 tasi 100 — Kashka sharflar: Bej, toshli yozuvli",
+          "name_ru": "3 за 100 — Бежевый, с надписью из страз",
+          "name_en": "3 for 100 — Beige, rhinestone lettering",
+          "images": [
+            "images/kashka-3316.jpg"
+          ],
+          "price": "45 000 so‘m",
+          "price_ru": "45 000 сум",
+          "price_en": "45,000 UZS",
+          "price_number": 45000
+        },
+        {
+          "name": "3 tasi 100 — Kashka sharflar: Kulrang-havorang, toshli yozuvli",
+          "name_ru": "3 за 100 — Серо-голубой, с надписью из страз",
+          "name_en": "3 for 100 — Grey blue, rhinestone lettering",
+          "images": [
+            "images/kashka-3323.jpg"
+          ],
+          "price": "45 000 so‘m",
+          "price_ru": "45 000 сум",
+          "price_en": "45,000 UZS",
+          "price_number": 45000
+        },
+        {
+          "name": "3 tasi 100 — Kashka sharflar: Och kulrang-bej, toshli yozuvli",
+          "name_ru": "3 за 100 — Светлый серо-бежевый, с надписью из страз",
+          "name_en": "3 for 100 — Light grey beige, rhinestone lettering",
+          "images": [
+            "images/kashka-3325.jpg"
+          ],
+          "price": "45 000 so‘m",
+          "price_ru": "45 000 сум",
+          "price_en": "45,000 UZS",
+          "price_number": 45000
+        }
+      ],
+      "sold_week": 0,
+      "ig_video": "https://www.instagram.com/reel/Df9oEoCsedR/",
       "faqat_bot": true
     }
   ],
