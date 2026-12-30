@@ -5133,14 +5133,6 @@
       "sold_week": 0,
       "variants": [
         {
-          "name": "Olcha — bir tonli sharf",
-          "name_ru": "Вишнёвый — однотонный шарф",
-          "name_en": "Cherry — plain scarf",
-          "images": [
-            "images/bir-tonli-sharf-3327.jpg"
-          ]
-        },
-        {
           "name": "Karamel — bir tonli sharf",
           "name_ru": "Карамель",
           "name_en": "Caramel",
@@ -5224,6 +5216,14 @@
           "images": [
             "images/bir-tonli-sharf-3326.jpg",
             "images/bir-tonli-sharf-8.jpg"
+          ]
+        },
+        {
+          "name": "Olcha — bir tonli sharf",
+          "name_ru": "Вишнёвый — однотонный шарф",
+          "name_en": "Cherry — plain scarf",
+          "images": [
+            "images/bir-tonli-sharf-3327.jpg"
           ]
         }
       ]
