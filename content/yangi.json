@@ -373,6 +373,49 @@
           "card_hide": false
         },
         {
+          "name": "Qizil, rangli bodom naqshli — qalin kashemir",
+          "name_ru": "Красный с разноцветным пейсли — плотный кашемир",
+          "name_en": "Red with multicolour paisley — thick cashmere",
+          "images": [
+            "images/pashmina-k3454-y.jpg",
+            "images/pashmina-k3454-yoyilgan.jpg"
+          ],
+          "price": "200 000 so‘m",
+          "price_ru": "200 000 сум",
+          "price_en": "200,000 UZS",
+          "price_number": 200000,
+          "price_note": "Yangi yil chegirmasi: 300 000 → 200 000",
+          "price_note_ru": "Новогодняя скидка: 300 000 → 200 000",
+          "price_note_en": "New Year discount: 300,000 → 200,000",
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Malina-pushti, katta bodom naqshli — qalin kashemir",
+          "name_ru": "Малиново-розовый, крупный пейсли — плотный кашемир",
+          "name_en": "Raspberry pink, large paisley — thick cashmere",
+          "images": [
+            "images/pashmina-k3452-y.jpg",
+            "images/pashmina-k3452-yoyilgan.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Oq-havorang, mayda bodom naqshli, oq popukli — qalin kashemir",
+          "name_ru": "Бело-голубой, мелкий пейсли, белая бахрома — плотный кашемир",
+          "name_en": "White-sky blue, small paisley, white fringe — thick cashmere",
+          "images": [
+            "images/pashmina-k3463-y.jpg",
+            "images/pashmina-k3463-yoyilgan.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
           "name": "Bordo-qizil, bodom va gulli — kashemir",
           "name_ru": "Бордово-красный, пейсли и цветы — кашемир",
           "name_en": "Burgundy red, paisley and flowers — cashmere",
@@ -394,36 +437,6 @@
           "price_note_en": "New Year discount: 300,000 → 200,000"
         },
         {
-          "name": "Qora, qizil-yashil katta bodom naqshli — qalin kashemir",
-          "name_ru": "Чёрный, крупный красно-зелёный пейсли — плотный кашемир",
-          "name_en": "Black, large red-green paisley — thick cashmere",
-          "images": [
-            "images/pashmina-k4014.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Qizil, rangli bodom naqshli — qalin kashemir",
-          "name_ru": "Красный с разноцветным пейсли — плотный кашемир",
-          "name_en": "Red with multicolour paisley — thick cashmere",
-          "images": [
-            "images/pashmina-k3454-y.jpg",
-            "images/pashmina-k3454-yoyilgan.jpg"
-          ],
-          "price": "200 000 so‘m",
-          "price_ru": "200 000 сум",
-          "price_en": "200,000 UZS",
-          "price_number": 200000,
-          "price_note": "Yangi yil chegirmasi: 300 000 → 200 000",
-          "price_note_ru": "Новогодняя скидка: 300 000 → 200 000",
-          "price_note_en": "New Year discount: 300,000 → 200,000",
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
           "name": "To‘q ko‘k, malina-xantal katta bodom naqshli — qalin kashemir",
           "name_ru": "Тёмно-синий, крупный малиново-горчичный пейсли — плотный кашемир",
           "name_en": "Navy, large raspberry-mustard paisley — thick cashmere",
@@ -431,6 +444,18 @@
             "images/pashmina-k4015.jpg"
           ],
           "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Firuza-kulrang, rangli medalyon naqshli — yangi",
+          "name_ru": "Бирюзово-серый, цветные медальоны — новинка",
+          "name_en": "Teal grey, coloured medallions — new",
+          "images": [
+            "images/pashmina-n3249.jpg",
+            "images/pashmina-n3249-ochiq.jpg"
+          ],
+          "season": "demi",
           "sold_out": false,
           "card_hide": false
         },
@@ -446,17 +471,6 @@
           "card_hide": false
         },
         {
-          "name": "Qora, qizil-ko‘k katta bodom naqshli — qalin kashemir",
-          "name_ru": "Чёрный, крупный красно-синий пейсли — плотный кашемир",
-          "name_en": "Black, large red-blue paisley — thick cashmere",
-          "images": [
-            "images/pashmina-k4017.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
           "name": "Qora, kulrang-oq katta bodom naqshli — qalin kashemir",
           "name_ru": "Чёрный, крупный серо-белый пейсли — плотный кашемир",
           "name_en": "Black, large grey-white paisley — thick cashmere",
@@ -464,6 +478,39 @@
             "images/pashmina-k4018.jpg"
           ],
           "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Zaytun-malina, katta bodom naqshli, malina popukli — yangi",
+          "name_ru": "Оливково-малиновый, крупный пейсли, малиновая бахрома — новинка",
+          "name_en": "Olive-raspberry, large paisley, raspberry fringe — new",
+          "images": [
+            "images/pashmina-p3943.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Oq-havorang, rangli bodom naqshli, oq popukli — kashemir",
+          "name_ru": "Бело-голубой с разноцветным пейсли, белая бахрома — кашемир",
+          "name_en": "White-sky blue, multicolour paisley, white fringe — cashmere",
+          "images": [
+            "images/pashmina-k3453-b.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "season": "qishki"
+        },
+        {
+          "name": "Ko‘k-malina, katta bodom naqshli, malina popukli — yangi",
+          "name_ru": "Сине-малиновый, крупный пейсли, малиновая бахрома — новинка",
+          "name_en": "Blue-raspberry, large paisley, raspberry fringe — new",
+          "images": [
+            "images/pashmina-p3941.jpg"
+          ],
+          "season": "demi",
           "sold_out": false,
           "card_hide": false
         },
@@ -483,6 +530,206 @@
           "price_note_ru": "Новогодняя скидка: 300 000 → 200 000",
           "price_note_en": "New Year discount: 300,000 → 200,000",
           "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Havorang, rangli medalyon naqshli — yangi",
+          "name_ru": "Голубой, цветные медальоны — новинка",
+          "name_en": "Light blue, coloured medallions — new",
+          "images": [
+            "images/pashmina-n3247.jpg",
+            "images/pashmina-n3247-ochiq.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qora, qizil-yashil katta bodom naqshli — qalin kashemir",
+          "name_ru": "Чёрный, крупный красно-зелёный пейсли — плотный кашемир",
+          "name_en": "Black, large red-green paisley — thick cashmere",
+          "images": [
+            "images/pashmina-k4014.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Och bej-shaftoli, katta bodom naqshli — yangi",
+          "name_ru": "Светлый бежево-персиковый, крупный пейсли — новинка",
+          "name_en": "Light beige-peach, large paisley — new",
+          "images": [
+            "images/pashmina-p3942.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Xantal-jigarrang, katta bodom hoshiyali",
+          "name_ru": "Горчично-коричневый, крупный пейсли по краям",
+          "name_en": "Mustard-brown, large paisley border",
+          "images": [
+            "images/pashmina-f8439.jpg",
+            "images/pashmina-p1747.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "season": "qishki"
+        },
+        {
+          "name": "Pushti-kulrang, rangli bodom naqshli, kulrang popukli — yangi",
+          "name_ru": "Розово-серый, цветной пейсли, серая бахрома — новинка",
+          "name_en": "Pink grey, coloured paisley, grey fringe — new",
+          "images": [
+            "images/pashmina-n3259.jpg",
+            "images/pashmina-n3259-yoyilgan.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Kulrang, rangli bodom naqshli, kulrang popukli — qalin kashemir",
+          "name_ru": "Серый с разноцветным пейсли, серая бахрома — плотный кашемир",
+          "name_en": "Grey with multicolour paisley, grey fringe — thick cashmere",
+          "images": [
+            "images/pashmina-k3446-y.jpg",
+            "images/pashmina-k3446-yoyilgan.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qora, qizil-ko‘k katta bodom naqshli — qalin kashemir",
+          "name_ru": "Чёрный, крупный красно-синий пейсли — плотный кашемир",
+          "name_en": "Black, large red-blue paisley — thick cashmere",
+          "images": [
+            "images/pashmina-k4017.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "To‘q ko‘k-lila, rangli medalyon naqshli — yangi",
+          "name_ru": "Тёмно-синий с лиловым, цветные медальоны — новинка",
+          "name_en": "Navy lilac, coloured medallions — new",
+          "images": [
+            "images/pashmina-n3248.jpg",
+            "images/pashmina-n3248-ochiq.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Ko‘k-binafsha, rangli naqshli — yangi",
+          "name_ru": "Сине-фиолетовый, цветной узор — новинка",
+          "name_en": "Blue violet, coloured pattern — new",
+          "images": [
+            "images/pashmina-n3260.jpg",
+            "images/pashmina-n3260-ochiq.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Jigarrang, oq-kulrang bodom naqshli — kashemir",
+          "name_ru": "Коричневый, бело-серый пейсли — кашемир",
+          "name_en": "Brown, white-grey paisley — cashmere",
+          "images": [
+            "images/pashmina-f8491.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "season": "demi"
+        },
+        {
+          "name": "Och pushti, rangli naqshli, krem popukli — yangi",
+          "name_ru": "Светло-розовый, цветной узор, кремовая бахрома — новинка",
+          "name_en": "Light pink, coloured pattern, cream fringe — new",
+          "images": [
+            "images/pashmina-n3251.jpg",
+            "images/pashmina-n3251-ochiq.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Firuza-ko‘k, oltinrang bodom naqshli — kashemir",
+          "name_ru": "Бирюзово-синий, золотистый пейсли — кашемир",
+          "name_en": "Teal, golden paisley — cashmere",
+          "images": [
+            "images/pashmina-f8415.jpg",
+            "images/pashmina-firuza.jpg",
+            "images/pashmina-firuza-s.jpg",
+            "images/pashmina-firuza-flat.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "season": "demi"
+        },
+        {
+          "name": "Pushti-lila, atirgul va bodom naqshli, jigarrang popukli — kashemir",
+          "name_ru": "Розово-лиловый, розы и пейсли, коричневая бахрома — кашемир",
+          "name_en": "Pink-lilac, roses and paisley, brown fringe — cashmere",
+          "images": [
+            "images/pashmina-p3940.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Xantal-kulrang, mayda gulli, yo‘l-yo‘l hoshiyali",
+          "name_ru": "Горчично-серый, мелкие цветы, полосатая кайма",
+          "name_en": "Mustard-grey, small flowers, striped border",
+          "images": [
+            "images/pashmina-f8440.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "season": "qishki"
+        },
+        {
+          "name": "Bej-zaytun, bodom naqshli, oltinrang popukli — yangi",
+          "name_ru": "Беж-оливковый, пейсли, золотистая бахрома — новинка",
+          "name_en": "Beige olive, paisley, golden fringe — new",
+          "images": [
+            "images/pashmina-n3257.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Pushti-lila, mayda bodom naqshli — kashemir",
+          "name_ru": "Розово-лиловый, мелкий пейсли — кашемир",
+          "name_en": "Dusty pink-lilac, small paisley — cashmere",
+          "images": [
+            "images/pashmina-f8408.jpg",
+            "images/pashmina-pushti-lila.jpg",
+            "images/pashmina-pushti-lila-s.jpg",
+            "images/pashmina-pushti-lila-flat.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "season": "demi"
+        },
+        {
+          "name": "Qora-oq, mayda naqshli, kulrang hoshiyali — yangi",
+          "name_ru": "Чёрно-белый, мелкий узор, серая кайма — новинка",
+          "name_en": "Black white, small pattern, grey border — new",
+          "images": [
+            "images/pashmina-n3245.jpg"
+          ],
+          "season": "demi",
           "sold_out": false,
           "card_hide": false
         },
@@ -523,29 +770,6 @@
           "card_hide": false
         },
         {
-          "name": "Oq-havorang, mayda bodom naqshli, oq popukli — qalin kashemir",
-          "name_ru": "Бело-голубой, мелкий пейсли, белая бахрома — плотный кашемир",
-          "name_en": "White-sky blue, small paisley, white fringe — thick cashmere",
-          "images": [
-            "images/pashmina-k3463-y.jpg",
-            "images/pashmina-k3463-yoyilgan.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Oq-havorang, rangli bodom naqshli, oq popukli — kashemir",
-          "name_ru": "Бело-голубой с разноцветным пейсли, белая бахрома — кашемир",
-          "name_en": "White-sky blue, multicolour paisley, white fringe — cashmere",
-          "images": [
-            "images/pashmina-k3453-b.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "season": "qishki"
-        },
-        {
           "name": "Jigarrang, anor va gul naqshli, qora popukli — qalin kashemir",
           "name_ru": "Коричневый с гранатами и цветами, чёрная бахрома — плотный кашемир",
           "name_en": "Brown with pomegranates and flowers, black fringe — thick cashmere",
@@ -569,30 +793,6 @@
           "card_hide": false
         },
         {
-          "name": "Kulrang, rangli bodom naqshli, kulrang popukli — qalin kashemir",
-          "name_ru": "Серый с разноцветным пейсли, серая бахрома — плотный кашемир",
-          "name_en": "Grey with multicolour paisley, grey fringe — thick cashmere",
-          "images": [
-            "images/pashmina-k3446-y.jpg",
-            "images/pashmina-k3446-yoyilgan.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Malina-pushti, katta bodom naqshli — qalin kashemir",
-          "name_ru": "Малиново-розовый, крупный пейсли — плотный кашемир",
-          "name_en": "Raspberry pink, large paisley — thick cashmere",
-          "images": [
-            "images/pashmina-k3452-y.jpg",
-            "images/pashmina-k3452-yoyilgan.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
           "name": "Malina-pushti, oq-qora bodom naqshli — qalin kashemir",
           "name_ru": "Малиново-розовый, бело-чёрный пейсли — плотный кашемир",
           "name_en": "Raspberry pink, white and black paisley — thick cashmere",
@@ -602,17 +802,6 @@
           "season": "qishki",
           "sold_out": false,
           "card_hide": false
-        },
-        {
-          "name": "Oq-kulrang, katta bodom naqshli, oq popukli — qalin kashemir",
-          "name_ru": "Бело-серый, крупный пейсли, белая бахрома — плотный кашемир",
-          "name_en": "White-grey, large paisley, white fringe — thick cashmere",
-          "images": [
-            "images/pashmina-k3458-y.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": true,
-          "card_hide": true
         },
         {
           "name": "Oq-kulrang, mayda bodom naqshli, oq popukli — qalin kashemir",
@@ -688,18 +877,6 @@
           "season": "qishki"
         },
         {
-          "name": "Xantal-jigarrang, katta bodom hoshiyali",
-          "name_ru": "Горчично-коричневый, крупный пейсли по краям",
-          "name_en": "Mustard-brown, large paisley border",
-          "images": [
-            "images/pashmina-f8439.jpg",
-            "images/pashmina-p1747.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "season": "qishki"
-        },
-        {
           "name": "Ko‘k, katta bodom hoshiyali",
           "name_ru": "Синий, крупный пейсли по краям",
           "name_en": "Blue, large paisley border",
@@ -735,39 +912,6 @@
           "season": "qishki"
         },
         {
-          "name": "Lila-ko‘k, to‘q sariq gulli",
-          "name_ru": "Лилово-синий, оранжевые цветы",
-          "name_en": "Lilac-blue, orange flowers",
-          "images": [
-            "images/pashmina-t3120.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true,
-          "season": "qishki"
-        },
-        {
-          "name": "Rang-barang, qizil-to‘q sariq gulli",
-          "name_ru": "Разноцветный, красно-оранжевые цветы",
-          "name_en": "Multicolour, red-orange flowers",
-          "images": [
-            "images/pashmina-t3121.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true,
-          "season": "qishki"
-        },
-        {
-          "name": "Xantal-kulrang, mayda gulli, yo‘l-yo‘l hoshiyali",
-          "name_ru": "Горчично-серый, мелкие цветы, полосатая кайма",
-          "name_en": "Mustard-grey, small flowers, striped border",
-          "images": [
-            "images/pashmina-f8440.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "season": "qishki"
-        },
-        {
           "name": "Xantal rang, bodom naqshli",
           "name_ru": "Горчичный, пейсли",
           "name_en": "Mustard, paisley",
@@ -779,41 +923,6 @@
           ],
           "sold_out": false,
           "card_hide": false,
-          "season": "qishki"
-        },
-        {
-          "name": "Qora, kulrang zich bodom naqshli",
-          "name_ru": "Чёрный, плотный серый пейсли",
-          "name_en": "Black, dense grey paisley",
-          "images": [
-            "images/pashmina-f8443.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true,
-          "season": "qishki"
-        },
-        {
-          "name": "Qora-kulrang, naqshinkor bodom va gulli",
-          "name_ru": "Чёрно-серый, узорный пейсли с цветами",
-          "name_en": "Black-grey, ornate paisley and flowers",
-          "images": [
-            "images/pashmina-f8444.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true,
-          "season": "qishki"
-        },
-        {
-          "name": "Qora, kulrang bodom naqshli",
-          "name_ru": "Чёрный, серый пейсли",
-          "name_en": "Black, grey paisley",
-          "images": [
-            "images/pashmina-f8445.jpg",
-            "images/pashmina-p1777.jpg",
-            "images/pashmina-p1777-b.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true,
           "season": "qishki"
         },
         {
@@ -850,6 +959,159 @@
           ],
           "sold_out": false,
           "card_hide": false,
+          "season": "qishki"
+        },
+        {
+          "name": "Kulrang-oq, medalyon naqshli, oq popukli — yangi",
+          "name_ru": "Серо-белый, медальоны, белая бахрома — новинка",
+          "name_en": "Grey white, medallions, white fringe — new",
+          "images": [
+            "images/pashmina-n3250.jpg",
+            "images/pashmina-n3250-ochiq.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Qora, rangli medalyon naqshli — yangi",
+          "name_ru": "Чёрный, цветные медальоны — новинка",
+          "name_en": "Black, coloured medallions — new",
+          "images": [
+            "images/pashmina-n3246.jpg",
+            "images/pashmina-n3246-ochiq.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "season": "demi"
+        },
+        {
+          "name": "Pushti-lila, rangli bodom naqshli — yangi",
+          "name_ru": "Розово-лиловый, цветной пейсли — новинка",
+          "name_en": "Pink lilac, coloured paisley — new",
+          "images": [
+            "images/pashmina-n3254.jpg",
+            "images/pashmina-n3254-ochiq.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Jigarrang-bordo, rangli naqshli — yangi",
+          "name_ru": "Коричнево-бордовый, цветной узор — новинка",
+          "name_en": "Brown burgundy, coloured pattern — new",
+          "images": [
+            "images/pashmina-n3253.jpg",
+            "images/pashmina-n3253-ochiq.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Kulrang, jigarrang-oltinrang bodom naqshli — kashemir",
+          "name_ru": "Серый, коричнево-золотой пейсли — кашемир",
+          "name_en": "Grey, brown-gold paisley — cashmere",
+          "images": [
+            "images/pashmina-f8490.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "season": "demi"
+        },
+        {
+          "name": "Zaytun-yashil, qizil bodom naqshli — kashemir",
+          "name_ru": "Оливково-зелёный, красный пейсли — кашемир",
+          "name_en": "Olive green, red paisley — cashmere",
+          "images": [
+            "images/pashmina-f8416.jpg",
+            "images/pashmina-zaytun-yashil.jpg",
+            "images/pashmina-zaytun-yashil-s.jpg",
+            "images/pashmina-zaytun-yashil-flat.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "season": "demi"
+        },
+        {
+          "name": "Xantal-oltinrang, katta bodom naqshli — kashemir",
+          "name_ru": "Горчично-золотистый, крупный пейсли — кашемир",
+          "name_en": "Mustard-gold, large paisley — cashmere",
+          "images": [
+            "images/pashmina-f8411.jpg",
+            "images/pashmina-xantal-oltin.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "season": "demi"
+        },
+        {
+          "name": "Oq-kulrang, katta bodom naqshli, oq popukli — qalin kashemir",
+          "name_ru": "Бело-серый, крупный пейсли, белая бахрома — плотный кашемир",
+          "name_en": "White-grey, large paisley, white fringe — thick cashmere",
+          "images": [
+            "images/pashmina-k3458-y.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": true,
+          "card_hide": true
+        },
+        {
+          "name": "Lila-ko‘k, to‘q sariq gulli",
+          "name_ru": "Лилово-синий, оранжевые цветы",
+          "name_en": "Lilac-blue, orange flowers",
+          "images": [
+            "images/pashmina-t3120.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true,
+          "season": "qishki"
+        },
+        {
+          "name": "Rang-barang, qizil-to‘q sariq gulli",
+          "name_ru": "Разноцветный, красно-оранжевые цветы",
+          "name_en": "Multicolour, red-orange flowers",
+          "images": [
+            "images/pashmina-t3121.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true,
+          "season": "qishki"
+        },
+        {
+          "name": "Qora, kulrang zich bodom naqshli",
+          "name_ru": "Чёрный, плотный серый пейсли",
+          "name_en": "Black, dense grey paisley",
+          "images": [
+            "images/pashmina-f8443.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true,
+          "season": "qishki"
+        },
+        {
+          "name": "Qora-kulrang, naqshinkor bodom va gulli",
+          "name_ru": "Чёрно-серый, узорный пейсли с цветами",
+          "name_en": "Black-grey, ornate paisley and flowers",
+          "images": [
+            "images/pashmina-f8444.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true,
+          "season": "qishki"
+        },
+        {
+          "name": "Qora, kulrang bodom naqshli",
+          "name_ru": "Чёрный, серый пейсли",
+          "name_en": "Black, grey paisley",
+          "images": [
+            "images/pashmina-f8445.jpg",
+            "images/pashmina-p1777.jpg",
+            "images/pashmina-p1777-b.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true,
           "season": "qishki"
         },
         {
@@ -909,268 +1171,6 @@
           "sold_out": true,
           "card_hide": true,
           "season": "qishki"
-        },
-        {
-          "name": "Och pushti, rangli naqshli, krem popukli — yangi",
-          "name_ru": "Светло-розовый, цветной узор, кремовая бахрома — новинка",
-          "name_en": "Light pink, coloured pattern, cream fringe — new",
-          "images": [
-            "images/pashmina-n3251.jpg",
-            "images/pashmina-n3251-ochiq.jpg"
-          ],
-          "season": "demi",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Pushti-kulrang, rangli bodom naqshli, kulrang popukli — yangi",
-          "name_ru": "Розово-серый, цветной пейсли, серая бахрома — новинка",
-          "name_en": "Pink grey, coloured paisley, grey fringe — new",
-          "images": [
-            "images/pashmina-n3259.jpg",
-            "images/pashmina-n3259-yoyilgan.jpg"
-          ],
-          "season": "demi",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Ko‘k-binafsha, rangli naqshli — yangi",
-          "name_ru": "Сине-фиолетовый, цветной узор — новинка",
-          "name_en": "Blue violet, coloured pattern — new",
-          "images": [
-            "images/pashmina-n3260.jpg",
-            "images/pashmina-n3260-ochiq.jpg"
-          ],
-          "season": "demi",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Kulrang-oq, medalyon naqshli, oq popukli — yangi",
-          "name_ru": "Серо-белый, медальоны, белая бахрома — новинка",
-          "name_en": "Grey white, medallions, white fringe — new",
-          "images": [
-            "images/pashmina-n3250.jpg",
-            "images/pashmina-n3250-ochiq.jpg"
-          ],
-          "season": "demi",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Havorang, rangli medalyon naqshli — yangi",
-          "name_ru": "Голубой, цветные медальоны — новинка",
-          "name_en": "Light blue, coloured medallions — new",
-          "images": [
-            "images/pashmina-n3247.jpg",
-            "images/pashmina-n3247-ochiq.jpg"
-          ],
-          "season": "demi",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Firuza-kulrang, rangli medalyon naqshli — yangi",
-          "name_ru": "Бирюзово-серый, цветные медальоны — новинка",
-          "name_en": "Teal grey, coloured medallions — new",
-          "images": [
-            "images/pashmina-n3249.jpg",
-            "images/pashmina-n3249-ochiq.jpg"
-          ],
-          "season": "demi",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Qora, rangli medalyon naqshli — yangi",
-          "name_ru": "Чёрный, цветные медальоны — новинка",
-          "name_en": "Black, coloured medallions — new",
-          "images": [
-            "images/pashmina-n3246.jpg",
-            "images/pashmina-n3246-ochiq.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "season": "demi"
-        },
-        {
-          "name": "To‘q ko‘k-lila, rangli medalyon naqshli — yangi",
-          "name_ru": "Тёмно-синий с лиловым, цветные медальоны — новинка",
-          "name_en": "Navy lilac, coloured medallions — new",
-          "images": [
-            "images/pashmina-n3248.jpg",
-            "images/pashmina-n3248-ochiq.jpg"
-          ],
-          "season": "demi",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Pushti-lila, rangli bodom naqshli — yangi",
-          "name_ru": "Розово-лиловый, цветной пейсли — новинка",
-          "name_en": "Pink lilac, coloured paisley — new",
-          "images": [
-            "images/pashmina-n3254.jpg",
-            "images/pashmina-n3254-ochiq.jpg"
-          ],
-          "season": "demi",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Jigarrang-bordo, rangli naqshli — yangi",
-          "name_ru": "Коричнево-бордовый, цветной узор — новинка",
-          "name_en": "Brown burgundy, coloured pattern — new",
-          "images": [
-            "images/pashmina-n3253.jpg",
-            "images/pashmina-n3253-ochiq.jpg"
-          ],
-          "season": "demi",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Qora-oq, mayda naqshli, kulrang hoshiyali — yangi",
-          "name_ru": "Чёрно-белый, мелкий узор, серая кайма — новинка",
-          "name_en": "Black white, small pattern, grey border — new",
-          "images": [
-            "images/pashmina-n3245.jpg"
-          ],
-          "season": "demi",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Bej-zaytun, bodom naqshli, oltinrang popukli — yangi",
-          "name_ru": "Беж-оливковый, пейсли, золотистая бахрома — новинка",
-          "name_en": "Beige olive, paisley, golden fringe — new",
-          "images": [
-            "images/pashmina-n3257.jpg"
-          ],
-          "season": "demi",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Kulrang, jigarrang-oltinrang bodom naqshli — kashemir",
-          "name_ru": "Серый, коричнево-золотой пейсли — кашемир",
-          "name_en": "Grey, brown-gold paisley — cashmere",
-          "images": [
-            "images/pashmina-f8490.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "season": "demi"
-        },
-        {
-          "name": "Zaytun-yashil, qizil bodom naqshli — kashemir",
-          "name_ru": "Оливково-зелёный, красный пейсли — кашемир",
-          "name_en": "Olive green, red paisley — cashmere",
-          "images": [
-            "images/pashmina-f8416.jpg",
-            "images/pashmina-zaytun-yashil.jpg",
-            "images/pashmina-zaytun-yashil-s.jpg",
-            "images/pashmina-zaytun-yashil-flat.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "season": "demi"
-        },
-        {
-          "name": "Xantal-oltinrang, katta bodom naqshli — kashemir",
-          "name_ru": "Горчично-золотистый, крупный пейсли — кашемир",
-          "name_en": "Mustard-gold, large paisley — cashmere",
-          "images": [
-            "images/pashmina-f8411.jpg",
-            "images/pashmina-xantal-oltin.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "season": "demi"
-        },
-        {
-          "name": "Pushti-lila, atirgul va bodom naqshli, jigarrang popukli — kashemir",
-          "name_ru": "Розово-лиловый, розы и пейсли, коричневая бахрома — кашемир",
-          "name_en": "Pink-lilac, roses and paisley, brown fringe — cashmere",
-          "images": [
-            "images/pashmina-p3940.jpg"
-          ],
-          "season": "demi",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Ko‘k-malina, katta bodom naqshli, malina popukli — yangi",
-          "name_ru": "Сине-малиновый, крупный пейсли, малиновая бахрома — новинка",
-          "name_en": "Blue-raspberry, large paisley, raspberry fringe — new",
-          "images": [
-            "images/pashmina-p3941.jpg"
-          ],
-          "season": "demi",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Och bej-shaftoli, katta bodom naqshli — yangi",
-          "name_ru": "Светлый бежево-персиковый, крупный пейсли — новинка",
-          "name_en": "Light beige-peach, large paisley — new",
-          "images": [
-            "images/pashmina-p3942.jpg"
-          ],
-          "season": "demi",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Zaytun-malina, katta bodom naqshli, malina popukli — yangi",
-          "name_ru": "Оливково-малиновый, крупный пейсли, малиновая бахрома — новинка",
-          "name_en": "Olive-raspberry, large paisley, raspberry fringe — new",
-          "images": [
-            "images/pashmina-p3943.jpg"
-          ],
-          "season": "demi",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Jigarrang, oq-kulrang bodom naqshli — kashemir",
-          "name_ru": "Коричневый, бело-серый пейсли — кашемир",
-          "name_en": "Brown, white-grey paisley — cashmere",
-          "images": [
-            "images/pashmina-f8491.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "season": "demi"
-        },
-        {
-          "name": "Pushti-lila, mayda bodom naqshli — kashemir",
-          "name_ru": "Розово-лиловый, мелкий пейсли — кашемир",
-          "name_en": "Dusty pink-lilac, small paisley — cashmere",
-          "images": [
-            "images/pashmina-f8408.jpg",
-            "images/pashmina-pushti-lila.jpg",
-            "images/pashmina-pushti-lila-s.jpg",
-            "images/pashmina-pushti-lila-flat.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "season": "demi"
-        },
-        {
-          "name": "Firuza-ko‘k, oltinrang bodom naqshli — kashemir",
-          "name_ru": "Бирюзово-синий, золотистый пейсли — кашемир",
-          "name_en": "Teal, golden paisley — cashmere",
-          "images": [
-            "images/pashmina-f8415.jpg",
-            "images/pashmina-firuza.jpg",
-            "images/pashmina-firuza-s.jpg",
-            "images/pashmina-firuza-flat.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "season": "demi"
         },
         {
           "name": "Bordo-qizil, mayda bodom naqshli — qalin kashemir",
@@ -12771,6 +12771,39 @@
           "card_hide": false
         },
         {
+          "name": "Yoyilgan — Malina-pushti, katta bodom naqshli — qalin kashemir",
+          "name_ru": "В развёрнутом виде — Малиново-розовый, крупный пейсли — плотный кашемир",
+          "name_en": "Unfolded — Raspberry pink, large paisley — thick cashmere",
+          "images": [
+            "images/pashmina-k3452-yoyilgan.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Yoyilgan — Oq-havorang, mayda bodom naqshli, oq popukli — qalin kashemir",
+          "name_ru": "В развёрнутом виде — Бело-голубой, мелкий пейсли, белая бахрома — плотный кашемир",
+          "name_en": "Unfolded — White-sky blue, small paisley, white fringe — thick cashmere",
+          "images": [
+            "images/pashmina-k3463-yoyilgan.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Yoyilgan — Firuza-kulrang, rangli medalyon naqshli — yangi",
+          "name_ru": "В развёрнутом виде — Бирюзово-серый, цветные медальоны — новинка",
+          "name_en": "Unfolded — Teal grey, coloured medallions — new",
+          "images": [
+            "images/pashmina-n3249-ochiq.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
           "name": "Yoyilgan — Qizil, mayda bodom naqshli — qalin kashemir",
           "name_ru": "В развёрнутом виде — Красный, мелкий пейсли — плотный кашемир",
           "name_en": "Unfolded — Red, small paisley — thick cashmere",
@@ -12785,6 +12818,83 @@
           "price_note_ru": "Новогодняя скидка: 300 000 → 200 000",
           "price_note_en": "New Year discount: 300,000 → 200,000",
           "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Yoyilgan — Havorang, rangli medalyon naqshli — yangi",
+          "name_ru": "В развёрнутом виде — Голубой, цветные медальоны — новинка",
+          "name_en": "Unfolded — Light blue, coloured medallions — new",
+          "images": [
+            "images/pashmina-n3247-ochiq.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Yoyilgan — Xantal-jigarrang, katta bodom hoshiyali",
+          "name_ru": "В развёрнутом виде — Горчично-коричневый, крупный пейсли по краям",
+          "name_en": "Unfolded — Mustard-brown, large paisley border",
+          "images": [
+            "images/pashmina-p1747.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": false,
+          "season": "qishki"
+        },
+        {
+          "name": "Yoyilgan — Pushti-kulrang, rangli bodom naqshli, kulrang popukli — yangi",
+          "name_ru": "В развёрнутом виде — Розово-серый, цветной пейсли, серая бахрома — новинка",
+          "name_en": "Unfolded — Pink grey, coloured paisley, grey fringe — new",
+          "images": [
+            "images/pashmina-n3259-yoyilgan.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Yoyilgan — Kulrang, rangli bodom naqshli, kulrang popukli — qalin kashemir",
+          "name_ru": "В развёрнутом виде — Серый с разноцветным пейсли, серая бахрома — плотный кашемир",
+          "name_en": "Unfolded — Grey with multicolour paisley, grey fringe — thick cashmere",
+          "images": [
+            "images/pashmina-k3446-yoyilgan.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Yoyilgan — To‘q ko‘k-lila, rangli medalyon naqshli — yangi",
+          "name_ru": "В развёрнутом виде — Тёмно-синий с лиловым, цветные медальоны — новинка",
+          "name_en": "Unfolded — Navy lilac, coloured medallions — new",
+          "images": [
+            "images/pashmina-n3248-ochiq.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Yoyilgan — Ko‘k-binafsha, rangli naqshli — yangi",
+          "name_ru": "В развёрнутом виде — Сине-фиолетовый, цветной узор — новинка",
+          "name_en": "Unfolded — Blue violet, coloured pattern — new",
+          "images": [
+            "images/pashmina-n3260-ochiq.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Yoyilgan — Och pushti, rangli naqshli, krem popukli — yangi",
+          "name_ru": "В развёрнутом виде — Светло-розовый, цветной узор, кремовая бахрома — новинка",
+          "name_en": "Unfolded — Light pink, coloured pattern, cream fringe — new",
+          "images": [
+            "images/pashmina-n3251-ochiq.jpg"
+          ],
+          "season": "demi",
           "sold_out": false,
           "card_hide": false
         },
@@ -12822,44 +12932,11 @@
           "card_hide": false
         },
         {
-          "name": "Yoyilgan — Oq-havorang, mayda bodom naqshli, oq popukli — qalin kashemir",
-          "name_ru": "В развёрнутом виде — Бело-голубой, мелкий пейсли, белая бахрома — плотный кашемир",
-          "name_en": "Unfolded — White-sky blue, small paisley, white fringe — thick cashmere",
-          "images": [
-            "images/pashmina-k3463-yoyilgan.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
           "name": "Yoyilgan — To‘q ko‘k, rangli bodom naqshli — qalin kashemir",
           "name_ru": "В развёрнутом виде — Тёмно-синий с разноцветным пейсли — плотный кашемир",
           "name_en": "Unfolded — Navy with multicolour paisley — thick cashmere",
           "images": [
             "images/pashmina-k3450-yoyilgan.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Yoyilgan — Kulrang, rangli bodom naqshli, kulrang popukli — qalin kashemir",
-          "name_ru": "В развёрнутом виде — Серый с разноцветным пейсли, серая бахрома — плотный кашемир",
-          "name_en": "Unfolded — Grey with multicolour paisley, grey fringe — thick cashmere",
-          "images": [
-            "images/pashmina-k3446-yoyilgan.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Yoyilgan — Malina-pushti, katta bodom naqshli — qalin kashemir",
-          "name_ru": "В развёрнутом виде — Малиново-розовый, крупный пейсли — плотный кашемир",
-          "name_en": "Unfolded — Raspberry pink, large paisley — thick cashmere",
-          "images": [
-            "images/pashmina-k3452-yoyilgan.jpg"
           ],
           "season": "qishki",
           "sold_out": false,
@@ -12900,77 +12977,11 @@
           "season": "qishki"
         },
         {
-          "name": "Yoyilgan — Xantal-jigarrang, katta bodom hoshiyali",
-          "name_ru": "В развёрнутом виде — Горчично-коричневый, крупный пейсли по краям",
-          "name_en": "Unfolded — Mustard-brown, large paisley border",
-          "images": [
-            "images/pashmina-p1747.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "season": "qishki"
-        },
-        {
-          "name": "Yoyilgan — Och pushti, rangli naqshli, krem popukli — yangi",
-          "name_ru": "В развёрнутом виде — Светло-розовый, цветной узор, кремовая бахрома — новинка",
-          "name_en": "Unfolded — Light pink, coloured pattern, cream fringe — new",
-          "images": [
-            "images/pashmina-n3251-ochiq.jpg"
-          ],
-          "season": "demi",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Yoyilgan — Pushti-kulrang, rangli bodom naqshli, kulrang popukli — yangi",
-          "name_ru": "В развёрнутом виде — Розово-серый, цветной пейсли, серая бахрома — новинка",
-          "name_en": "Unfolded — Pink grey, coloured paisley, grey fringe — new",
-          "images": [
-            "images/pashmina-n3259-yoyilgan.jpg"
-          ],
-          "season": "demi",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Yoyilgan — Ko‘k-binafsha, rangli naqshli — yangi",
-          "name_ru": "В развёрнутом виде — Сине-фиолетовый, цветной узор — новинка",
-          "name_en": "Unfolded — Blue violet, coloured pattern — new",
-          "images": [
-            "images/pashmina-n3260-ochiq.jpg"
-          ],
-          "season": "demi",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
           "name": "Yoyilgan — Kulrang-oq, medalyon naqshli, oq popukli — yangi",
           "name_ru": "В развёрнутом виде — Серо-белый, медальоны, белая бахрома — новинка",
           "name_en": "Unfolded — Grey white, medallions, white fringe — new",
           "images": [
             "images/pashmina-n3250-ochiq.jpg"
-          ],
-          "season": "demi",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Yoyilgan — Havorang, rangli medalyon naqshli — yangi",
-          "name_ru": "В развёрнутом виде — Голубой, цветные медальоны — новинка",
-          "name_en": "Unfolded — Light blue, coloured medallions — new",
-          "images": [
-            "images/pashmina-n3247-ochiq.jpg"
-          ],
-          "season": "demi",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Yoyilgan — Firuza-kulrang, rangli medalyon naqshli — yangi",
-          "name_ru": "В развёрнутом виде — Бирюзово-серый, цветные медальоны — новинка",
-          "name_en": "Unfolded — Teal grey, coloured medallions — new",
-          "images": [
-            "images/pashmina-n3249-ochiq.jpg"
           ],
           "season": "demi",
           "sold_out": false,
@@ -12986,17 +12997,6 @@
           "sold_out": false,
           "card_hide": false,
           "season": "demi"
-        },
-        {
-          "name": "Yoyilgan — To‘q ko‘k-lila, rangli medalyon naqshli — yangi",
-          "name_ru": "В развёрнутом виде — Тёмно-синий с лиловым, цветные медальоны — новинка",
-          "name_en": "Unfolded — Navy lilac, coloured medallions — new",
-          "images": [
-            "images/pashmina-n3248-ochiq.jpg"
-          ],
-          "season": "demi",
-          "sold_out": false,
-          "card_hide": false
         },
         {
           "name": "Yoyilgan — Pushti-lila, rangli bodom naqshli — yangi",
