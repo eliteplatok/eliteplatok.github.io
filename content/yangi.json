@@ -332,13 +332,13 @@
       "sold_week": 50,
       "variants": [
         {
-          "name": "Bordo-qizil, oltinrang popukli — yangi",
-          "name_ru": "Бордово-красный, золотистая бахрома — новинка",
-          "name_en": "Burgundy red, golden fringe — new",
+          "name": "Bordo-qizil, to‘q sariq katta bodom naqshli — qalin kashemir",
+          "name_ru": "Бордово-красный, крупный оранжевый пейсли — плотный кашемир",
+          "name_en": "Burgundy red, large orange paisley — thick cashmere",
           "images": [
-            "images/pashmina-n3255.jpg"
+            "images/pashmina-k4019.jpg"
           ],
-          "season": "demi",
+          "season": "qishki",
           "sold_out": false,
           "card_hide": false,
           "price": "200 000 so‘m",
@@ -350,28 +350,27 @@
           "price_note_en": "New Year discount: 300,000 → 200,000"
         },
         {
-          "name": "Firuza, bodom naqshli",
-          "name_ru": "Бирюзовый, пейсли",
-          "name_en": "Turquoise, paisley",
+          "name": "Firuza, krem bodom naqshli — qalin kashemir",
+          "name_ru": "Бирюзовый с кремовым пейсли — плотный кашемир",
+          "name_en": "Turquoise with cream paisley — thick cashmere",
           "images": [
-            "images/pashmina-t3119.jpg"
+            "images/pashmina-k3449-y.jpg",
+            "images/pashmina-k3449-yoyilgan.jpg"
           ],
+          "season": "qishki",
           "sold_out": false,
-          "card_hide": false,
-          "season": "qishki"
+          "card_hide": false
         },
         {
-          "name": "Kulrang-havorang, xantal katta bodom naqshli",
-          "name_ru": "Серо-голубой, крупный горчичный пейсли",
-          "name_en": "Grey-blue, large mustard paisley",
+          "name": "Och kulrang-havorang, xantal katta bodom naqshli, oq popukli — qalin kashemir",
+          "name_ru": "Светлый серо-голубой, крупный горчичный пейсли, белая бахрома — плотный кашемир",
+          "name_en": "Light grey-blue, large mustard paisley, white fringe — thick cashmere",
           "images": [
-            "images/pashmina-t3122.jpg",
-            "images/pashmina-f8452.jpg"
+            "images/pashmina-k4020.jpg"
           ],
-          "stock": 7,
+          "season": "qishki",
           "sold_out": false,
-          "card_hide": false,
-          "season": "qishki"
+          "card_hide": false
         },
         {
           "name": "Bordo-qizil, bodom va gulli — kashemir",
@@ -386,24 +385,6 @@
           "sold_out": false,
           "card_hide": false,
           "season": "demi",
-          "price": "200 000 so‘m",
-          "price_ru": "200 000 сум",
-          "price_en": "200,000 UZS",
-          "price_number": 200000,
-          "price_note": "Yangi yil chegirmasi: 300 000 → 200 000",
-          "price_note_ru": "Новогодняя скидка: 300 000 → 200 000",
-          "price_note_en": "New Year discount: 300,000 → 200,000"
-        },
-        {
-          "name": "Bordo-qizil, to‘q sariq katta bodom naqshli — qalin kashemir",
-          "name_ru": "Бордово-красный, крупный оранжевый пейсли — плотный кашемир",
-          "name_en": "Burgundy red, large orange paisley — thick cashmere",
-          "images": [
-            "images/pashmina-k4019.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false,
           "price": "200 000 so‘m",
           "price_ru": "200 000 сум",
           "price_en": "200,000 UZS",
@@ -481,29 +462,6 @@
           "name_en": "Black, large grey-white paisley — thick cashmere",
           "images": [
             "images/pashmina-k4018.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Och kulrang-havorang, xantal katta bodom naqshli, oq popukli — qalin kashemir",
-          "name_ru": "Светлый серо-голубой, крупный горчичный пейсли, белая бахрома — плотный кашемир",
-          "name_en": "Light grey-blue, large mustard paisley, white fringe — thick cashmere",
-          "images": [
-            "images/pashmina-k4020.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Firuza, krem bodom naqshli — qalin kashemir",
-          "name_ru": "Бирюзовый с кремовым пейсли — плотный кашемир",
-          "name_en": "Turquoise with cream paisley — thick cashmere",
-          "images": [
-            "images/pashmina-k3449-y.jpg",
-            "images/pashmina-k3449-yoyilgan.jpg"
           ],
           "season": "qishki",
           "sold_out": false,
@@ -1880,6 +1838,48 @@
           "sold_out": true,
           "card_hide": true,
           "season": "demi"
+        },
+        {
+          "name": "Bordo-qizil, oltinrang popukli — yangi",
+          "name_ru": "Бордово-красный, золотистая бахрома — новинка",
+          "name_en": "Burgundy red, golden fringe — new",
+          "images": [
+            "images/pashmina-n3255.jpg"
+          ],
+          "season": "demi",
+          "sold_out": true,
+          "card_hide": true,
+          "price": "200 000 so‘m",
+          "price_ru": "200 000 сум",
+          "price_en": "200,000 UZS",
+          "price_number": 200000,
+          "price_note": "Yangi yil chegirmasi: 300 000 → 200 000",
+          "price_note_ru": "Новогодняя скидка: 300 000 → 200 000",
+          "price_note_en": "New Year discount: 300,000 → 200,000"
+        },
+        {
+          "name": "Firuza, bodom naqshli",
+          "name_ru": "Бирюзовый, пейсли",
+          "name_en": "Turquoise, paisley",
+          "images": [
+            "images/pashmina-t3119.jpg"
+          ],
+          "sold_out": true,
+          "card_hide": true,
+          "season": "qishki"
+        },
+        {
+          "name": "Kulrang-havorang, xantal katta bodom naqshli",
+          "name_ru": "Серо-голубой, крупный горчичный пейсли",
+          "name_en": "Grey-blue, large mustard paisley",
+          "images": [
+            "images/pashmina-t3122.jpg",
+            "images/pashmina-f8452.jpg"
+          ],
+          "stock": 0,
+          "sold_out": true,
+          "card_hide": true,
+          "season": "qishki"
         }
       ]
     },
@@ -12742,6 +12742,17 @@
       "sold_week": 0,
       "variants": [
         {
+          "name": "Yoyilgan — Firuza, krem bodom naqshli — qalin kashemir",
+          "name_ru": "В развёрнутом виде — Бирюзовый с кремовым пейсли — плотный кашемир",
+          "name_en": "Unfolded — Turquoise with cream paisley — thick cashmere",
+          "images": [
+            "images/pashmina-k3449-yoyilgan.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
+        },
+        {
           "name": "Yoyilgan — Qizil, rangli bodom naqshli — qalin kashemir",
           "name_ru": "В развёрнутом виде — Красный с разноцветным пейсли — плотный кашемир",
           "name_en": "Unfolded — Red with multicolour paisley — thick cashmere",
@@ -12755,17 +12766,6 @@
           "price_note": "Yangi yil chegirmasi: 300 000 → 200 000",
           "price_note_ru": "Новогодняя скидка: 300 000 → 200 000",
           "price_note_en": "New Year discount: 300,000 → 200,000",
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Yoyilgan — Firuza, krem bodom naqshli — qalin kashemir",
-          "name_ru": "В развёрнутом виде — Бирюзовый с кремовым пейсли — плотный кашемир",
-          "name_en": "Unfolded — Turquoise with cream paisley — thick cashmere",
-          "images": [
-            "images/pashmina-k3449-yoyilgan.jpg"
-          ],
           "season": "qishki",
           "sold_out": false,
           "card_hide": false
@@ -13785,13 +13785,13 @@
           "card_hide": false
         },
         {
-          "name": "Reels pashmina — Bordo-qizil, oltinrang popukli — yangi",
-          "name_ru": "Пашмина из рилс — Бордово-красный, золотистая бахрома — новинка",
-          "name_en": "Reel pashmina — Burgundy red, golden fringe — new",
+          "name": "Reels pashmina — Bordo-qizil, to‘q sariq katta bodom naqshli — qalin kashemir",
+          "name_ru": "Пашмина из рилс — Бордово-красный, крупный оранжевый пейсли — плотный кашемир",
+          "name_en": "Reel pashmina — Burgundy red, large orange paisley — thick cashmere",
           "images": [
-            "images/pashmina-n3255.jpg"
+            "images/pashmina-k4019.jpg"
           ],
-          "season": "demi",
+          "season": "qishki",
           "sold_out": false,
           "card_hide": false,
           "price": "200 000 so‘m",
@@ -13865,22 +13865,22 @@
           "card_hide": false
         },
         {
-          "name": "Reels pashmina — Bordo-qizil, to‘q sariq katta bodom naqshli — qalin kashemir",
-          "name_ru": "Пашмина из рилс — Бордово-красный, крупный оранжевый пейсли — плотный кашемир",
-          "name_en": "Reel pashmina — Burgundy red, large orange paisley — thick cashmere",
+          "name": "Reels pashmina — Qizil, mayda bodom naqshli — qalin kashemir",
+          "name_ru": "Пашмина из рилс — Красный, мелкий пейсли — плотный кашемир",
+          "name_en": "Reel pashmina — Red, small paisley — thick cashmere",
           "images": [
-            "images/pashmina-k4019.jpg"
+            "images/pashmina-k3462-y.jpg"
           ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false,
           "price": "200 000 so‘m",
           "price_ru": "200 000 сум",
           "price_en": "200,000 UZS",
           "price_number": 200000,
           "price_note": "Yangi yil chegirmasi: 300 000 → 200 000",
           "price_note_ru": "Новогодняя скидка: 300 000 → 200 000",
-          "price_note_en": "New Year discount: 300,000 → 200,000"
+          "price_note_en": "New Year discount: 300,000 → 200,000",
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": false
         },
         {
           "name": "Reels pashmina — Bej, rang-barang katta bodom naqshli, bej popukli — qalin kashemir",
