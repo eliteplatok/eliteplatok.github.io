@@ -460,6 +460,17 @@
           "season": "demi"
         },
         {
+          "name": "Xantal-oltinrang, katta bodom naqshli — kashemir",
+          "name_ru": "Горчично-золотистый, крупный пейсли — кашемир",
+          "name_en": "Mustard-gold, large paisley — cashmere",
+          "images": [
+            "images/pashmina-f8411.jpg",
+            "images/pashmina-xantal-oltin.jpg"
+          ],
+          "sold_out": false,
+          "season": "demi"
+        },
+        {
           "name": "To‘q ko‘k, malina-xantal katta bodom naqshli — qalin kashemir",
           "name_ru": "Тёмно-синий, крупный малиново-горчичный пейсли — плотный кашемир",
           "name_en": "Navy, large raspberry-mustard paisley — thick cashmere",
@@ -1023,18 +1034,6 @@
             "images/pashmina-zaytun-yashil.jpg",
             "images/pashmina-zaytun-yashil-s.jpg",
             "images/pashmina-zaytun-yashil-flat.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true,
-          "season": "demi"
-        },
-        {
-          "name": "Xantal-oltinrang, katta bodom naqshli — kashemir",
-          "name_ru": "Горчично-золотистый, крупный пейсли — кашемир",
-          "name_en": "Mustard-gold, large paisley — cashmere",
-          "images": [
-            "images/pashmina-f8411.jpg",
-            "images/pashmina-xantal-oltin.jpg"
           ],
           "sold_out": true,
           "card_hide": true,
@@ -12798,6 +12797,16 @@
           "season": "demi"
         },
         {
+          "name": "Yoyilgan — Xantal-oltinrang, katta bodom naqshli — kashemir",
+          "name_ru": "В развёрнутом виде — Горчично-золотистый, крупный пейсли — кашемир",
+          "name_en": "Unfolded — Mustard-gold, large paisley — cashmere",
+          "images": [
+            "images/pashmina-xantal-oltin.jpg"
+          ],
+          "sold_out": false,
+          "season": "demi"
+        },
+        {
           "name": "Yoyilgan — Firuza-kulrang, rangli medalyon naqshli — yangi",
           "name_ru": "В развёрнутом виде — Бирюзово-серый, цветные медальоны — новинка",
           "name_en": "Unfolded — Teal grey, coloured medallions — new",
@@ -13680,6 +13689,16 @@
           "name_en": "Reel pashmina — Black, coloured medallions — new",
           "images": [
             "images/pashmina-n3246.jpg"
+          ],
+          "sold_out": false,
+          "season": "demi"
+        },
+        {
+          "name": "Reels pashmina — Xantal-oltinrang, katta bodom naqshli — kashemir",
+          "name_ru": "Пашмина из рилс — Горчично-золотистый, крупный пейсли — кашемир",
+          "name_en": "Reel pashmina — Mustard-gold, large paisley — cashmere",
+          "images": [
+            "images/pashmina-f8411.jpg"
           ],
           "sold_out": false,
           "season": "demi"
