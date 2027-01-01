@@ -416,6 +416,17 @@
           "sold_out": false
         },
         {
+          "name": "To‘q yashil, katta bodom hoshiyali",
+          "name_ru": "Тёмно-зелёный, крупный пейсли по краям",
+          "name_en": "Dark green, large paisley border",
+          "images": [
+            "images/pashmina-f8449.jpg",
+            "images/pashmina-p1764.jpg"
+          ],
+          "sold_out": false,
+          "season": "qishki"
+        },
+        {
           "name": "To‘q ko‘k, malina-xantal katta bodom naqshli — qalin kashemir",
           "name_ru": "Тёмно-синий, крупный малиново-горчичный пейсли — плотный кашемир",
           "name_en": "Navy, large raspberry-mustard paisley — thick cashmere",
@@ -858,19 +869,6 @@
             "images/pashmina-f8450.jpg"
           ],
           "stock": 8,
-          "sold_out": true,
-          "card_hide": true,
-          "season": "qishki"
-        },
-        {
-          "name": "To‘q yashil, katta bodom hoshiyali",
-          "name_ru": "Тёмно-зелёный, крупный пейсли по краям",
-          "name_en": "Dark green, large paisley border",
-          "images": [
-            "images/pashmina-f8449.jpg",
-            "images/pashmina-p1764.jpg"
-          ],
-          "stock": 7,
           "sold_out": true,
           "card_hide": true,
           "season": "qishki"
@@ -12763,6 +12761,16 @@
           "card_hide": false
         },
         {
+          "name": "Yoyilgan — To‘q yashil, katta bodom hoshiyali",
+          "name_ru": "В развёрнутом виде — Тёмно-зелёный, крупный пейсли по краям",
+          "name_en": "Unfolded — Dark green, large paisley border",
+          "images": [
+            "images/pashmina-p1764.jpg"
+          ],
+          "sold_out": false,
+          "season": "qishki"
+        },
+        {
           "name": "Yoyilgan — Firuza-kulrang, rangli medalyon naqshli — yangi",
           "name_ru": "В развёрнутом виде — Бирюзово-серый, цветные медальоны — новинка",
           "name_en": "Unfolded — Teal grey, coloured medallions — new",
@@ -13608,6 +13616,16 @@
           ],
           "season": "qishki",
           "sold_out": false
+        },
+        {
+          "name": "Reels pashmina — To‘q yashil, katta bodom hoshiyali",
+          "name_ru": "Пашмина из рилс — Тёмно-зелёный, крупный пейсли по краям",
+          "name_en": "Reel pashmina — Dark green, large paisley border",
+          "images": [
+            "images/pashmina-f8449.jpg"
+          ],
+          "sold_out": false,
+          "season": "qishki"
         },
         {
           "name": "Reels pashmina — Bordo-qizil, to‘q sariq katta bodom naqshli — qalin kashemir",
