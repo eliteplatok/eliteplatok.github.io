@@ -1651,6 +1651,7 @@ let FT_SKEW = 0;
 function flashApply() {
   const now = SRV_NOW || Date.now(), gone = t => now >= Date.parse(t); FT_SKEW = SRV_NOW ? SRV_NOW - Date.now() : 0;
   for (const file of ['yangi', 'top']) { const d = RAW[file]; if (!d || !Array.isArray(d.products)) continue;
+    d.products.forEach(p => { if (Array.isArray(p.variants)) p.variants = p.variants.filter(v => !v.faqat_bot); }); // bot-only photos never show on the site
     d.products.forEach(p => { if (p.flash_to && gone(p.flash_to)) { Object.assign(p, p.flash_orig || {}); delete p.flash_to; } }); }
   const s = RAW.sozlamalar; if (s && s.flash_to) { if (gone(s.flash_to)) delete s.flash_to;
     else Object.assign(s, { top_bar: s.flash_top_bar || s.top_bar, top_bar_ru: s.flash_top_bar_ru || s.flash_top_bar || s.top_bar_ru, top_bar_en: s.flash_top_bar_en || s.flash_top_bar || s.top_bar_en }); }
