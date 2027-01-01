@@ -12341,17 +12341,17 @@
       "care": "30°C da nozik rejimda yoki qo‘lda yuving. Siqmang, tekis holda quriting — shunda shaklini yo‘qotmaydi. Bezakli joylarini teskari tomondan, past haroratda dazmollang.",
       "care_ru": "Стирать в деликатном режиме при 30°C или вручную. Не отжимать, сушить в расправленном виде — так шарф не потеряет форму. Места с декором гладить с изнанки при низкой температуре.",
       "care_en": "Gentle or hand wash at 30°C. Do not wring, dry flat — so the scarf keeps its shape. Iron embellished areas inside out at low temperature.",
-      "price": "45 000 so‘m",
-      "price_ru": "45 000 сум",
-      "price_en": "45,000 UZS",
-      "price_note": "3 tasi — 100 000 so‘m",
-      "price_note_ru": "3 шт. — 100 000 сум",
-      "price_note_en": "3 for 100,000 UZS",
+      "price": "55 000 so‘m",
+      "price_ru": "55 000 сум",
+      "price_en": "55,000 UZS",
+      "price_note": "2 tasi — 100 000 so‘m",
+      "price_note_ru": "2 шт. — 100 000 сум",
+      "price_note_en": "2 for 100,000 UZS",
       "old_price": "",
-      "price_number": 45000,
+      "price_number": 55000,
       "price_usd": 0,
       "promo3": true,
-      "promo_qty": 3,
+      "promo_qty": 2,
       "promo_total": 100000,
       "badge": "Yangi",
       "badge_ru": "Новинка",
@@ -15549,150 +15549,6 @@
             "images/ozbek-ipagi-14.jpg"
           ],
           "swatch": "images/ozbek-ipagi-14-print.jpg"
-        },
-        {
-          "name": "3 tasi 100 — Kashka sharflar: Olcha, toshli yozuvli",
-          "name_ru": "3 за 100 — Вишнёвый, с надписью из страз",
-          "name_en": "3 for 100 — Cherry, rhinestone lettering",
-          "images": [
-            "images/kashka-3314.jpg"
-          ],
-          "price": "45 000 so‘m",
-          "price_ru": "45 000 сум",
-          "price_en": "45,000 UZS",
-          "price_number": 45000
-        },
-        {
-          "name": "3 tasi 100 — Kashka sharflar: Ko‘k, toshli yozuvli",
-          "name_ru": "3 за 100 — Синий, с надписью из страз",
-          "name_en": "3 for 100 — Blue, rhinestone lettering",
-          "images": [
-            "images/kashka-3324.jpg"
-          ],
-          "price": "45 000 so‘m",
-          "price_ru": "45 000 сум",
-          "price_en": "45,000 UZS",
-          "price_number": 45000
-        },
-        {
-          "name": "3 tasi 100 — Kashka sharflar: Qizil-to‘q sariq, toshli yozuvli",
-          "name_ru": "3 за 100 — Красно-оранжевый, с надписью из страз",
-          "name_en": "3 for 100 — Red orange, rhinestone lettering",
-          "images": [
-            "images/kashka-3322.jpg"
-          ],
-          "price": "45 000 so‘m",
-          "price_ru": "45 000 сум",
-          "price_en": "45,000 UZS",
-          "price_number": 45000
-        },
-        {
-          "name": "3 tasi 100 — Kashka sharflar: Havorang, toshli yozuvli",
-          "name_ru": "3 за 100 — Голубой, с надписью из страз",
-          "name_en": "3 for 100 — Light blue, rhinestone lettering",
-          "images": [
-            "images/kashka-3318.jpg"
-          ],
-          "price": "45 000 so‘m",
-          "price_ru": "45 000 сум",
-          "price_en": "45,000 UZS",
-          "price_number": 45000
-        },
-        {
-          "name": "3 tasi 100 — Kashka sharflar: Terrakota, toshli yozuvli",
-          "name_ru": "3 за 100 — Терракотовый, с надписью из страз",
-          "name_en": "3 for 100 — Terracotta, rhinestone lettering",
-          "images": [
-            "images/kashka-3317.jpg"
-          ],
-          "price": "45 000 so‘m",
-          "price_ru": "45 000 сум",
-          "price_en": "45,000 UZS",
-          "price_number": 45000
-        },
-        {
-          "name": "3 tasi 100 — Kashka sharflar: To‘q terrakota, toshli yozuvli",
-          "name_ru": "3 за 100 — Тёмно-терракотовый, с надписью из страз",
-          "name_en": "3 for 100 — Dark terracotta, rhinestone lettering",
-          "images": [
-            "images/kashka-3315.jpg"
-          ],
-          "price": "45 000 so‘m",
-          "price_ru": "45 000 сум",
-          "price_en": "45,000 UZS",
-          "price_number": 45000
-        },
-        {
-          "name": "3 tasi 100 — Kashka sharflar: Mis rang, toshli yozuvli",
-          "name_ru": "3 за 100 — Медный, с надписью из страз",
-          "name_en": "3 for 100 — Copper, rhinestone lettering",
-          "images": [
-            "images/kashka-3321.jpg"
-          ],
-          "price": "45 000 so‘m",
-          "price_ru": "45 000 сум",
-          "price_en": "45,000 UZS",
-          "price_number": 45000
-        },
-        {
-          "name": "3 tasi 100 — Kashka sharflar: Jigarrang, toshli yozuvli",
-          "name_ru": "3 за 100 — Коричневый, с надписью из страз",
-          "name_en": "3 for 100 — Brown, rhinestone lettering",
-          "images": [
-            "images/kashka-3320.jpg"
-          ],
-          "price": "45 000 so‘m",
-          "price_ru": "45 000 сум",
-          "price_en": "45,000 UZS",
-          "price_number": 45000
-        },
-        {
-          "name": "3 tasi 100 — Kashka sharflar: Karamel, toshli yozuvli",
-          "name_ru": "3 за 100 — Карамельный, с надписью из страз",
-          "name_en": "3 for 100 — Caramel, rhinestone lettering",
-          "images": [
-            "images/kashka-3319.jpg"
-          ],
-          "price": "45 000 so‘m",
-          "price_ru": "45 000 сум",
-          "price_en": "45,000 UZS",
-          "price_number": 45000
-        },
-        {
-          "name": "3 tasi 100 — Kashka sharflar: Bej, toshli yozuvli",
-          "name_ru": "3 за 100 — Бежевый, с надписью из страз",
-          "name_en": "3 for 100 — Beige, rhinestone lettering",
-          "images": [
-            "images/kashka-3316.jpg"
-          ],
-          "price": "45 000 so‘m",
-          "price_ru": "45 000 сум",
-          "price_en": "45,000 UZS",
-          "price_number": 45000
-        },
-        {
-          "name": "3 tasi 100 — Kashka sharflar: Kulrang-havorang, toshli yozuvli",
-          "name_ru": "3 за 100 — Серо-голубой, с надписью из страз",
-          "name_en": "3 for 100 — Grey blue, rhinestone lettering",
-          "images": [
-            "images/kashka-3323.jpg"
-          ],
-          "price": "45 000 so‘m",
-          "price_ru": "45 000 сум",
-          "price_en": "45,000 UZS",
-          "price_number": 45000
-        },
-        {
-          "name": "3 tasi 100 — Kashka sharflar: Och kulrang-bej, toshli yozuvli",
-          "name_ru": "3 за 100 — Светлый серо-бежевый, с надписью из страз",
-          "name_en": "3 for 100 — Light grey beige, rhinestone lettering",
-          "images": [
-            "images/kashka-3325.jpg"
-          ],
-          "price": "45 000 so‘m",
-          "price_ru": "45 000 сум",
-          "price_en": "45,000 UZS",
-          "price_number": 45000
         }
       ],
       "sold_week": 0,
@@ -15854,9 +15710,9 @@
       "color": "",
       "color_ru": "",
       "color_en": "",
-      "description": "2 tasi 100 000 so‘mlik barcha ro‘mollar. Donasi 90 000 so‘m.",
-      "description_ru": "Все платки 2 шт за 100 000 сум. Один — 90 000 сум.",
-      "description_en": "All scarves 2 for 100,000 UZS. Single 90,000 UZS.",
+      "description": "2 tasi 100 000 so‘mlik barcha ro‘mollar va kashka sharflar. Ro‘mol donasi 90 000 so‘m, kashka sharf donasi 55 000 so‘m.",
+      "description_ru": "Все платки и шарфы кашка 2 шт за 100 000 сум. Платок — 90 000 сум, шарф кашка — 55 000 сум.",
+      "description_en": "All scarves and kashka scarves 2 for 100,000 UZS. Single scarf 90,000 UZS, kashka 55,000 UZS.",
       "details": "",
       "details_ru": "",
       "details_en": "",
@@ -15897,6 +15753,18 @@
           ]
         },
         {
+          "name": "2 tasi 100 — Kashka sharf: Olcha, toshli yozuvli",
+          "name_ru": "2 за 100 — Вишнёвый, с надписью из страз",
+          "name_en": "2 for 100 — Cherry, rhinestone lettering",
+          "images": [
+            "images/kashka-3314.jpg"
+          ],
+          "price": "55 000 so‘m",
+          "price_ru": "55 000 сум",
+          "price_en": "55,000 UZS",
+          "price_number": 55000
+        },
+        {
           "name": "2 tasi 100 — Turkiya jatka: №1 Bordo",
           "name_ru": "2 за 100 — №1 Бордовый",
           "name_en": "2 for 100 — No.1 Burgundy",
@@ -15919,6 +15787,18 @@
             "images/organza-n1.jpg"
           ],
           "swatch": "images/organza-n1-print.jpg"
+        },
+        {
+          "name": "2 tasi 100 — Kashka sharf: Ko‘k, toshli yozuvli",
+          "name_ru": "2 за 100 — Синий, с надписью из страз",
+          "name_en": "2 for 100 — Blue, rhinestone lettering",
+          "images": [
+            "images/kashka-3324.jpg"
+          ],
+          "price": "55 000 so‘m",
+          "price_ru": "55 000 сум",
+          "price_en": "55,000 UZS",
+          "price_number": 55000
         },
         {
           "name": "2 tasi 100 — Monoton tvil: Binafsha",
@@ -15944,6 +15824,18 @@
           "swatch": "images/turkiya-jatka-2-print.jpg"
         },
         {
+          "name": "2 tasi 100 — Kashka sharf: Qizil-to‘q sariq, toshli yozuvli",
+          "name_ru": "2 за 100 — Красно-оранжевый, с надписью из страз",
+          "name_en": "2 for 100 — Red orange, rhinestone lettering",
+          "images": [
+            "images/kashka-3322.jpg"
+          ],
+          "price": "55 000 so‘m",
+          "price_ru": "55 000 сум",
+          "price_en": "55,000 UZS",
+          "price_number": 55000
+        },
+        {
           "name": "2 tasi 100 — Organza: Qora",
           "name_ru": "2 за 100 — Чёрный",
           "name_en": "2 for 100 — Black",
@@ -15965,6 +15857,18 @@
           ],
           "sold_out": false,
           "card_hide": false
+        },
+        {
+          "name": "2 tasi 100 — Kashka sharf: Havorang, toshli yozuvli",
+          "name_ru": "2 за 100 — Голубой, с надписью из страз",
+          "name_en": "2 for 100 — Light blue, rhinestone lettering",
+          "images": [
+            "images/kashka-3318.jpg"
+          ],
+          "price": "55 000 so‘m",
+          "price_ru": "55 000 сум",
+          "price_en": "55,000 UZS",
+          "price_number": 55000
         },
         {
           "name": "2 tasi 100 — Turkiya jatka: №3 Fuksiya",
@@ -15991,6 +15895,18 @@
           "swatch": "images/organza-n3-print.jpg"
         },
         {
+          "name": "2 tasi 100 — Kashka sharf: Terrakota, toshli yozuvli",
+          "name_ru": "2 за 100 — Терракотовый, с надписью из страз",
+          "name_en": "2 for 100 — Terracotta, rhinestone lettering",
+          "images": [
+            "images/kashka-3317.jpg"
+          ],
+          "price": "55 000 so‘m",
+          "price_ru": "55 000 сум",
+          "price_en": "55,000 UZS",
+          "price_number": 55000
+        },
+        {
           "name": "2 tasi 100 — Monoton tvil: To‘q kulrang",
           "name_ru": "2 за 100 — Тёмно-серый",
           "name_en": "2 for 100 — Dark grey",
@@ -16014,6 +15930,18 @@
           "swatch": "images/turkiya-jatka-4-print.jpg"
         },
         {
+          "name": "2 tasi 100 — Kashka sharf: To‘q terrakota, toshli yozuvli",
+          "name_ru": "2 за 100 — Тёмно-терракотовый, с надписью из страз",
+          "name_en": "2 for 100 — Dark terracotta, rhinestone lettering",
+          "images": [
+            "images/kashka-3315.jpg"
+          ],
+          "price": "55 000 so‘m",
+          "price_ru": "55 000 сум",
+          "price_en": "55,000 UZS",
+          "price_number": 55000
+        },
+        {
           "name": "2 tasi 100 — Organza: Oltin rang",
           "name_ru": "2 за 100 — Золотистый",
           "name_en": "2 for 100 — Gold",
@@ -16035,6 +15963,18 @@
           ],
           "sold_out": false,
           "card_hide": false
+        },
+        {
+          "name": "2 tasi 100 — Kashka sharf: Mis rang, toshli yozuvli",
+          "name_ru": "2 за 100 — Медный, с надписью из страз",
+          "name_en": "2 for 100 — Copper, rhinestone lettering",
+          "images": [
+            "images/kashka-3321.jpg"
+          ],
+          "price": "55 000 so‘m",
+          "price_ru": "55 000 сум",
+          "price_en": "55,000 UZS",
+          "price_number": 55000
         },
         {
           "name": "2 tasi 100 — Turkiya jatka: №5 Xantal rang",
@@ -16061,6 +16001,18 @@
           "swatch": "images/organza-n5-print.jpg"
         },
         {
+          "name": "2 tasi 100 — Kashka sharf: Jigarrang, toshli yozuvli",
+          "name_ru": "2 за 100 — Коричневый, с надписью из страз",
+          "name_en": "2 for 100 — Brown, rhinestone lettering",
+          "images": [
+            "images/kashka-3320.jpg"
+          ],
+          "price": "55 000 so‘m",
+          "price_ru": "55 000 сум",
+          "price_en": "55,000 UZS",
+          "price_number": 55000
+        },
+        {
           "name": "2 tasi 100 — Monoton tvil: Och kulrang-pushti",
           "name_ru": "2 за 100 — Светлый серо-розовый",
           "name_en": "2 for 100 — Light grey-pink",
@@ -16084,6 +16036,18 @@
           "swatch": "images/turkiya-jatka-6-print.jpg"
         },
         {
+          "name": "2 tasi 100 — Kashka sharf: Karamel, toshli yozuvli",
+          "name_ru": "2 за 100 — Карамельный, с надписью из страз",
+          "name_en": "2 for 100 — Caramel, rhinestone lettering",
+          "images": [
+            "images/kashka-3319.jpg"
+          ],
+          "price": "55 000 so‘m",
+          "price_ru": "55 000 сум",
+          "price_en": "55,000 UZS",
+          "price_number": 55000
+        },
+        {
           "name": "2 tasi 100 — Organza: To‘q jigarrang",
           "name_ru": "2 за 100 — Тёмно-коричневый",
           "name_en": "2 for 100 — Dark brown",
@@ -16105,6 +16069,18 @@
           ],
           "sold_out": false,
           "card_hide": false
+        },
+        {
+          "name": "2 tasi 100 — Kashka sharf: Bej, toshli yozuvli",
+          "name_ru": "2 за 100 — Бежевый, с надписью из страз",
+          "name_en": "2 for 100 — Beige, rhinestone lettering",
+          "images": [
+            "images/kashka-3316.jpg"
+          ],
+          "price": "55 000 so‘m",
+          "price_ru": "55 000 сум",
+          "price_en": "55,000 UZS",
+          "price_number": 55000
         },
         {
           "name": "2 tasi 100 — Turkiya jatka: №7 Kakao",
@@ -16131,6 +16107,18 @@
           "swatch": "images/organza-n7-print.jpg"
         },
         {
+          "name": "2 tasi 100 — Kashka sharf: Kulrang-havorang, toshli yozuvli",
+          "name_ru": "2 за 100 — Серо-голубой, с надписью из страз",
+          "name_en": "2 for 100 — Grey blue, rhinestone lettering",
+          "images": [
+            "images/kashka-3323.jpg"
+          ],
+          "price": "55 000 so‘m",
+          "price_ru": "55 000 сум",
+          "price_en": "55,000 UZS",
+          "price_number": 55000
+        },
+        {
           "name": "2 tasi 100 — Turkiya jatka: №8 Oq",
           "name_ru": "2 за 100 — №8 Белый",
           "name_en": "2 for 100 — No.8 White",
@@ -16153,6 +16141,18 @@
             "images/turkiya-jatka-9.jpg"
           ],
           "swatch": "images/turkiya-jatka-9-print.jpg"
+        },
+        {
+          "name": "2 tasi 100 — Kashka sharf: Och kulrang-bej, toshli yozuvli",
+          "name_ru": "2 за 100 — Светлый серо-бежевый, с надписью из страз",
+          "name_en": "2 for 100 — Light grey beige, rhinestone lettering",
+          "images": [
+            "images/kashka-3325.jpg"
+          ],
+          "price": "55 000 so‘m",
+          "price_ru": "55 000 сум",
+          "price_en": "55,000 UZS",
+          "price_number": 55000
         },
         {
           "name": "2 tasi 100 — Turkiya jatka: №10 Pudra",
