@@ -449,6 +449,17 @@
           "sold_out": false
         },
         {
+          "name": "Qora, rangli medalyon naqshli — yangi",
+          "name_ru": "Чёрный, цветные медальоны — новинка",
+          "name_en": "Black, coloured medallions — new",
+          "images": [
+            "images/pashmina-n3246.jpg",
+            "images/pashmina-n3246-ochiq.jpg"
+          ],
+          "sold_out": false,
+          "season": "demi"
+        },
+        {
           "name": "To‘q ko‘k, malina-xantal katta bodom naqshli — qalin kashemir",
           "name_ru": "Тёмно-синий, крупный малиново-горчичный пейсли — плотный кашемир",
           "name_en": "Navy, large raspberry-mustard paisley — thick cashmere",
@@ -967,18 +978,6 @@
           "sold_out": true,
           "card_hide": true,
           "season": "qishki"
-        },
-        {
-          "name": "Qora, rangli medalyon naqshli — yangi",
-          "name_ru": "Чёрный, цветные медальоны — новинка",
-          "name_en": "Black, coloured medallions — new",
-          "images": [
-            "images/pashmina-n3246.jpg",
-            "images/pashmina-n3246-ochiq.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true,
-          "season": "demi"
         },
         {
           "name": "Pushti-lila, rangli bodom naqshli — yangi",
@@ -12789,6 +12788,16 @@
           "sold_out": false
         },
         {
+          "name": "Yoyilgan — Qora, rangli medalyon naqshli — yangi",
+          "name_ru": "В развёрнутом виде — Чёрный, цветные медальоны — новинка",
+          "name_en": "Unfolded — Black, coloured medallions — new",
+          "images": [
+            "images/pashmina-n3246-ochiq.jpg"
+          ],
+          "sold_out": false,
+          "season": "demi"
+        },
+        {
           "name": "Yoyilgan — Firuza-kulrang, rangli medalyon naqshli — yangi",
           "name_ru": "В развёрнутом виде — Бирюзово-серый, цветные медальоны — новинка",
           "name_en": "Unfolded — Teal grey, coloured medallions — new",
@@ -13664,6 +13673,16 @@
           ],
           "season": "demi",
           "sold_out": false
+        },
+        {
+          "name": "Reels pashmina — Qora, rangli medalyon naqshli — yangi",
+          "name_ru": "Пашмина из рилс — Чёрный, цветные медальоны — новинка",
+          "name_en": "Reel pashmina — Black, coloured medallions — new",
+          "images": [
+            "images/pashmina-n3246.jpg"
+          ],
+          "sold_out": false,
+          "season": "demi"
         },
         {
           "name": "Reels pashmina — Bordo-qizil, to‘q sariq katta bodom naqshli — qalin kashemir",
