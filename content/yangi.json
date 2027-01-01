@@ -361,25 +361,6 @@
           "card_hide": false
         },
         {
-          "name": "Qizil, rangli bodom naqshli — qalin kashemir",
-          "name_ru": "Красный с разноцветным пейсли — плотный кашемир",
-          "name_en": "Red with multicolour paisley — thick cashmere",
-          "images": [
-            "images/pashmina-k3454-y.jpg",
-            "images/pashmina-k3454-yoyilgan.jpg"
-          ],
-          "price": "200 000 so‘m",
-          "price_ru": "200 000 сум",
-          "price_en": "200,000 UZS",
-          "price_number": 200000,
-          "price_note": "Yangi yil chegirmasi: 300 000 → 200 000",
-          "price_note_ru": "Новогодняя скидка: 300 000 → 200 000",
-          "price_note_en": "New Year discount: 300,000 → 200,000",
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
           "name": "Malina-pushti, katta bodom naqshli — qalin kashemir",
           "name_ru": "Малиново-розовый, крупный пейсли — плотный кашемир",
           "name_en": "Raspberry pink, large paisley — thick cashmere",
@@ -423,6 +404,17 @@
           "price_note": "Yangi yil chegirmasi: 300 000 → 200 000",
           "price_note_ru": "Новогодняя скидка: 300 000 → 200 000",
           "price_note_en": "New Year discount: 300,000 → 200,000"
+        },
+        {
+          "name": "Malina-pushti, oq-qora bodom naqshli — qalin kashemir",
+          "name_ru": "Малиново-розовый, бело-чёрный пейсли — плотный кашемир",
+          "name_en": "Raspberry pink, white and black paisley — thick cashmere",
+          "images": [
+            "images/pashmina-k3850.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": true
         },
         {
           "name": "To‘q ko‘k, malina-xantal katta bodom naqshli — qalin kashemir",
@@ -722,6 +714,25 @@
           "card_hide": false
         },
         {
+          "name": "Qizil, rangli bodom naqshli — qalin kashemir",
+          "name_ru": "Красный с разноцветным пейсли — плотный кашемир",
+          "name_en": "Red with multicolour paisley — thick cashmere",
+          "images": [
+            "images/pashmina-k3454-y.jpg",
+            "images/pashmina-k3454-yoyilgan.jpg"
+          ],
+          "price": "200 000 so‘m",
+          "price_ru": "200 000 сум",
+          "price_en": "200,000 UZS",
+          "price_number": 200000,
+          "price_note": "Yangi yil chegirmasi: 300 000 → 200 000",
+          "price_note_ru": "Новогодняя скидка: 300 000 → 200 000",
+          "price_note_en": "New Year discount: 300,000 → 200,000",
+          "season": "qishki",
+          "sold_out": true,
+          "card_hide": false
+        },
+        {
           "name": "Firuza, krem bodom naqshli — qalin kashemir",
           "name_ru": "Бирюзовый с кремовым пейсли — плотный кашемир",
           "name_en": "Turquoise with cream paisley — thick cashmere",
@@ -787,17 +798,6 @@
           "images": [
             "images/pashmina-k3450-y.jpg",
             "images/pashmina-k3450-yoyilgan.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": true,
-          "card_hide": true
-        },
-        {
-          "name": "Malina-pushti, oq-qora bodom naqshli — qalin kashemir",
-          "name_ru": "Малиново-розовый, бело-чёрный пейсли — плотный кашемир",
-          "name_en": "Raspberry pink, white and black paisley — thick cashmere",
-          "images": [
-            "images/pashmina-k3850.jpg"
           ],
           "season": "qishki",
           "sold_out": true,
@@ -12742,24 +12742,6 @@
       "sold_week": 0,
       "variants": [
         {
-          "name": "Yoyilgan — Qizil, rangli bodom naqshli — qalin kashemir",
-          "name_ru": "В развёрнутом виде — Красный с разноцветным пейсли — плотный кашемир",
-          "name_en": "Unfolded — Red with multicolour paisley — thick cashmere",
-          "images": [
-            "images/pashmina-k3454-yoyilgan.jpg"
-          ],
-          "price": "200 000 so‘m",
-          "price_ru": "200 000 сум",
-          "price_en": "200,000 UZS",
-          "price_number": 200000,
-          "price_note": "Yangi yil chegirmasi: 300 000 → 200 000",
-          "price_note_ru": "Новогодняя скидка: 300 000 → 200 000",
-          "price_note_en": "New Year discount: 300,000 → 200,000",
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
           "name": "Yoyilgan — Malina-pushti, katta bodom naqshli — qalin kashemir",
           "name_ru": "В развёрнутом виде — Малиново-розовый, крупный пейсли — плотный кашемир",
           "name_en": "Unfolded — Raspberry pink, large paisley — thick cashmere",
@@ -13619,6 +13601,17 @@
           "card_hide": false
         },
         {
+          "name": "Reels pashmina — Malina-pushti, oq-qora bodom naqshli — qalin kashemir",
+          "name_ru": "Пашмина из рилс — Малиново-розовый, бело-чёрный пейсли — плотный кашемир",
+          "name_en": "Reel pashmina — Raspberry pink, white and black paisley — thick cashmere",
+          "images": [
+            "images/pashmina-k3850.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": false,
+          "card_hide": true
+        },
+        {
           "name": "Reels pashmina — Bordo-qizil, to‘q sariq katta bodom naqshli — qalin kashemir",
           "name_ru": "Пашмина из рилс — Бордово-красный, крупный оранжевый пейсли — плотный кашемир",
           "name_en": "Reel pashmina — Burgundy red, large orange paisley — thick cashmere",
@@ -13657,24 +13650,6 @@
           "sold_out": false,
           "card_hide": false,
           "season": "qishki"
-        },
-        {
-          "name": "Reels pashmina — Qizil, rangli bodom naqshli — qalin kashemir",
-          "name_ru": "Пашмина из рилс — Красный с разноцветным пейсли — плотный кашемир",
-          "name_en": "Reel pashmina — Red with multicolour paisley — thick cashmere",
-          "images": [
-            "images/pashmina-k3454-y.jpg"
-          ],
-          "price": "200 000 so‘m",
-          "price_ru": "200 000 сум",
-          "price_en": "200,000 UZS",
-          "price_number": 200000,
-          "price_note": "Yangi yil chegirmasi: 300 000 → 200 000",
-          "price_note_ru": "Новогодняя скидка: 300 000 → 200 000",
-          "price_note_en": "New Year discount: 300,000 → 200,000",
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
         },
         {
           "name": "Reels pashmina — Firuza-kulrang, rangli medalyon naqshli — yangi",
