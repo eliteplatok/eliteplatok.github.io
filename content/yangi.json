@@ -350,18 +350,6 @@
           "price_note_en": "New Year discount: 300,000 → 200,000"
         },
         {
-          "name": "Firuza, krem bodom naqshli — qalin kashemir",
-          "name_ru": "Бирюзовый с кремовым пейсли — плотный кашемир",
-          "name_en": "Turquoise with cream paisley — thick cashmere",
-          "images": [
-            "images/pashmina-k3449-y.jpg",
-            "images/pashmina-k3449-yoyilgan.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
           "name": "Och kulrang-havorang, xantal katta bodom naqshli, oq popukli — qalin kashemir",
           "name_ru": "Светлый серо-голубой, крупный горчичный пейсли, белая бахрома — плотный кашемир",
           "name_en": "Light grey-blue, large mustard paisley, white fringe — thick cashmere",
@@ -731,6 +719,18 @@
           ],
           "season": "demi",
           "sold_out": false,
+          "card_hide": false
+        },
+        {
+          "name": "Firuza, krem bodom naqshli — qalin kashemir",
+          "name_ru": "Бирюзовый с кремовым пейсли — плотный кашемир",
+          "name_en": "Turquoise with cream paisley — thick cashmere",
+          "images": [
+            "images/pashmina-k3449-y.jpg",
+            "images/pashmina-k3449-yoyilgan.jpg"
+          ],
+          "season": "qishki",
+          "sold_out": true,
           "card_hide": false
         },
         {
@@ -12742,17 +12742,6 @@
       "sold_week": 0,
       "variants": [
         {
-          "name": "Yoyilgan — Firuza, krem bodom naqshli — qalin kashemir",
-          "name_ru": "В развёрнутом виде — Бирюзовый с кремовым пейсли — плотный кашемир",
-          "name_en": "Unfolded — Turquoise with cream paisley — thick cashmere",
-          "images": [
-            "images/pashmina-k3449-yoyilgan.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
           "name": "Yoyilgan — Qizil, rangli bodom naqshli — qalin kashemir",
           "name_ru": "В развёрнутом виде — Красный с разноцветным пейсли — плотный кашемир",
           "name_en": "Unfolded — Red with multicolour paisley — thick cashmere",
@@ -13624,17 +13613,6 @@
           "name_en": "Reel pashmina — Light grey-blue, large mustard paisley, white fringe — thick cashmere",
           "images": [
             "images/pashmina-k4020.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "Reels pashmina — Firuza, krem bodom naqshli — qalin kashemir",
-          "name_ru": "Пашмина из рилс — Бирюзовый с кремовым пейсли — плотный кашемир",
-          "name_en": "Reel pashmina — Turquoise with cream paisley — thick cashmere",
-          "images": [
-            "images/pashmina-k3449-y.jpg"
           ],
           "season": "qishki",
           "sold_out": false,
