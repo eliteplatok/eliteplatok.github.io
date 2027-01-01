@@ -332,6 +332,39 @@
       "sold_week": 50,
       "variants": [
         {
+          "name": "Barcha pashminalar 1-rasm",
+          "name_ru": "Все пашмины 1-фото",
+          "name_en": "All pashminas 1 photo",
+          "images": [
+            "images/pashmina-hammasi-1-ca1e73.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": true,
+          "faqat_bot": true
+        },
+        {
+          "name": "Barcha pashminalar 2-rasm",
+          "name_ru": "Все пашмины 2-фото",
+          "name_en": "All pashminas 2 photo",
+          "images": [
+            "images/pashmina-hammasi-2-aa7440.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": true,
+          "faqat_bot": true
+        },
+        {
+          "name": "Barcha pashminalar 3-rasm",
+          "name_ru": "Все пашмины 3-фото",
+          "name_en": "All pashminas 3 photo",
+          "images": [
+            "images/pashmina-hammasi-3-0a349b.jpg"
+          ],
+          "sold_out": false,
+          "card_hide": true,
+          "faqat_bot": true
+        },
+        {
           "name": "Bordo-qizil, to‘q sariq katta bodom naqshli — qalin kashemir",
           "name_ru": "Бордово-красный, крупный оранжевый пейсли — плотный кашемир",
           "name_en": "Burgundy red, large orange paisley — thick cashmere",
