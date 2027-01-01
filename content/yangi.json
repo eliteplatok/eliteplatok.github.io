@@ -460,6 +460,18 @@
           "season": "demi"
         },
         {
+          "name": "Zaytun-jigarrang, mayda oltinrang naqshli — kashemir",
+          "name_ru": "Оливково-коричневый, мелкий золотистый узор — кашемир",
+          "name_en": "Olive-brown, small golden pattern — cashmere",
+          "images": [
+            "images/pashmina-f8414.jpg",
+            "images/pashmina-zaytun.jpg",
+            "images/pashmina-zaytun-s.jpg"
+          ],
+          "sold_out": false,
+          "season": "demi"
+        },
+        {
           "name": "Xantal-oltinrang, katta bodom naqshli — kashemir",
           "name_ru": "Горчично-золотистый, крупный пейсли — кашемир",
           "name_en": "Mustard-gold, large paisley — cashmere",
@@ -1212,20 +1224,6 @@
           "sold_out": true,
           "card_hide": true,
           "season": "qishki"
-        },
-        {
-          "name": "Zaytun-jigarrang, mayda oltinrang naqshli — kashemir",
-          "name_ru": "Оливково-коричневый, мелкий золотистый узор — кашемир",
-          "name_en": "Olive-brown, small golden pattern — cashmere",
-          "images": [
-            "images/pashmina-f8414.jpg",
-            "images/pashmina-zaytun.jpg",
-            "images/pashmina-zaytun-s.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true,
-          "stock": 2,
-          "season": "demi"
         },
         {
           "name": "Firuza-ko‘k, bodom naqshli, firuza popukli — yangi",
@@ -13689,6 +13687,16 @@
           "name_en": "Reel pashmina — Black, coloured medallions — new",
           "images": [
             "images/pashmina-n3246.jpg"
+          ],
+          "sold_out": false,
+          "season": "demi"
+        },
+        {
+          "name": "Reels pashmina — Zaytun-jigarrang, mayda oltinrang naqshli — kashemir",
+          "name_ru": "Пашмина из рилс — Оливково-коричневый, мелкий золотистый узор — кашемир",
+          "name_en": "Reel pashmina — Olive-brown, small golden pattern — cashmere",
+          "images": [
+            "images/pashmina-f8414.jpg"
           ],
           "sold_out": false,
           "season": "demi"
