@@ -14064,6 +14064,86 @@
       "faqat_bot": true
     },
     {
+      "name": "Barcha pashminalar (hamma ranglar 3 rasmda, raqami va narxi bilan)",
+      "name_ru": "Все пашмины (все расцветки на 3 фото, с номером и ценой)",
+      "name_en": "All pashminas (every colour on 3 photos, with number and price)",
+      "images": [],
+      "cover": "",
+      "size": "Uzunligi 180 sm; angora — 320 g, kashemir — 300 g",
+      "size_ru": "Длина 180 см; ангора — 320 г, кашемир — 300 г",
+      "size_en": "Length 180 cm; angora — 320 g, cashmere — 300 g",
+      "material": "Angora va kashemir (Hindiston, Kashmir)",
+      "material_ru": "Ангора и кашемир (Индия, Кашмир)",
+      "material_en": "Angora and cashmere (Kashmir, India)",
+      "color": "",
+      "color_ru": "",
+      "color_en": "",
+      "description": "Sotuvdagi barcha pashmina ranglari. Qizil va bordo 200 000 so‘m, qolganlari 150 000 so‘m.",
+      "description_ru": "Все расцветки пашмины в наличии. Красные и бордовые 200 000 сум, остальные 150 000 сум.",
+      "description_en": "Every pashmina colour in stock. Reds and burgundy 200,000 UZS, the rest 150,000 UZS.",
+      "details": "",
+      "details_ru": "",
+      "details_en": "",
+      "care": "",
+      "care_ru": "",
+      "care_en": "",
+      "price": "150 000 so‘m",
+      "price_ru": "150 000 сум",
+      "price_en": "150,000 UZS",
+      "price_note": "−50% chegirma",
+      "price_note_ru": "Скидка −50%",
+      "price_note_en": "−50% off",
+      "old_price": "300 000 so‘m",
+      "old_price_ru": "300 000 сум",
+      "old_price_en": "300,000 UZS",
+      "price_number": 150000,
+      "price_usd": 0,
+      "promo3": false,
+      "promo_qty": 0,
+      "promo_total": 0,
+      "promo_usd": 0,
+      "promo_group": "pashmina",
+      "badge": "",
+      "badge_ru": "",
+      "badge_en": "",
+      "is_new": false,
+      "sold_out": false,
+      "sold_photos": "",
+      "tags": "printli",
+      "ig_video": "https://www.instagram.com/reel/DhK_1JRMRh7/",
+      "sold_week": 0,
+      "variants": [
+        {
+          "name": "Barcha pashminalar 1-rasm",
+          "name_ru": "Все пашмины 1-фото",
+          "name_en": "All pashminas 1 photo",
+          "images": [
+            "images/pashmina-hammasi-1-ca1e73.jpg"
+          ],
+          "sold_out": false
+        },
+        {
+          "name": "Barcha pashminalar 2-rasm",
+          "name_ru": "Все пашмины 2-фото",
+          "name_en": "All pashminas 2 photo",
+          "images": [
+            "images/pashmina-hammasi-2-aa7440.jpg"
+          ],
+          "sold_out": false
+        },
+        {
+          "name": "Barcha pashminalar 3-rasm",
+          "name_ru": "Все пашмины 3-фото",
+          "name_en": "All pashminas 3 photo",
+          "images": [
+            "images/pashmina-hammasi-3-0a349b.jpg"
+          ],
+          "sold_out": false
+        }
+      ],
+      "faqat_bot": true
+    },
+    {
       "name": "2 tasi 180 000 — Dog‘iston tvil (reels DgZte30MsTm)",
       "name_ru": "2 за 180 000 — дагестанский твил (рилс DgZte30MsTm)",
       "name_en": "2 for 180,000 — Dagestan twill (reel DgZte30MsTm)",
