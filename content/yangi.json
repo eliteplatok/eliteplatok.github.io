@@ -347,7 +347,7 @@
           "name_ru": "Все пашмины 2-фото",
           "name_en": "All pashminas 2 photo",
           "images": [
-            "images/pashmina-hammasi-2-da61e0.jpg"
+            "images/pashmina-hammasi-2-3bc25c.jpg"
           ],
           "sold_out": false,
           "card_hide": true,
@@ -358,7 +358,7 @@
           "name_ru": "Все пашмины 3-фото",
           "name_en": "All pashminas 3 photo",
           "images": [
-            "images/pashmina-hammasi-3-2f3f2f.jpg"
+            "images/pashmina-hammasi-3-8cb99d.jpg"
           ],
           "sold_out": false,
           "card_hide": true,
@@ -457,6 +457,15 @@
             "images/pashmina-k3448-yoyilgan.jpg"
           ],
           "season": "qishki",
+          "sold_out": false
+        },
+        {
+          "name": "Pashmina №42 — Qora-kulrang, oq bodom naqshli, oq hoshiyali — kashemir",
+          "name_ru": "Пашмина №42 — Чёрно-серый, белый пейсли, белая кайма — кашемир",
+          "name_en": "Pashmina No.42 — Black-grey, white paisley, white border — cashmere",
+          "images": [
+            "images/pashmina-qora-oq-hoshiya.jpg"
+          ],
           "sold_out": false
         },
         {
@@ -1469,16 +1478,6 @@
           "sold_out": true,
           "card_hide": true,
           "stock": 4
-        },
-        {
-          "name": "Qora-kulrang, oq bodom naqshli, oq hoshiyali — kashemir",
-          "name_ru": "Чёрно-серый, белый пейсли, белая кайма — кашемир",
-          "name_en": "Black-grey, white paisley, white border — cashmere",
-          "images": [
-            "images/pashmina-qora-oq-hoshiya.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true
         },
         {
           "name": "Jigarrang, mayda bodom naqshli",
@@ -13732,6 +13731,15 @@
           "season": "demi"
         },
         {
+          "name": "Reels pashmina — Qora-kulrang, oq bodom naqshli, oq hoshiyali — kashemir",
+          "name_ru": "Пашмина из рилс — Чёрно-серый, белый пейсли, белая кайма — кашемир",
+          "name_en": "Reel pashmina — Black-grey, white paisley, white border — cashmere",
+          "images": [
+            "images/pashmina-qora-oq-hoshiya.jpg"
+          ],
+          "sold_out": false
+        },
+        {
           "name": "Reels pashmina — Kulrang-oltinrang, bodom va gulli — kashemir",
           "name_ru": "Пашмина из рилс — Серо-золотистый, пейсли с цветами — кашемир",
           "name_en": "Reel pashmina — Grey-gold, paisley and flowers — cashmere",
@@ -14179,7 +14187,7 @@
           "name_ru": "Все пашмины 2-фото",
           "name_en": "All pashminas 2 photo",
           "images": [
-            "images/pashmina-hammasi-2-da61e0.jpg"
+            "images/pashmina-hammasi-2-3bc25c.jpg"
           ],
           "sold_out": false
         },
@@ -14188,7 +14196,7 @@
           "name_ru": "Все пашмины 3-фото",
           "name_en": "All pashminas 3 photo",
           "images": [
-            "images/pashmina-hammasi-3-2f3f2f.jpg"
+            "images/pashmina-hammasi-3-8cb99d.jpg"
           ],
           "sold_out": false
         }
