@@ -622,7 +622,7 @@
           "price_note_en": "New Year discount: 300,000 → 200,000",
           "season": "qishki",
           "sold_out": true,
-          "card_hide": false
+          "card_hide": true
         },
         {
           "name": "Havorang, rangli medalyon naqshli — yangi",
@@ -841,7 +841,7 @@
           "price_note_en": "New Year discount: 300,000 → 200,000",
           "season": "qishki",
           "sold_out": true,
-          "card_hide": false
+          "card_hide": true
         },
         {
           "name": "Firuza, krem bodom naqshli — qalin kashemir",
@@ -853,7 +853,7 @@
           ],
           "season": "qishki",
           "sold_out": true,
-          "card_hide": false
+          "card_hide": true
         },
         {
           "name": "Oq-bej, bodom naqshli, oq popukli — qalin kashemir",
@@ -1288,7 +1288,8 @@
           "images": [
             "images/pashmina-k3479.jpg"
           ],
-          "sold_out": true
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Ko‘k-binafsha, zigzag naqshli, havorang popukli — kashemir",
@@ -1297,7 +1298,8 @@
           "images": [
             "images/pashmina-k3470.jpg"
           ],
-          "sold_out": true
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Jigarrang, rangli romb naqshli — kashemir",
@@ -1306,7 +1308,8 @@
           "images": [
             "images/pashmina-k3471.jpg"
           ],
-          "sold_out": true
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Qora-jigarrang, shaftoli romb naqshli, qora popukli — kashemir",
@@ -1315,7 +1318,8 @@
           "images": [
             "images/pashmina-k3472.jpg"
           ],
-          "sold_out": true
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Oq-jigarrang, zigzag naqshli, oq popukli — kashemir",
@@ -1324,7 +1328,8 @@
           "images": [
             "images/pashmina-k3473.jpg"
           ],
-          "sold_out": true
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Oq, ko‘k-xantal zigzag naqshli, oq popukli — kashemir",
@@ -1333,7 +1338,8 @@
           "images": [
             "images/pashmina-k3474.jpg"
           ],
-          "sold_out": true
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Ko‘k-havorang, zigzag naqshli — kashemir",
@@ -1342,7 +1348,8 @@
           "images": [
             "images/pashmina-k3475.jpg"
           ],
-          "sold_out": true
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Kulrang-jigarrang, zigzag naqshli — kashemir",
@@ -1351,7 +1358,8 @@
           "images": [
             "images/pashmina-k3476.jpg"
           ],
-          "sold_out": true
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Tuya rang, terrakota-ko‘k zigzag naqshli — kashemir",
@@ -1360,7 +1368,8 @@
           "images": [
             "images/pashmina-k3477.jpg"
           ],
-          "sold_out": true
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Oq-kulrang, medalyon naqshli, oq popukli — kashemir",
@@ -1369,7 +1378,8 @@
           "images": [
             "images/pashmina-k3457.jpg"
           ],
-          "sold_out": true
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Qora-jigarrang, zang rang bodom hoshiyali — kashemir",
