@@ -336,7 +336,7 @@
           "name_ru": "Все пашмины 1-фото",
           "name_en": "All pashminas 1 photo",
           "images": [
-            "images/pashmina-hammasi-1-2e64aa.jpg"
+            "images/pashmina-hammasi-1-193251.jpg"
           ],
           "sold_out": false,
           "card_hide": true,
@@ -383,15 +383,15 @@
           "price_note_en": "New Year discount: 300,000 → 200,000"
         },
         {
-          "name": "Pashmina №3 — Och kulrang-havorang, xantal katta bodom naqshli, oq popukli — qalin kashemir",
-          "name_ru": "Пашмина №3 — Светлый серо-голубой, крупный горчичный пейсли, белая бахрома — плотный кашемир",
-          "name_en": "Pashmina No.3 — Light grey-blue, large mustard paisley, white fringe — thick cashmere",
+          "name": "Och kulrang-havorang, xantal katta bodom naqshli, oq popukli — qalin kashemir",
+          "name_ru": "Светлый серо-голубой, крупный горчичный пейсли, белая бахрома — плотный кашемир",
+          "name_en": "Light grey-blue, large mustard paisley, white fringe — thick cashmere",
           "images": [
             "images/pashmina-k4020.jpg"
           ],
           "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
+          "sold_out": true,
+          "card_hide": true
         },
         {
           "name": "Pashmina №12 — Malina-pushti, katta bodom naqshli — qalin kashemir",
@@ -13670,17 +13670,6 @@
       "sold_week": 0,
       "variants": [
         {
-          "name": "Reels pashmina — Och kulrang-havorang, xantal katta bodom naqshli, oq popukli — qalin kashemir",
-          "name_ru": "Пашмина из рилс — Светлый серо-голубой, крупный горчичный пейсли, белая бахрома — плотный кашемир",
-          "name_en": "Reel pashmina — Light grey-blue, large mustard paisley, white fringe — thick cashmere",
-          "images": [
-            "images/pashmina-k4020.jpg"
-          ],
-          "season": "qishki",
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
           "name": "Reels pashmina — Malina-pushti, oq-qora bodom naqshli — qalin kashemir",
           "name_ru": "Пашмина из рилс — Малиново-розовый, бело-чёрный пейсли — плотный кашемир",
           "name_en": "Reel pashmina — Raspberry pink, white and black paisley — thick cashmere",
@@ -14167,7 +14156,7 @@
           "name_ru": "Все пашмины 1-фото",
           "name_en": "All pashminas 1 photo",
           "images": [
-            "images/pashmina-hammasi-1-2e64aa.jpg"
+            "images/pashmina-hammasi-1-193251.jpg"
           ],
           "sold_out": false
         },
