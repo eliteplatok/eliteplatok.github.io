@@ -336,7 +336,7 @@
           "name_ru": "Все пашмины 1-фото",
           "name_en": "All pashminas 1 photo",
           "images": [
-            "images/pashmina-hammasi-1-85f2e4.jpg"
+            "images/pashmina-hammasi-1-81d9c8.jpg"
           ],
           "sold_out": false,
           "card_hide": true,
@@ -347,7 +347,7 @@
           "name_ru": "Все пашмины 2-фото",
           "name_en": "All pashminas 2 photo",
           "images": [
-            "images/pashmina-hammasi-2-ca0b52.jpg"
+            "images/pashmina-hammasi-2-76fdd2.jpg"
           ],
           "sold_out": false,
           "card_hide": true,
@@ -449,18 +449,6 @@
           "sold_out": false
         },
         {
-          "name": "To‘q yashil, katta bodom hoshiyali",
-          "name_ru": "Тёмно-зелёный, крупный пейсли по краям",
-          "name_en": "Dark green, large paisley border",
-          "images": [
-            "images/pashmina-f8449.jpg",
-            "images/pashmina-p1764.jpg"
-          ],
-          "sold_out": true,
-          "season": "qishki",
-          "card_hide": true
-        },
-        {
           "name": "Tuya rang, katta bodom naqshli — qalin kashemir",
           "name_ru": "Верблюжий, крупный пейсли — плотный кашемир",
           "name_en": "Camel, large paisley — thick cashmere",
@@ -470,6 +458,17 @@
           ],
           "season": "qishki",
           "sold_out": false
+        },
+        {
+          "name": "To‘q yashil, katta bodom hoshiyali",
+          "name_ru": "Тёмно-зелёный, крупный пейсли по краям",
+          "name_en": "Dark green, large paisley border",
+          "images": [
+            "images/pashmina-f8449.jpg",
+            "images/pashmina-p1764.jpg"
+          ],
+          "sold_out": false,
+          "season": "qishki"
         },
         {
           "name": "Kulrang-oq, medalyon naqshli, oq popukli — yangi",
@@ -12808,6 +12807,16 @@
           "sold_out": false
         },
         {
+          "name": "Yoyilgan — To‘q yashil, katta bodom hoshiyali",
+          "name_ru": "В развёрнутом виде — Тёмно-зелёный, крупный пейсли по краям",
+          "name_en": "Unfolded — Dark green, large paisley border",
+          "images": [
+            "images/pashmina-p1764.jpg"
+          ],
+          "sold_out": false,
+          "season": "qishki"
+        },
+        {
           "name": "Yoyilgan — Kulrang-oq, medalyon naqshli, oq popukli — yangi",
           "name_ru": "В развёрнутом виде — Серо-белый, медальоны, белая бахрома — новинка",
           "name_en": "Unfolded — Grey white, medallions, white fringe — new",
@@ -13667,6 +13676,16 @@
           "sold_out": false
         },
         {
+          "name": "Reels pashmina — To‘q yashil, katta bodom hoshiyali",
+          "name_ru": "Пашмина из рилс — Тёмно-зелёный, крупный пейсли по краям",
+          "name_en": "Reel pashmina — Dark green, large paisley border",
+          "images": [
+            "images/pashmina-f8449.jpg"
+          ],
+          "sold_out": false,
+          "season": "qishki"
+        },
+        {
           "name": "Reels pashmina — Tuya rang, katta bodom naqshli — qalin kashemir",
           "name_ru": "Пашмина из рилс — Верблюжий, крупный пейсли — плотный кашемир",
           "name_en": "Reel pashmina — Camel, large paisley — thick cashmere",
@@ -14106,7 +14125,7 @@
           "name_ru": "Все пашмины 1-фото",
           "name_en": "All pashminas 1 photo",
           "images": [
-            "images/pashmina-hammasi-1-85f2e4.jpg"
+            "images/pashmina-hammasi-1-81d9c8.jpg"
           ],
           "sold_out": false
         },
@@ -14115,7 +14134,7 @@
           "name_ru": "Все пашмины 2-фото",
           "name_en": "All pashminas 2 photo",
           "images": [
-            "images/pashmina-hammasi-2-ca0b52.jpg"
+            "images/pashmina-hammasi-2-76fdd2.jpg"
           ],
           "sold_out": false
         },
