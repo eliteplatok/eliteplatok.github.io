@@ -14230,64 +14230,13 @@
       "tags": "printli",
       "variants": [
         {
-          "name": "2 tasi 180 — Dog‘iston tvil №1 Yashil zanjirli",
-          "name_ru": "2 за 180 — дагестанский твил №1 Зелёный с цепями",
-          "name_en": "2 for 180 — Dagestan twill No. 1 Green chain print",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
+          "name": "2 tasi 180 — Dog‘iston tvil katalog — barcha variantlar 1 rasmda",
+          "name_ru": "2 за 180 — дагестанский твил каталог — все варианты на 1 фото",
+          "name_en": "2 for 180 — Dagestan twill catalogue — all options on 1 photo",
           "images": [
-            "images/dagiston-p2560.jpg"
+            "images/dogiston-180-katalog-75dfde.jpg"
           ],
-          "swatch": "images/dagiston-tvil-1.jpg"
-        },
-        {
-          "name": "2 tasi 180 — Dog‘iston tvil №2 Bej-jigarrang",
-          "name_ru": "2 за 180 — дагестанский твил №2 Бежево-коричневый",
-          "name_en": "2 for 180 — Dagestan twill No. 2 Beige & brown",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/dagiston-p2558.jpg"
-          ],
-          "swatch": "images/dagiston-tvil-2.jpg"
-        },
-        {
-          "name": "2 tasi 180 — Dog‘iston tvil №3 Kulrang-moviy gulli",
-          "name_ru": "2 за 180 — дагестанский твил №3 Серо-голубой с цветами",
-          "name_en": "2 for 180 — Dagestan twill No. 3 Grey-blue floral",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/dagiston-p2543.jpg"
-          ],
-          "swatch": "images/dagiston-tvil-3.jpg"
-        },
-        {
-          "name": "2 tasi 180 — Dog‘iston tvil №4 Kulrang-bej gulli",
-          "name_ru": "2 за 180 — дагестанский твил №4 Серо-бежевый с цветами",
-          "name_en": "2 for 180 — Dagestan twill No. 4 Grey-beige floral",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/dagiston-p2551.jpg"
-          ],
-          "swatch": "images/dagiston-tvil-4.jpg"
-        },
-        {
-          "name": "2 tasi 180 — Dog‘iston tvil №5 Oq-moviy yirik gulli",
-          "name_ru": "2 за 180 — дагестанский твил №5 Бело-голубой с крупными цветами",
-          "name_en": "2 for 180 — Dagestan twill No. 5 White & blue large floral",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/dagiston-p2544.jpg"
-          ],
-          "swatch": "images/dagiston-tvil-5.jpg"
+          "sold_out": false
         },
         {
           "name": "2 tasi 180 — Dog‘iston tvil №6 Havorang geometrik",
@@ -14314,54 +14263,6 @@
           "swatch": "images/dagiston-tvil-7.jpg"
         },
         {
-          "name": "2 tasi 180 — Dog‘iston tvil №8 Havorang halqali",
-          "name_ru": "2 за 180 — дагестанский твил №8 Голубой с кольцами",
-          "name_en": "2 for 180 — Dagestan twill No. 8 Sky-blue rings",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/dagiston-p2548.jpg"
-          ],
-          "swatch": "images/dagiston-tvil-8.jpg"
-        },
-        {
-          "name": "2 tasi 180 — Dog‘iston tvil №9 To‘q ko‘k halqali",
-          "name_ru": "2 за 180 — дагестанский твил №9 Тёмно-синий с кольцами",
-          "name_en": "2 for 180 — Dagestan twill No. 9 Navy rings",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/dagiston-p2546.jpg"
-          ],
-          "swatch": "images/dagiston-tvil-9.jpg"
-        },
-        {
-          "name": "2 tasi 180 — Dog‘iston tvil №10 Oq-qizil gulli",
-          "name_ru": "2 за 180 — дагестанский твил №10 Бело-красный с цветами",
-          "name_en": "2 for 180 — Dagestan twill No. 10 White & red floral",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/dagiston-p2561.jpg"
-          ],
-          "swatch": "images/dagiston-tvil-10.jpg"
-        },
-        {
-          "name": "2 tasi 180 — Dog‘iston tvil №11 Jigarrang-shaftoli gulli",
-          "name_ru": "2 за 180 — дагестанский твил №11 Коричнево-персиковый с цветами",
-          "name_en": "2 for 180 — Dagestan twill No. 11 Brown & peach floral",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/dagiston-p2541.jpg"
-          ],
-          "swatch": "images/dagiston-tvil-11.jpg"
-        },
-        {
           "name": "2 tasi 180 — Dog‘iston tvil №12 Bej rombli",
           "name_ru": "2 за 180 — дагестанский твил №12 Бежевый с ромбами",
           "name_en": "2 for 180 — Dagestan twill No. 12 Beige diamonds",
@@ -14374,53 +14275,11 @@
           "swatch": "images/dagiston-tvil-12.jpg"
         },
         {
-          "name": "2 tasi 180 — Dog‘iston tvil №13 Kulrang-jigarrang halqali",
-          "name_ru": "2 за 180 — дагестанский твил №13 Серо-коричневый с кольцами",
-          "name_en": "2 for 180 — Dagestan twill No. 13 Taupe rings",
-          "hex": "",
-          "sold_out": false,
-          "card_hide": false,
-          "images": [
-            "images/dagiston-p2559.jpg"
-          ],
-          "swatch": "images/dagiston-tvil-13.jpg"
-        },
-        {
-          "name": "2 tasi 180 — Dog‘iston tvil №14 Jigarrang, oq no‘xatli",
-          "name_ru": "2 за 180 — дагестанский твил №14 Коричневый в белый горошек",
-          "name_en": "2 for 180 — Dagestan twill №14 Brown, white polka dots",
-          "images": [
-            "images/dagiston-p2539.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
           "name": "2 tasi 180 — Dog‘iston tvil №15 Bordo-oq gulli",
           "name_ru": "2 за 180 — дагестанский твил №15 Бордово-белый цветочный",
           "name_en": "2 for 180 — Dagestan twill №15 Burgundy-white floral",
           "images": [
             "images/dagiston-p2542.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "2 tasi 180 — Dog‘iston tvil №16 To‘q ko‘k gulli",
-          "name_ru": "2 за 180 — дагестанский твил №16 Тёмно-синий цветочный",
-          "name_en": "2 for 180 — Dagestan twill №16 Navy floral",
-          "images": [
-            "images/dagiston-p2549.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "2 tasi 180 — Dog‘iston tvil №17 Kulrang-oq yirik gulli",
-          "name_ru": "2 за 180 — дагестанский твил №17 Серо-белый с крупными цветами",
-          "name_en": "2 for 180 — Dagestan twill №17 Grey-white large floral",
-          "images": [
-            "images/dagiston-p2550.jpg"
           ],
           "sold_out": false,
           "card_hide": false
@@ -14436,71 +14295,11 @@
           "card_hide": false
         },
         {
-          "name": "2 tasi 180 — Dog‘iston tvil №19 Oq-kulrang bodom naqshli",
-          "name_ru": "2 за 180 — дагестанский твил №19 Бело-серый пейсли",
-          "name_en": "2 for 180 — Dagestan twill №19 White-grey paisley",
-          "images": [
-            "images/dagiston-p2553.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "2 tasi 180 — Dog‘iston tvil №20 Qora, oq no‘xatli",
-          "name_ru": "2 за 180 — дагестанский твил №20 Чёрный в белый горошек",
-          "name_en": "2 for 180 — Dagestan twill №20 Black, white polka dots",
-          "images": [
-            "images/dagiston-p2554.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "2 tasi 180 — Dog‘iston tvil №21 Oq-ko‘k to‘lqinli",
-          "name_ru": "2 за 180 — дагестанский твил №21 Бело-синий с волнами",
-          "name_en": "2 for 180 — Dagestan twill №21 White-blue waves",
-          "images": [
-            "images/dagiston-p2555.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
           "name": "2 tasi 180 — Dog‘iston tvil №22 Oq, qora no‘xatli",
           "name_ru": "2 за 180 — дагестанский твил №22 Белый в чёрный горошек",
           "name_en": "2 for 180 — Dagestan twill №22 White, black polka dots",
           "images": [
             "images/dagiston-p2556.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "2 tasi 180 — Dog‘iston tvil №23 Yashil bodom naqshli",
-          "name_ru": "2 за 180 — дагестанский твил №23 Зелёный пейсли",
-          "name_en": "2 for 180 — Dagestan twill №23 Green paisley",
-          "images": [
-            "images/dagiston-p2557.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "2 tasi 180 — Dog‘iston tvil №24 To‘q ko‘k bodom naqshli",
-          "name_ru": "2 за 180 — дагестанский твил №24 Тёмно-синий пейсли",
-          "name_en": "2 for 180 — Dagestan twill №24 Navy paisley",
-          "images": [
-            "images/dagiston-flat-3858.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false
-        },
-        {
-          "name": "2 tasi 180 — Dog‘iston tvil №25 Bej, qora bodom naqshli",
-          "name_ru": "2 за 180 — дагестанский твил №25 Бежевый с чёрным пейсли",
-          "name_en": "2 for 180 — Dagestan twill №25 Beige, black paisley",
-          "images": [
-            "images/dagiston-flat-3859.jpg"
           ],
           "sold_out": false,
           "card_hide": false
