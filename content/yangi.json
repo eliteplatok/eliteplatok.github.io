@@ -336,7 +336,7 @@
           "name_ru": "Все пашмины 1-фото",
           "name_en": "All pashminas 1 photo",
           "images": [
-            "images/pashmina-hammasi-1-912751.jpg"
+            "images/pashmina-hammasi-1-2e64aa.jpg"
           ],
           "sold_out": false,
           "card_hide": true,
@@ -347,7 +347,7 @@
           "name_ru": "Все пашмины 2-фото",
           "name_en": "All pashminas 2 photo",
           "images": [
-            "images/pashmina-hammasi-2-3bc25c.jpg"
+            "images/pashmina-hammasi-2-4b2a1f.jpg"
           ],
           "sold_out": false,
           "card_hide": true,
@@ -626,14 +626,14 @@
           "card_hide": false
         },
         {
-          "name": "Pashmina №6 — Oq-havorang, rangli bodom naqshli, oq popukli — kashemir",
-          "name_ru": "Пашмина №6 — Бело-голубой с разноцветным пейсли, белая бахрома — кашемир",
-          "name_en": "Pashmina No.6 — White-sky blue, multicolour paisley, white fringe — cashmere",
+          "name": "Oq-havorang, rangli bodom naqshli, oq popukli — kashemir",
+          "name_ru": "Бело-голубой с разноцветным пейсли, белая бахрома — кашемир",
+          "name_en": "White-sky blue, multicolour paisley, white fringe — cashmere",
           "images": [
             "images/pashmina-k3453-b.jpg"
           ],
-          "sold_out": false,
-          "card_hide": false,
+          "sold_out": true,
+          "card_hide": true,
           "season": "qishki"
         },
         {
@@ -13828,17 +13828,6 @@
           "card_hide": false
         },
         {
-          "name": "Reels pashmina — Oq-havorang, rangli bodom naqshli, oq popukli — kashemir",
-          "name_ru": "Пашмина из рилс — Бело-голубой с разноцветным пейсли, белая бахрома — кашемир",
-          "name_en": "Reel pashmina — White-sky blue, multicolour paisley, white fringe — cashmere",
-          "images": [
-            "images/pashmina-k3453-b.jpg"
-          ],
-          "sold_out": false,
-          "card_hide": false,
-          "season": "qishki"
-        },
-        {
           "name": "Reels pashmina — Firuza-kulrang, rangli medalyon naqshli — yangi",
           "name_ru": "Пашмина из рилс — Бирюзово-серый, цветные медальоны — новинка",
           "name_en": "Reel pashmina — Teal grey, coloured medallions — new",
@@ -14178,7 +14167,7 @@
           "name_ru": "Все пашмины 1-фото",
           "name_en": "All pashminas 1 photo",
           "images": [
-            "images/pashmina-hammasi-1-912751.jpg"
+            "images/pashmina-hammasi-1-2e64aa.jpg"
           ],
           "sold_out": false
         },
@@ -14187,7 +14176,7 @@
           "name_ru": "Все пашмины 2-фото",
           "name_en": "All pashminas 2 photo",
           "images": [
-            "images/pashmina-hammasi-2-3bc25c.jpg"
+            "images/pashmina-hammasi-2-4b2a1f.jpg"
           ],
           "sold_out": false
         },
