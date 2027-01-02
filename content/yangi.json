@@ -347,7 +347,7 @@
           "name_ru": "Все пашмины 2-фото",
           "name_en": "All pashminas 2 photo",
           "images": [
-            "images/pashmina-hammasi-2-76fdd2.jpg"
+            "images/pashmina-hammasi-2-fe9274.jpg"
           ],
           "sold_out": false,
           "card_hide": true,
@@ -358,7 +358,7 @@
           "name_ru": "Все пашмины 3-фото",
           "name_en": "All pashminas 3 photo",
           "images": [
-            "images/pashmina-hammasi-3-0a349b.jpg"
+            "images/pashmina-hammasi-3-653149.jpg"
           ],
           "sold_out": false,
           "card_hide": true,
@@ -457,6 +457,30 @@
             "images/pashmina-k3448-yoyilgan.jpg"
           ],
           "season": "qishki",
+          "sold_out": false
+        },
+        {
+          "name": "Zaytun-yashil, qizil bodom naqshli — kashemir",
+          "name_ru": "Оливково-зелёный, красный пейсли — кашемир",
+          "name_en": "Olive green, red paisley — cashmere",
+          "images": [
+            "images/pashmina-f8416.jpg",
+            "images/pashmina-zaytun-yashil.jpg",
+            "images/pashmina-zaytun-yashil-s.jpg",
+            "images/pashmina-zaytun-yashil-flat.jpg"
+          ],
+          "sold_out": false,
+          "season": "demi"
+        },
+        {
+          "name": "Pushti-lila, rangli bodom naqshli — yangi",
+          "name_ru": "Розово-лиловый, цветной пейсли — новинка",
+          "name_en": "Pink lilac, coloured paisley — new",
+          "images": [
+            "images/pashmina-n3254.jpg",
+            "images/pashmina-n3254-ochiq.jpg"
+          ],
+          "season": "demi",
           "sold_out": false
         },
         {
@@ -1048,18 +1072,6 @@
           "season": "qishki"
         },
         {
-          "name": "Pushti-lila, rangli bodom naqshli — yangi",
-          "name_ru": "Розово-лиловый, цветной пейсли — новинка",
-          "name_en": "Pink lilac, coloured paisley — new",
-          "images": [
-            "images/pashmina-n3254.jpg",
-            "images/pashmina-n3254-ochiq.jpg"
-          ],
-          "season": "demi",
-          "sold_out": true,
-          "card_hide": true
-        },
-        {
           "name": "Jigarrang-bordo, rangli naqshli — yangi",
           "name_ru": "Коричнево-бордовый, цветной узор — новинка",
           "name_en": "Brown burgundy, coloured pattern — new",
@@ -1077,20 +1089,6 @@
           "name_en": "Grey, brown-gold paisley — cashmere",
           "images": [
             "images/pashmina-f8490.jpg"
-          ],
-          "sold_out": true,
-          "card_hide": true,
-          "season": "demi"
-        },
-        {
-          "name": "Zaytun-yashil, qizil bodom naqshli — kashemir",
-          "name_ru": "Оливково-зелёный, красный пейсли — кашемир",
-          "name_en": "Olive green, red paisley — cashmere",
-          "images": [
-            "images/pashmina-f8416.jpg",
-            "images/pashmina-zaytun-yashil.jpg",
-            "images/pashmina-zaytun-yashil-s.jpg",
-            "images/pashmina-zaytun-yashil-flat.jpg"
           ],
           "sold_out": true,
           "card_hide": true,
@@ -12807,6 +12805,26 @@
           "sold_out": false
         },
         {
+          "name": "Yoyilgan — Zaytun-yashil, qizil bodom naqshli — kashemir",
+          "name_ru": "В развёрнутом виде — Оливково-зелёный, красный пейсли — кашемир",
+          "name_en": "Unfolded — Olive green, red paisley — cashmere",
+          "images": [
+            "images/pashmina-zaytun-yashil-s.jpg"
+          ],
+          "sold_out": false,
+          "season": "demi"
+        },
+        {
+          "name": "Yoyilgan — Pushti-lila, rangli bodom naqshli — yangi",
+          "name_ru": "В развёрнутом виде — Розово-лиловый, цветной пейсли — новинка",
+          "name_en": "Unfolded — Pink lilac, coloured paisley — new",
+          "images": [
+            "images/pashmina-n3254-ochiq.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false
+        },
+        {
           "name": "Yoyilgan — To‘q yashil, katta bodom hoshiyali",
           "name_ru": "В развёрнутом виде — Тёмно-зелёный, крупный пейсли по краям",
           "name_en": "Unfolded — Dark green, large paisley border",
@@ -13716,6 +13734,26 @@
           "season": "demi"
         },
         {
+          "name": "Reels pashmina — Zaytun-yashil, qizil bodom naqshli — kashemir",
+          "name_ru": "Пашмина из рилс — Оливково-зелёный, красный пейсли — кашемир",
+          "name_en": "Reel pashmina — Olive green, red paisley — cashmere",
+          "images": [
+            "images/pashmina-f8416.jpg"
+          ],
+          "sold_out": false,
+          "season": "demi"
+        },
+        {
+          "name": "Reels pashmina — Pushti-lila, rangli bodom naqshli — yangi",
+          "name_ru": "Пашмина из рилс — Розово-лиловый, цветной пейсли — новинка",
+          "name_en": "Reel pashmina — Pink lilac, coloured paisley — new",
+          "images": [
+            "images/pashmina-n3254.jpg"
+          ],
+          "season": "demi",
+          "sold_out": false
+        },
+        {
           "name": "Reels pashmina — Qora, kulrang-oq bodom naqshli — kashemir",
           "name_ru": "Пашмина из рилс — Чёрный, серо-белый пейсли — кашемир",
           "name_en": "Reel pashmina — Black, grey-white paisley — cashmere",
@@ -14134,7 +14172,7 @@
           "name_ru": "Все пашмины 2-фото",
           "name_en": "All pashminas 2 photo",
           "images": [
-            "images/pashmina-hammasi-2-76fdd2.jpg"
+            "images/pashmina-hammasi-2-fe9274.jpg"
           ],
           "sold_out": false
         },
@@ -14143,7 +14181,7 @@
           "name_ru": "Все пашмины 3-фото",
           "name_en": "All pashminas 3 photo",
           "images": [
-            "images/pashmina-hammasi-3-0a349b.jpg"
+            "images/pashmina-hammasi-3-653149.jpg"
           ],
           "sold_out": false
         }
